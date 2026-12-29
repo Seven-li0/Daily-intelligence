@@ -8,7 +8,7 @@
 
 ## 每日数据入口
 先读取这个公开 Markdown 文件：
-https://raw.githubusercontent.com/OWNER/REPO/main/docs/latest.md
+https://raw.githubusercontent.com/Seven-li0/Daily-intelligence/main/docs/latest.md
 
 将 OWNER/REPO 替换为我的仓库路径。如果文件无法读取，明确说明，然后使用网页搜索补足最近 24 小时的重要信息；不要假装读到了文件。
 
