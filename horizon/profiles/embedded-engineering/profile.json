@@ -1,0 +1,33 @@
+{
+  "id": "embedded-engineering",
+  "name": "Embedded Engineering",
+  "display_names": {
+    "zh": "嵌入式与边缘计算"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "content": {
+    "analysis_max_chars": 1800,
+    "enrichment_max_chars": 9000,
+    "sampling": "prefix"
+  },
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "primary": true
+      },
+      {
+        "id": "analysis",
+        "type": "section",
+        "tools": [
+          "history_search",
+          "web_search"
+        ]
+      }
+    ]
+  }
+}

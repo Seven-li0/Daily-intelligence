@@ -1,0 +1,90 @@
+{
+  "window_hours": 36,
+  "max_items": 120,
+  "feeds": [
+    {
+      "name": "OpenAI News",
+      "category": "ai",
+      "url": "https://openai.com/news/rss.xml",
+      "limit": 12
+    },
+    {
+      "name": "Google Research Blog",
+      "category": "ai",
+      "url": "https://blog.research.google/feeds/posts/default?alt=rss",
+      "limit": 10
+    },
+    {
+      "name": "NVIDIA Developer Blog",
+      "category": "ai_embedded",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "limit": 12
+    },
+    {
+      "name": "GitHub Blog",
+      "category": "software",
+      "url": "https://github.blog/feed/",
+      "limit": 12
+    },
+    {
+      "name": "Hacker News Front Page",
+      "category": "software",
+      "url": "https://hnrss.org/frontpage",
+      "limit": 20
+    },
+    {
+      "name": "LWN Headlines",
+      "category": "linux_embedded",
+      "url": "https://lwn.net/headlines/rss",
+      "limit": 10
+    },
+    {
+      "name": "Ars Technica",
+      "category": "technology",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "limit": 10
+    },
+    {
+      "name": "BBC World",
+      "category": "geopolitics",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "limit": 12
+    },
+    {
+      "name": "CNBC Finance",
+      "category": "finance",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "limit": 12
+    },
+    {
+      "name": "Google News: AI",
+      "category": "ai",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+large+language+model+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 15
+    },
+    {
+      "name": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "url": "https://news.google.com/rss/search?q=semiconductor+OR+embedded+systems+OR+firmware+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 12
+    },
+    {
+      "name": "Google News: Global Markets",
+      "category": "finance",
+      "url": "https://news.google.com/rss/search?q=global+markets+OR+central+bank+OR+earnings+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 12
+    },
+    {
+      "name": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "url": "https://news.google.com/rss/search?q=geopolitics+OR+international+relations+OR+trade+policy+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 12
+    },
+    {
+      "name": "Google News: Startups and Business",
+      "category": "business",
+      "url": "https://news.google.com/rss/search?q=startup+OR+technology+company+OR+business+strategy+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 12
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "ai": {
+    "provider": "openai-chatgpt",
+    "model": "REPLACE_WITH_MODEL_SLUG_FROM_horizon-chatgpt_models",
+    "languages": [
+      "zh"
+    ],
+    "temperature": 0.3,
+    "max_tokens": 4096,
+    "analysis_concurrency": 1,
+    "enrichment_concurrency": 1
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "tech-blog": {
+        "threshold": 6.0,
+        "topic_dedup": true
+      },
+      "finance-news": {
+        "threshold": 7.5,
+        "topic_dedup": true
+      },
+      "ai-creator": {
+        "threshold": 7.5,
+        "topic_dedup": true
+      },
+      "science-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "embedded-engineering": {
+        "threshold": 6.5,
+        "topic_dedup": true
+      },
+      "geopolitics-news": {
+        "threshold": 7.5,
+        "topic_dedup": true
+      },
+      "business-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      }
+    }
+  },
+  "sources": {
+    "github": [
+      {
+        "type": "repo_releases",
+        "owner": "openai",
+        "repo": "openai-python",
+        "enabled": true,
+        "profile": "tech-news",
+        "category": "ai-tools"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "huggingface",
+        "repo": "transformers",
+        "enabled": true,
+        "profile": "tech-news",
+        "category": "ai-tools"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "zephyrproject-rtos",
+        "repo": "zephyr",
+        "enabled": true,
+        "profile": "embedded-engineering",
+        "category": "embedded"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "espressif",
+        "repo": "esp-idf",
+        "enabled": true,
+        "profile": "embedded-engineering",
+        "category": "embedded"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "FreeRTOS",
+        "repo": "FreeRTOS-Kernel",
+        "enabled": true,
+        "profile": "embedded-engineering",
+        "category": "embedded"
+      }
+    ],
+    "hackernews": {
+      "enabled": true,
+      "fetch_top_stories": 25,
+      "min_score": 80,
+      "profile": [
+        "tech-news",
+        "tech-blog"
+      ]
+    },
+    "rss": [
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Google Research",
+        "url": "https://blog.research.google/feeds/posts/default?alt=rss",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "NVIDIA Developer Blog",
+        "url": "https://developer.nvidia.com/blog/feed/",
+        "enabled": true,
+        "category": "embedded",
+        "profile": "embedded-engineering",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "GitHub Blog",
+        "url": "https://github.blog/feed/",
+        "enabled": true,
+        "category": "software",
+        "profile": "tech-news"
+      },
+      {
+        "name": "LWN",
+        "url": "https://lwn.net/headlines/rss",
+        "enabled": true,
+        "category": "linux",
+        "profile": "embedded-engineering"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "enabled": true,
+        "category": "geopolitics",
+        "profile": "geopolitics-news"
+      },
+      {
+        "name": "CNBC Finance",
+        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news"
+      }
+    ],
+    "google_news": {
+      "enabled": true,
+      "query": "artificial intelligence OR semiconductor OR embedded systems OR global markets OR geopolitics OR startup",
+      "language": "en",
+      "country": "US",
+      "max_results": 50,
+      "category": "global-news",
+      "profile": [
+        "tech-news",
+        "finance-news",
+        "geopolitics-news",
+        "business-news",
+        "embedded-engineering"
+      ]
+    }
+  },
+  "collection": {
+    "time_window_hours": 30
+  },
+  "digest": {
+    "max_items": 20,
+    "profile_order": [
+      "tech-news",
+      "tech-blog",
+      "embedded-engineering",
+      "finance-news",
+      "geopolitics-news",
+      "business-news",
+      "science-news"
+    ],
+    "group_by": "profile",
+    "category_groups": {
+      "ai-tech": {
+        "name": "AI & Tech",
+        "limit": 8,
+        "categories": [
+          "tech-news",
+          "tech-blog"
+        ]
+      },
+      "embedded": {
+        "name": "Embedded",
+        "limit": 4,
+        "categories": [
+          "embedded-engineering"
+        ]
+      },
+      "finance": {
+        "name": "Finance",
+        "limit": 3,
+        "categories": [
+          "finance-news"
+        ]
+      },
+      "world": {
+        "name": "World & Business",
+        "limit": 5,
+        "categories": [
+          "geopolitics-news",
+          "business-news"
+        ]
+      }
+    },
+    "default_group": "other",
+    "default_group_limit": 3
+  }
+}
