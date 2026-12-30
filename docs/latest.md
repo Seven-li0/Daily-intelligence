@@ -1,8 +1,8 @@
-# Daily Intelligence — Raw Source Collection (2026-12-29)
+# Daily Intelligence — Raw Source Collection (2026-12-30)
 
-- Generated: 2026-12-29T06:08:14.079356+00:00
+- Generated: 2026-12-30T01:28:21.325693+00:00
 - Window: last 36 hours
-- Items: 109
+- Items: 113
 - Feeds configured: 14
 - Failed feeds: 0
 
@@ -10,203 +10,215 @@
 
 ## Ai
 
-### [“Fight Autonomously Even if Communications Are Cut Off”... Hanwha Systems to Develop Defense AI in a Project Worth 23.3 Billion Won - 매일경제](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yaHhQc054eWtNM0hlcHRhQzFUTEFIdWRTWkl4UDY4ZFBwR2lKdFl1NW05ZDUyZ1hGempkTFAyZFVfUmo3a3FXQnNNa0hWY0gtTkxr?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T05:32:12+00:00
-- “Fight Autonomously Even if Communications Are Cut Off”... Hanwha Systems to Develop Defense AI in a Project Worth 23.3 Billion Won 매일경제
+### [LLaDA3.0-Live Model Combines Voice Conversation With Background Tasks - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubkhJV0pnVUs1UTZSNGFEZlhTaHNhS0lCU3lSdFBtdmJ5WnJLSnVCSVJ5X3ZfMXdKSWJ0TlRuZzFrTEQ5YkdhNDFMSEFqWlRuSHB1dUVYWjJabFE?oc=5)
+- Source: Google News: AI | Published: 2026-12-30T00:26:00+00:00
+- LLaDA3.0-Live Model Combines Voice Conversation With Background Tasks www.tokenpost.com
 
-### [Hanwha Systems Begins Developing Autonomous Combat AI, the 'Brain' of Future Battlefields - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5McTI3YThpeDU1SXlQdjlSTnZVSXJKb1ZTTGJydU5wcmctTHhvanBLbjlLNkxNWURmcG11S3lNX2dhdGVjQkJrZF9zbTQ0b0xuVnNfaEdQOV8?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T04:53:48+00:00
-- Hanwha Systems Begins Developing Autonomous Combat AI, the 'Brain' of Future Battlefields 파이낸셜뉴스
+### [Hanwha Systems stock to develop AI for autonomous combat systems - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzNKTW5xUHVaUE5BQ3Q3TjA1bTRVcXNtLTJtUnZxc1VucXVDZTdRSWFrQmNhNHd2ZHdKcWRqSXY5VWdNRXQxMU9vVV9TbnlqRzZqdVJTRDh1RFVCTmZoR2lmVTRQaWNZU2RpNE90UlNkb09iVmp6N2tHY3ZmQVVJWk1qMk9lNGVmMHFtc29KWXR0WmVyM3dzLUhydzJoWjZGWHpEdzBLckN2Z09XM0NRSmV0X2Z2bmYzekdRekkxNlo?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T23:10:38+00:00
+- Hanwha Systems stock to develop AI for autonomous combat systems AD HOC NEWS
 
-### [Can AI Models Be Hacked? Welcome To LLM-Jacking. - www.sify.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTJyZVZqMjlLV0J3M0lzWEVfZWIzOEdtRV9jeTF4dWhENFROeXhrVVhyQjNjNTJxanM4ekRpN19zeldoQkFBNWRfZm9SaWJtYV9iUWJRVnd5M1hIUlU3eW5vbWhHTFNDVFdWcE9oSFdzbWRfM3MyWHg1NkFTWkVGZ1ZzblI1T0Ry?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T04:37:07+00:00
-- Can AI Models Be Hacked? Welcome To LLM-Jacking. www.sify.com
+### [Hanwha Systems to Develop AI for Autonomous Combat - THE ELEC, Korea Electronics Industry Media](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fbWQydk9McUpsTE04Zm5faVVWZjVZb2JhWWdHdl9DRU5sckU3REdrclVPVnpFMmdrd21FME5nLW1nUXlSV2VYV0c0alQ5OVlLUnJUUktodzFCNUlfd1ZJMW5zYkdobVU?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T22:49:22+00:00
+- Hanwha Systems to Develop AI for Autonomous Combat THE ELEC, Korea Electronics Industry Media
 
-### [MiniMax Launches Enterprise-Grade Cybersecurity Solution: Automated Attacks Penetrate Faster Than Expected in Simulated Adversarial Testing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5EbXN2bjhjTGhZX2ZQdGhuZ0xkam1CYWwyV3dKVklCaGpXNXBrNnJyVEpadS1qcjFHRXNtQlFrUUVydnkyWW1IOTlVSXIxamRVT240NXRpM2RxODBWcEVZanVfQWhNcGtjVWJCbC0wNXNEQXktblE?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T04:05:00+00:00
-- MiniMax Launches Enterprise-Grade Cybersecurity Solution: Automated Attacks Penetrate Faster Than Expected in Simulated Adversarial Testing BigGo Finance
+### [Telegram Releases TinyASR, a 34 MB Speech Recognition Model - MarkTechPost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUpQQUFlNV80WUJvZWhCZkhmQ18tbDhmMzRIaURCQm9HcHE4aUNlRHJoSnBXd2xxU0tvWXA0cDBQZUF2NTBVdHlyMl9sM1VlRU1JbW11YmhiWjJXRnpieEdZODM0eEw4WVJzaFFRTFRxQUFRSXZHNFRNcFd5a0MyTFlLbDVJVDNCNjhQa0ZXMmpXd2V6X3NQNGtONNIBmwFBVV95cUxNRUpQQUFlNV80WUJvZWhCZkhmQ18tbDhmMzRIaURCQm9HcHE4aUNlRHJoSnBXd2xxU0tvWXA0cDBQZUF2NTBVdHlyMl9sM1VlRU1JbW11YmhiWjJXRnpieEdZODM0eEw4WVJzaFFRTFRxQUFRSXZHNFRNcFd5a0MyTFlLbDVJVDNCNjhQa0ZXMmpXd2V6X3NQNGtONA?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T22:26:25+00:00
+- Telegram Releases TinyASR, a 34 MB Speech Recognition Model MarkTechPost
 
-### [Open-Source Pioneer Eric S. Raymond Launches Campaign Against Anthropic Over AI Regulation Push - The CSR Journal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0g4eWVfMEJlOTRKQkVieEFfblNydkdrdlZBa2phNlRremZNdWNHQk9vX3lOdHFCTzZmMGp5bjF1YlVuRFgzZmo0bEY0RzZ4X3RJbldxSFU0UHBUcnhoRkFlX3N0NU9ZeXJaNnVzenQtR1VmNVE5U1dzWVpVR2U2VF9MZjExQQ?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T02:33:33+00:00
-- Open-Source Pioneer Eric S. Raymond Launches Campaign Against Anthropic Over AI Regulation Push The CSR Journal
+### [How small language models can help bridge Africa’s AI language gap - Herald.co.zw](https://news.google.com/rss/articles/CBMingFBVV95cUxNWm1aTlBteU1MVVhoaVNjYjk1S1FhNk5GRy02cWxCcTM3eVpRWF9vRWhydlQzUnItSy1iQ3JfdERNZkxRMTZfbHlVSHFVNzJKN2M1N2x2eEJ6Z19vNk0wS1pkR2xsNW5nRlhNQ3FCV3dnRDVzN25XeGJPYmpLNm1Ja3RzWkM4OWRDYXpTSy1rQ2R4X0gyZkM1RE5TUjBWQQ?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T22:04:48+00:00
+- How small language models can help bridge Africa’s AI language gap Herald.co.zw
 
-### [Hanwha Systems to develop AI for autonomous drones, unmanned combat vehicles - The Korea Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNmxfVnI4UUFYbTkwOF9xMl95R1ZIZDM1QkVYMDgtMEgyckR5SUR6alJrR1JyTWJVMW1qU0VmYS1Ja3Y2WjlMdnhRYXFMbUFrSGxlMzNCT3pwdDZwZWtaTWNVMkt5d2Y4TDJEb084UVZ5aFNYQXVpdW9IQi1zeVFTNkUzMGJvUVJjcE9mZGVreHhjQm1GU2d2VlFPY3B1d2ZLem1tdUNtRlNlQnB5NlZLdXQ1S0tUWWVGTE11UmVCNFJPR0FfM1hKMDdmUG8zbWFvR0HSAdIBQVVfeXFMTzZsX1ZyOFFBWG05MDhfcTJfeUdWSGQzNUJFWDA4LTBIMnJEeUlEempSa0dSck1iVTFtalNFZmEtSWt2Nlo5THZ4UWFxTG1Ba0hsZTMzQk96cHQ2cGVrWk1jVTJLeXdmOEwyRG9POFFWeWhTWEF1aXVvSEItc3lRUzZFMzBib1FSY3BPZmRla3h4Y0JtRlNndlZRT2NwdXdmS3ptbXVDbUZTZUJweTZWS3V0NUtLVFllRkxNdVJlQjRST0dBXzNYSjA3ZlBvM21hb0dB?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T02:28:04+00:00
-- Hanwha Systems to develop AI for autonomous drones, unmanned combat vehicles The Korea Times
+### [AETC Unveils AI Competency Model for Airmen - ExecutiveGov](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MjhELW1NZU1JZHlqV1lZNU1ZYUZXUkxiRXFtZ1hXMkt5c1U4UEMxdmsxUW5FRFF5TkhWYWRLWWV2UnozZG1oSUUzUlR3TWhSQ1NwZlVGYVZnd0RORWdQU1Q1RHo3NHJEMDBFY2FnUFpxTktwLUpzaQ?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T21:58:54+00:00
+- AETC Unveils AI Competency Model for Airmen ExecutiveGov
 
-### [Human monitoring essential in AI deployment - Meadville Tribune](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHJyOGM5NjZoQ21saTBxX0hjelJQel94UnZRSlRfd0wtd0RNOEdwaERMMHhMRFdBeG5yTVJsdnJnbVBxQ2IyUWlzNXk5czY3aW9nWWQtMW9Wc2JQOVJfaXJmMHRZTmwtUVB2NlZ4ejVtRVFtMC0zSWJROFVHVUlsWUxlaEpjcE1iZW1TMHZya3J6TFpvTWVWRmN2Umg1aDFoYkpaejU3blRsRkVYRTBqU05xNDM2LUtnM3RMMUZOYXJQd1h2blhtQWhSNA?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T01:51:00+00:00
-- Human monitoring essential in AI deployment Meadville Tribune
+### [Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T21:42:00+00:00
+- Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest The Motley Fool
 
-### [AI Q&A Part 1: Artificial intelligence history, definitions and uses - commercial-news.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGJJZUIzcEthamNhNjdVYUtsQWlUdGNIczBfRTY5ZkVDemhEVlFrTS0zek9oM1RLVWY5VGdRc2pqZ0lTQlpDQ1RxMGc5TzlvQ1RDVERsU2M2dVgzRm5ZbUFGSUJRaGNMQVZOLTVTQVhfNTU0b2RIVXNVeWw1N0FJbUhvZXBJbWY4S2ticmhwRjB5OGpyd0ZxcklSZnN0VllYc0U4QkJNMkl6QVRac3FQcWR0cVJ3UlRxTUY4QXZnTDRtRi0xQTFWbTZyZlNFd0VhVFFtOWd2WEpoZ3NhY1JjdUVmSl8zbnRy?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T01:45:00+00:00
-- AI Q&A Part 1: Artificial intelligence history, definitions and uses commercial-news.com
+### [BİLGE: Turkey launches its national AI with open models - Hispanatolia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jVTkyN2pLeUVtZUVZemZsTnRNMmp3OGVYSGxtU0V6bWNvYkNBalQ0MThRVW1KMkdLbTE0SVE4b2M1RUp4Z1oxZ0xNNXF0c2dvTkNDR2FLaUxzOE53RzhpcVVacWdyN25NTzkyU1dSbllMR3Ri?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T20:28:27+00:00
+- BİLGE: Turkey launches its national AI with open models Hispanatolia
 
-### [Hanwha Systems Develops Swarm Operations Technology for Unmanned Systems, Advancing Defense AI - 머니투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeTE2aUhDTktGMHBUOGVhY1c2NDRPNnAxeXN6bWpXZU5oUTg0TTcya2tsNTZ5c3JIcFZ5SmZldHJYVkV3N3l3bGRfaG84dUxoWUVrb0ZKZVdySUc0UG96dGs4WENidDhyS2JhNUM3U3k?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T01:05:58+00:00
-- Hanwha Systems Develops Swarm Operations Technology for Unmanned Systems, Advancing Defense AI 머니투데이
+### [Google says hacker stole source code from Gemini models - TheDesk.net](https://news.google.com/rss/articles/CBMid0FVX3lxTFBuTE94RmFRZXBjMW5KZnRib2VvUk9FY0ZqWS1FQ1llcWl1ZllGbWViaW1jR01nZGVFTzF0ekNEeGl2dDZTcGlwVTZPcEttMXBQdUtsOGFydkttZTdnUFNjY2lORi1wVzdoOVlWTm5vaHhiaVR2NVdv?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T19:30:19+00:00
+- Google says hacker stole source code from Gemini models TheDesk.net
 
-### [Anthropic faces backlash over Claude data collection - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTE4yS016M2xhRVJOU3RiRFNGZlNKWDJnalRqV3ZBZzlBdjRkM3JiVmJVVmt3RFptN1V2M3c4eG1NTDRHRTRyOEsxYUw4YUdEVTdRRXlxRVFrbmpKS2hKOFhPVlZ3Uzh3SFF6clNvLWtJZjNGZlh4OXptVm5n0gGOAUFVX3lxTE0zTmhHS2FjcGlaUnFJcUVSYld2bVc3OXJNUTJSVVBqX0NRd0hCTExzUUJUTkwyN2pmTi1ZWDhZbGFFdk1Xc2tDWWR1UFlYU2tFT3Q3US1iTlM1VjRqQlhVRTVCWElNV0lOS2pieXFNTGlMS0RHZ3NWajJuenVnV0loODBxaGE0SThXZUhnRHc?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T00:49:00+00:00
-- Anthropic faces backlash over Claude data collection Chosunbiz
+### [UAE-Based RADX Closes 2026 With AI Milestones and a Global Expansion Strategy Targeting 52 Countries - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRml5QWt1dEhFdWg5ZWFNY0VkNnR2MU1jTDFwWEtteFUtY1dOeHlySmJMd2dkTkZCVVdUWHYxUlVwZU5CWkwtXzVXUUNMdWNXS212Z2FQSXdOZU5qTXNLT015NjI3T3JuMmZaMmxTRHVXTkl6WTctdWY0U1ZPZTVINzFFemNVVzFoQ01IM2pOZm9UTWNpdTZxV3hBa1R3VXpnSll4MGxnN0NzRDlZUWtaS2wtWmYxYjZJODdMUm5SNktYU3dIaU13dzlhSGZRNk1MdlhXaXcyU3JkclE5WU5wU0lJNml3bnBIaWtJdg?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T19:27:03+00:00
+- UAE-Based RADX Closes 2026 With AI Milestones and a Global Expansion Strategy Targeting 52 Countries The Detroit News
 
-### [Hanwha Systems to develop autonomous combat AI for unmanned systems - Chosunbiz](https://news.google.com/rss/articles/CBMiggFBVV95cUxOemxiTW45emRtRGNmQmxwd1lqVWhfS3lKdHV5Z2djQnZTVGRCR09oMGZlT01JSWl0T1JlVkhIUXNacmtnOWpLbDlDU0VCaFNZcE1neVEtZm80VG11OHc1dk52LXphOHh0RHdoYXN0RnpobWlOLWRIOWF5VmZRZ2lzOXpB0gGWAUFVX3lxTFByd29EOHV1QjIyeGtRejV1bFIzMEZLaFEwV0hselNZTzJIZHlDXzhkZUF4ZXp3NWllU3dxUmFFUm9WX2lPRkdmTTczMjNLc2JGTms4cDBoN1RBdWgxMFdMZW9DVVJuOXhwaVBsSUFDaUp1UmxvbnhxYlUtWkF4ZXRhcUJMYVF3bW1JWHpSRkxFOWQxMHQ5Zw?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T00:45:00+00:00
-- Hanwha Systems to develop autonomous combat AI for unmanned systems Chosunbiz
+### [14 Artificial Intelligence Companies to Know in Dubai - Built In](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T19:16:09+00:00
+- 14 Artificial Intelligence Companies to Know in Dubai Built In
 
-### [Appen (ASX:APX): ASX Listed AI Data Group Returns to Focus for Training Data Work - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3VGNlRHbnl3aFZLVnVlODl3dHNwbVEtS2d6eWVzYldRc0c3NkhtenlvS3ltaWQ0RWtKWEYzREVuRU5NeERoNkF3OExFTFFIaFppWmNWYXJPSzg5czZ2dXd1Zk9ON2k1REVRUkR1dmRxZWlOb1hhLVBNT3JTS1RVMW90OExlTDVnZ19NM3ZrMGpudGtSM1FpZzhVVkg1bzlad0Q3VFBXLS1GNWMwNEhjWU5sbHpIQ3RKRWhKbDRadmlaLXdKa2Vrd3NwbGhjWC1TekE?oc=5)
-- Source: Google News: AI | Published: 2026-12-29T00:10:00+00:00
-- Appen (ASX:APX): ASX Listed AI Data Group Returns to Focus for Training Data Work Kalkine Media
+### [Bharath Penaka Highlights Generative AI Framework for Evidence-Based Clinical Decision Support - Newswire.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3ZEVkhTZllGZlZkRGxzMl9CRk5HdkZtazU3VFJNX09UZDNDWFNjZGdTQ3pZaGx2bVlBTE1tYXRab1JBNHBpbFY4SjVCYkdab0xiUWR0NWpVN3FqYWNodVY4WFFNc0RwOUl1bUkxR0UwcVVEQXdWNXNnSWFmNmhJeS1Gd0RfWV9qMFRpLUNBT3ZsbmQzMlJtUFdPTU1FVzdfeGhOU0RKc0t4alYzMVZOejREMGIyV1hHTzIxazM4eV9KZ2tyR3J2OXdpV1BSVWlwSW5QZFJNTnNWaFlILWFRc3k5ZDE?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T18:00:00+00:00
+- Bharath Penaka Highlights Generative AI Framework for Evidence-Based Clinical Decision Support Newswire.com
 
-### [AI Spending, Export Controls and Governance Shake Asia’s Tech Supply Chain - Thailand Business News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1V2VDFKVmxCTnlJQjVOVVlWbll0SjdHOUZIbHYyc1ZRRlQ4c0tMdThwTnl1WkZEMXVhTWMtT1B1c0ZBWk00YWVaSExvYkYtVVJvY0U5ekdiWmlpSG44TmV5TTl0dlNpN3BDWGpNYkR4a01Ecm56b3dqcGYxbjJwdllDOFFQckZKLUZBM19fRjZPdzlRa0ljX3lVWVJzN1hfZnJxUkQ2VU45UWxuTGNpejBDOVZGSXU2TUJsNEYzS3o?oc=5)
-- Source: Google News: AI | Published: 2026-12-28T23:03:43+00:00
-- AI Spending, Export Controls and Governance Shake Asia’s Tech Supply Chain Thailand Business News
+### [U.S. AI Company Anthropic Faces Boycott from Global Developer Community - Longbridge](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CNG9NcDF4aDRLN18ySEtvZW5kMVJ1OElpLUFZYmVoemJsS3llT0tuOTFLWmpCQlloVF80R2VDLWx0bTVxa2VJYU1MdE9GeWdBRnc?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T17:54:30+00:00
+- U.S. AI Company Anthropic Faces Boycott from Global Developer Community Longbridge
 
-### [Choosing an AI Implementation Partner: Key Factors for Successful Business Transformation - Augusta Free Press](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQldwNHdIVlBpMnN3VmpXOTRFZmhUQ0RZbDBvUlNVdDFvanlMaWdyZDhqNVR6NUUtaHNxaURoTTB2ZTluZ1VBaE40dmJQLWJlY2swNExUVlpyYVNvY24takJjT0V6S21kendmemZjZUFEYm1YOVpfNkVKb1Vld3YxMHZBRm5rNGFKeWR0eUo3VWxxcU9ZaGJMT0JBMUJUZG5xWTl6bjBUY0Nuek5OQTkwSG1IenhkX19LZTJGVzB2SjR1TVRnV1dmZA?oc=5)
-- Source: Google News: AI | Published: 2026-12-28T22:56:29+00:00
-- Choosing an AI Implementation Partner: Key Factors for Successful Business Transformation Augusta Free Press
+### [PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - The Detroit News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0IzM2pHYXBGMmR3MGdVS0pHUWY4S1ZKTGtWM1NXYXhiV0U2VDN0M1dNU2djNW1Yc3U4RE5ac3FzaU9hMmhWU0l4ZEJTanBhM1pWbWlFRUw5SE55eU9aZUJjUmFQdzE1Snhtb2M4cEpoQWFRX1FiWG9GVU8xUEtsUDJDWEFJTUh2SmFSSUhJNTlwY0hzSVBKQWFONFRQSGtkYmNnRENTdjZQYVI2WF9CekFtMTB0VEJBai11SW8yNmNxc2t2MmVDVEJGdGZrNFhwSFJZOFBndmg1SmdQU3pMR2RmMA?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T17:37:05+00:00
+- PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI The Detroit News
 
-### [Nvidia Develops 2 Trillion Parameter AI Model for 2027 - Peradaban.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wTFVrMzFYZFlBUzM3bmxZV29BdFBSdHNkdzBLNDBGQThNMXdBd1J1cDQ2c0FQcUJqeXBPNi10Nm9nR25IWHpCMmxrTnBrNmFvbGdrdDdaWW8tbzJzblhnQXRB?oc=5)
-- Source: Google News: AI | Published: 2026-12-28T22:14:00+00:00
-- Nvidia Develops 2 Trillion Parameter AI Model for 2027 Peradaban.id
+### [Latent Space: Artificial Analysis’ Intelligence Index v5 gives 60% weight to evaluations with private test sets or held-out answers - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rS1h6a1NjUzRYV0QwMmE5OHJLenlfSkpaTGRTN2tjNWwtMDNkbll6cTU4bE5VLXViZkIxSGhlUXp1UQ?oc=5)
+- Source: Google News: AI | Published: 2026-12-29T17:32:30+00:00
+- Latent Space: Artificial Analysis’ Intelligence Index v5 gives 60% weight to evaluations with private test sets or held-out answers Digg
 
 ## Ai Embedded
 
-### [Electronics Components Manufacturing Scheme - Press Information Bureau](https://news.google.com/rss/articles/CBMid0FVX3lxTE9lRE5Jd0ozTnBPWGlKTWZabHlVSTZEQ3NLa0FORF94NkoxUHRwYkZWTENsOTd3TFE1M3ZjelhVV2RUclh0SGpxdUVyQXhLVHZLdWFlaDN5QW0yOFZiMnRtWDJyTFFIX2NNTURyUXVtay1pSkVmWUpV?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T02:57:57+00:00
-- Electronics Components Manufacturing Scheme Press Information Bureau
+### [Google's AI Chip Production to Rival NVIDIA's Next Year - 조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2xJQmNzaWNucHl3c29nNzdWQ3FjOWI1VnZKYXYzSEt1YkhZZE5yVTRhV0NGM1ozekt0R1JZZkUtaUpiZVVsUDY0T3dwNjhMV1k0X0N2XzNVZGRpODViUXhTdU10OGEzME1lNW5NS2NvX2p3T3o2VldxblBUYzFVbmcyQktaT3Zk?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-30T01:09:37+00:00
+- Google's AI Chip Production to Rival NVIDIA's Next Year 조선일보
 
-### [Cadence Agentic AI brings a breakthrough in technical productivity - Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnBqb2dkN0xJY2l3eWZYWEY5UEt6c2VHMHg1TW9GZ1ZscGt6QzlnM3lBd1hnTG1IVnUybTJlYmhHcC0yOUs0SUlRNFp6bVZaZExqb0trRkFHWHg1X2U4TW8wdHdKQVV5Y3NBcC1kdFF2NGxxRTF6TjNUZXBrTDFRTTJ2MVlqUmNhenJKQW5hS1ZvMkNiRURvaUdkZjU0ZU5tNjE5SUZWZ3NLNTFR?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T02:22:45+00:00
-- Cadence Agentic AI brings a breakthrough in technical productivity Laodong.vn
+### [What Does AYESAŞ Produce? Avionics, C4ISR and Electronics from Ankara - Envanter Medya](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNZzhWS3JiamRqYnBIMFVHdXVYeEhnMG93bjBjb3hDRkpCOWVBWVlIVUN4NTZUbXZRSWJZWmNUX1J4Rloxbk45ODhvRUt0QXRMTG5xNVNORmdnQmxYM0VlNHZaell4TU1B?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-30T00:35:00+00:00
+- What Does AYESAŞ Produce? Avionics, C4ISR and Electronics from Ankara Envanter Medya
 
-### [Sample Changer Systems Market Demand Advances Toward 2035 as High-Throughput Testing Expands - IndexBox](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcW5CMU9rMFk3WlRKRzY5QjZzS0hqYjhHWkpLUjQ5aXkwcTNscGhRbUpQazlXRmh5bG5qd1liaVJ6YnM3dFJGbzlpNkQ0NEhRc1VjdUJkT1p6WEwzTE0yRTMtZkx5OF9SNC15WHJxV0hDX2M2TXhKNlBNdklaTHlvX0dfQUh6U0lXaUZHSmlhZVQ1dkRHWmpSbDY4TDNxYkdaRXRBSmthRFpSRFVhSktFbmJVTURDUVNjd01GOTJHRQ?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T02:01:18+00:00
-- Sample Changer Systems Market Demand Advances Toward 2035 as High-Throughput Testing Expands IndexBox
+### [Kanti Tiny packs an open-source neural voice model into 254 KB of C99 - MLQ.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWxULWZ5RGF2MmgwZVh5NGV4TWtOd2FOcG5hMTlNa0hCS3RWWndiWU9sT2xGMnIyemtrREpSdVlSdmtKNnNDRVV2NEd6bXVsLXk3WDFaQjgwTDBYR3RNLU9INmVNaVRLalNKUlBPcEhHSDM0V2l0V2JXS0VDdklfSkZPR29RRWpHVTRWNUpkY2xyVkUx?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T20:10:47+00:00
+- Kanti Tiny packs an open-source neural voice model into 254 KB of C99 MLQ.ai
 
-### [SeoJin System shares surge on forecast of fourfold profit growth - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXl5aEV0cHRQX1lROXd6RzJQTXdnQmNWUDNnRGlxR1J6UHljYU83eEx2UGZWZjNmY095dFFMa3dyUElRanMwTmo5MkM3R1lvVE1LVjhzUmJqTWZLcElKampZd1k0d0dpalQ5TXlGYjZRaWJTc25BaG41YXYzY3ZrRNIBlAFBVV95cUxPZ0FMRTdid1QzRWlDeXYxVTNOdGVJamJZN2NQOWw3dmUxWWNvYlRnaWhfWW42dTVmZ2w5VjlmVUhjVURWNklTTlB6RkNVTDEtREpUZzJhTG1VRVlnb2FYNmRndXUxUGtJaUI4QkpIWU1Ib0NhX3l5cjZpOWowNVRVVjRmUFNta3dMRFRuRmpnQVo5LWc4?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T00:14:00+00:00
-- SeoJin System shares surge on forecast of fourfold profit growth Chosunbiz
+### [Rare-earth stocks rally as US-China chip restrictions revive fears over China’s grip on critical magnet supplies - Tekedia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1EwZndRbzBzR292aHV4TFpFR3htUi1ZZ3cwb3pNVTNTWnNTUXI3dlZfbVJvaEJCMnlDRDJJenRyWmtlMEZVWDRrSjJnZGFCeDJqeVZOUmp0eUgyV1c3dHRCUFRtV3ItVVB6VEdtNDNwcjN1S3dPaEtVZVNKbl9odkZDWEFxcEpIeWRkMzg0ajZRbmZya0dBUmtncHRrRmN0ZGVCVVFzQjFYYncybjk1cEdBTXBiaWh2RDZOODVVZEd0eVlweTB5UmRDRzd0RTVYSWc?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T20:02:27+00:00
+- Rare-earth stocks rally as US-China chip restrictions revive fears over China’s grip on critical magnet supplies Tekedia
 
-### [A native dual-core Portenta H7 platform - Hackster.io](https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3ZXVEdwYy1mUkkwbHhNekxoN2w0OWgxelE2N2pyVkdvWVpUZWhrclRnQ0hfTFJ4VTg0QXRYbTh1ekNCZFVBQktfRmJ3cjd6ZEdpY3pVY29BTWVsTDZKMmpudmExMHdUdThReWhvZERMZGkwZDVJM04xYkRrWDN6a1FnYkpINDBKR0E?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T22:08:36+00:00
-- A native dual-core Portenta H7 platform Hackster.io
+### [Six synthetic aperture radar satellites launched for Italy’s IRIDE constellation - Military Embedded Systems](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnVWUndHeExtbjFib3NkdmpfU2hFa3M0c2djRXJfR0V4dmFyMG1ENXBPbU5QM1kzZFlPZmF1SVU3akpyVlV2MjFJbW1CMnpEU0NrZDJKSWZNMUZWOFVUY0VqTXoweENaQ3pGWHZiVG1Ub09FbnEyQlJNV2syNEdtYWVrbjZXbkR4VGl5bmVyYmNlMXlEai11R2xvOFptMVE0Ul9icENFMlRKTDVldnRaaGNSMzdVUkJiZm1GeVJrUkY2dE0?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T19:17:10+00:00
+- Six synthetic aperture radar satellites launched for Italy’s IRIDE constellation Military Embedded Systems
 
-### [Sponsored Content: Building Embedded Security Into U.S. Weapon Systems From Day One - National Defense Magazine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcEJ5VTNPWk85ekxmSWZXX014UExES2dhYUNUVzFzbU52Nm5aaUlYOGlRbnN4OW1LanFPOGR1aTFrY2Fia2p0bkpuY3lTaVJtMk04ZXNnYS1WQmpuX0ZtVWVweHVpV1hNOFZ4WUIzWHliYVg2V3JzUXhXUlVWeHNrX0hsSUEzbm9XTTJWVjJlZFAzMzNVYWFydkRGMzRvOEVmclVMMWtabWZnVGJjaXg3V09XYVNhZTg1cnpGeG1YcjRWbHVNNVY5dnRrd2hQU1F3RFd1U3FwUQ?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T22:07:18+00:00
-- Sponsored Content: Building Embedded Security Into U.S. Weapon Systems From Day One National Defense Magazine
+### [MotorRehab: Move, Play, Recover - Hackster.io](https://news.google.com/rss/articles/CBMifkFVX3lxTE1pVHV2OEZYTl9FdDZGbUhfVktmT29aZFFmbldqRXdKaGUtWkZBMHRjUXo4MzlTM3JfSWpvTTVkSGRscWRhbHYwM1ZKYXdQbFRDZUUwSjZVS3BfeHRaQVEzODExU3hUWWFLcFE1dldfY2dJbXNGclhES3BKSmY4QQ?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T18:45:35+00:00
+- MotorRehab: Move, Play, Recover Hackster.io
 
-### [Beyond the Prototype: Bringing Physical AI to Production - Wind River Software](https://news.google.com/rss/articles/CBMijwFBVV95cUxORnI0dkFOSFlYYktMaDV6NHE0bUQ2bzBEWDMxYmZHZUFhcWdqSENqWTEtN2ZGT1EtX3M5dWF3ZklUU2lfT0p2cUtHV2Z6QVhqYW9KTGNRd1Vhc3U1Y3VNNElCMlZFNzdJYkpUSm1sZmVJSGxBMmxrYTNzUWFZSDlCdXZ6WUdFbmlUWFNDOXRhWQ?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T21:39:31+00:00
-- Beyond the Prototype: Bringing Physical AI to Production Wind River Software
+### [Best Manufacturing Stocks To Add to Your Watchlist - December 29th - MarketBeat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObndqSHVJcFhLbEJWS2lOYXFQLTVDc3pveGhTZmY4c28tUmxqT2RrdzRCdDFnSFNqSzZ3cWNhUjRxYVk4c0tQLV9XRHR2d2RsWU5RZEd6dHFwSVl6dTdvYk1wTC1jaU5kcFYybTZGVS1UbndLYi1YR2hlUUF5aWtRYVd5bGo2RTUzaW5tdlNJYlJGSGg2RTVmdG9KakFXbFdyM0VLdzFXSFNETGQ5QTdHeGNvNEg3dmRSWi1NQ19GV2U?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T18:19:03+00:00
+- Best Manufacturing Stocks To Add to Your Watchlist - December 29th MarketBeat
 
-### [Starlink praised for quick patch of RCE vuln in Dishy terminal - The Register](https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0Z2S1ZoNk9ySEx5SGdCYm9SeDE2X1hfWXBCN1JrdjUtck53QndZeWhMMDFUVThHM05QQ0VkalV1eUNKRnJlWUw0WlNzNXNYZWt0Mk91Y3EwZWd4V3g2WE1Pck53ejB3TDE2VWZaeU04RWYzTVBxYzZCc01uWUw3OEFpS3g3YTNfYUc5QUZiXzUtZFU2NTdCTTlZZmU2NFNZQjFnZWJyNW9OdHVfd1ZLeTl1QlUzQUlLaXc?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T20:40:38+00:00
-- Starlink praised for quick patch of RCE vuln in Dishy terminal The Register
+### [Keysight Introduces Certification Body to Support EU Cyber Resilience Act Requirements - Embedded Computing Design](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRno1bnhtZzhYRWNnNkF4aE1xZVVYWFVQSkNGbTdueUZmYjN0WmNFYmQyblhmWnJ2cjVEalBiaGdlUk5OM1E2LWcxYWdEbldKc0Y5dXFEV1ZIeVRCdTQ5bzRQSWxkRm1ac1VRTzBzU0VhUjJhS1hRdFVLd3NiNFd4UTFzSmxMQkNRcFZwcndyRmVBRDN3RGt3WU1hWjROc2RoX1UySVpWUmFyWFRaNTFTRDZXT0lfTzJTWVdvMU9jaDlsazhnOS1iVXZuV1FFVFZkNzhnTUNPYkw3WXRCWTJiblVRa1kyMENjOW8zR3hGOVlUUQ?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T18:04:04+00:00
+- Keysight Introduces Certification Body to Support EU Cyber Resilience Act Requirements Embedded Computing Design
 
-### [Broadband Mirrors Market Gains on Ultrafast Laser Adoption, Forecast to Expand at 6–8% CAGR Through 2035 - IndexBox](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWk95YWE2T0gweHZIRDk3QzJSbzdfMHlDczJoVHZDVWk1RjVWWUxFVF9IZXc4cUlvVnI0dF81d2NXaUZGbHQ3QU01SjBHVkRhbU53aG9KbWEyYlRWWVgwRzdXZlAzY2hZYXlsSFFlUkdMaTZVM0Q5VThmWms4SXFVQjMyWW8tdmRPNElQYl8tVEsxdVh3TDd1Rng5eWpQQWp5SVVQOWxLdDFuckdna3hlZkxObm5PLWwybkxxQk5iWk4tcnBhMnkyeVV3TkU?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T19:11:19+00:00
-- Broadband Mirrors Market Gains on Ultrafast Laser Adoption, Forecast to Expand at 6–8% CAGR Through 2035 IndexBox
+### [4 Semiconductor Stocks Poised for a Blockbuster 2027 - The Globe and Mail](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSzNPR0lZdklsdDR6Wks1MVdVcXQybVRoYUxMM0w0aFRlT05HQ2ZBcWw3VXNLUHBBZlp1UUpUb29HZTZSX2FvNmZ3aXlGdVR4VmZLUGtKZk44OXRuU3ZyMzdhZWRpRXlGVXhHY3k3RDFsaGZqRW5GS2Y2MmRCRUxPVE5iUjRmQVpBUE9zd0h1ZmtvZS1UNnUtcFZuS0JIVXVmY2R5bUQ5cGtFV3hXdnh5TkxQTkZxS2ItSXl1V1BsZ3U0WUhzc184MXZwU3hCOXJkNWc?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T17:47:19+00:00
+- 4 Semiconductor Stocks Poised for a Blockbuster 2027 The Globe and Mail
 
-### [Quantum Update: BIS Expands Export Controls on Critical Quantum and Semiconductor Technologies - JD Supra](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVGJvRUptMWZSeWFta05BMXVjY2taVF9jZ01xUXhFYUZQQmhVelZvMlZvT2RVczdnRnJfVDFqU3FYTGM4TGZDVEpUeWRFOWhCUDNuN3hVZlNVSVNNTmRuNXRxV0lMdFU0b2pTdUlMcnJNQ056TGh3VTFlNUZfdUZKN1ln?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T18:35:53+00:00
-- Quantum Update: BIS Expands Export Controls on Critical Quantum and Semiconductor Technologies JD Supra
+### [Monolithic Power Systems Shares Close Lower in Monday Trading Session - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8td2pxU2puNkVkTUxCaThnaTI2REd5eWtudzFZbVZBdFZhNVI0X3lVbXNwQlhFcTZ5TF9uamtOeU1KR3YzMUV5MzRERWxFVlNOQWpNV09sVEg5U01tTXJJR2xR?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T16:41:00+00:00
+- Monolithic Power Systems Shares Close Lower in Monday Trading Session 재경일보
 
-### [Top Manufacturing Stocks To Add to Your Watchlist - December 28th - MarketBeat](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmMtci1zNVFOUHpURWZNNHNpYkxjcC1nMm1uR3g1aHVzU2pkY3drUThfRHhZS0RIZW0xamRFVmRNbzdqRHR6Vlp0RFg0aTRNRHMzUG9NZV9yZkxPT283b1V3SG1CZ09sakM0Q1NBemF2N1dwWGl5TkFxNHg4eDZmWlljOUZDRnVjWHd4REpPVnJrZXVjYkVweFAyalVzWng5OWRYZG9XSWF1a0szNGh3RDJZeWg0aHpVMFgxaG5qUQ?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T18:18:19+00:00
-- Top Manufacturing Stocks To Add to Your Watchlist - December 28th MarketBeat
+### [Monolithic Power Systems, Inc. (MPWR) - Milk Road](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RejlHMVVwMkI1bC03YWE2RzFqNTZjeHVudG1kWXdIMHhCS3ZCXzhMbEkxY1JaVWlJZUJWcEdsdFU4dkRKdzdxeg?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T15:20:05+00:00
+- Monolithic Power Systems, Inc. (MPWR) Milk Road
 
-### [Monolithic Power Systems Drops Amid Broader AI Semiconductor Headwinds - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TdjNMNkpCZW55RkpQOHRQbmJ4bXpnN3VCSlkwdWxCcGFKR0IyUEVLOVZybl92aUc3SUhWSEhQeUxmUlp2RFN6OWVEVFVOUUd0dE8zeVd2a1pTdHZPNmhobWJB?oc=5)
-- Source: Google News: Semiconductors and Embedded | Published: 2026-12-28T17:03:00+00:00
-- Monolithic Power Systems Drops Amid Broader AI Semiconductor Headwinds 재경일보
+### [Kingston Strengthens its B2B Focus in India to Support the Next Wave of Industrial and Embedded Computing - Electronics Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxPek9ZU3c4OFdqemRGN0FyaUpqNTdrWjJ1c1lNalNSR0lxOHBOV3hBTDVVdDdfNnktZzYzajVhQlg4SWtXYTMxQ0pqVGhxcFo5RHZSNnZiOVZ6SkROVGVST0dQb2VONVdQbEpqT283cWVuYURncjdBVm0tWkE5Wm5RNUZaYnQ?oc=5)
+- Source: Google News: Semiconductors and Embedded | Published: 2026-12-29T15:03:53+00:00
+- Kingston Strengthens its B2B Focus in India to Support the Next Wave of Industrial and Embedded Computing Electronics Media
 
 ## Software
 
-### [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
-- Source: Hacker News Front Page | Published: 2026-12-29T05:28:12+00:00
-- Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 24 # Comments: 2
+### [Oooops they did it again](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+- Source: Hacker News Front Page | Published: 2026-12-30T00:04:58+00:00
+- Article URL: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6 Comments URL: https://news.ycombinator.com/item?id=51112272 Points: 13 # Comments: 2
 
-### [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
-- Source: Hacker News Front Page | Published: 2026-12-29T05:07:33+00:00
-- Article URL: https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/ Comments URL: https://news.ycombinator.com/item?id=51099175 Points: 25 # Comments: 13
+### [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- Source: Hacker News Front Page | Published: 2026-12-29T23:33:38+00:00
+- Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 93 # Comments: 4
 
-### [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
-- Source: Hacker News Front Page | Published: 2026-12-29T04:13:21+00:00
-- Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 194 # Comments: 103
+### [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+- Source: Hacker News Front Page | Published: 2026-12-29T22:09:08+00:00
+- Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 260 # Comments: 176
 
-### [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
-- Source: Hacker News Front Page | Published: 2026-12-29T03:48:08+00:00
-- Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 21 # Comments: 2
+### [String operations are evil](https://boppreh.com/strings)
+- Source: Hacker News Front Page | Published: 2026-12-29T21:29:12+00:00
+- Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 70 # Comments: 24
 
-### [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
-- Source: Hacker News Front Page | Published: 2026-12-29T02:34:20+00:00
-- Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 21 # Comments: 4
+### [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- Source: Hacker News Front Page | Published: 2026-12-29T20:50:58+00:00
+- For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 272 # Comments: 225
 
-### [OpenRouter for Uncensored Models](https://openuncensored.com)
-- Source: Hacker News Front Page | Published: 2026-12-29T01:30:04+00:00
-- Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 91 # Comments: 51
+### [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+- Source: Hacker News Front Page | Published: 2026-12-29T20:17:47+00:00
+- Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 152 # Comments: 24
 
-### [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
-- Source: Hacker News Front Page | Published: 2026-12-29T01:18:53+00:00
-- Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 300 # Comments: 209
+### [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)
+- Source: Hacker News Front Page | Published: 2026-12-29T20:16:18+00:00
+- Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ Comments URL: https://news.ycombinator.com/item?id=51109285 Points: 32 # Comments: 7
 
-### [Humane](https://www.yanirnulman.com/humane)
-- Source: Hacker News Front Page | Published: 2026-12-29T01:13:50+00:00
-- Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 136 # Comments: 59
+### [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
+- Source: Hacker News Front Page | Published: 2026-12-29T20:13:52+00:00
+- Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 76 # Comments: 30
 
-### [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
-- Source: Hacker News Front Page | Published: 2026-12-29T01:05:50+00:00
-- Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 67 # Comments: 40
+### [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+- Source: Hacker News Front Page | Published: 2026-12-29T20:01:30+00:00
+- Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 696 # Comments: 260
 
-### [Inference Cooperative](https://inference.coop/)
-- Source: Hacker News Front Page | Published: 2026-12-29T00:18:46+00:00
-- Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 62 # Comments: 9
+### [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+- Source: Hacker News Front Page | Published: 2026-12-29T19:14:09+00:00
+- Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 144 # Comments: 69
 
-### [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
-- Source: Hacker News Front Page | Published: 2026-12-28T23:09:32+00:00
-- Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 49 # Comments: 5
+### [Troomi: "Military-grade security" for kids, zero-grade security in practice](https://pentester.ca/blog/troomi)
+- Source: Hacker News Front Page | Published: 2026-12-29T19:11:52+00:00
+- Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 99 # Comments: 36
 
-### [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-- Source: Hacker News Front Page | Published: 2026-12-28T22:13:22+00:00
-- Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 175 # Comments: 33
+### [TexFont: A font that typesets LaTeX](https://theblazehen.github.io/texfont/)
+- Source: Hacker News Front Page | Published: 2026-12-29T17:13:12+00:00
+- Article URL: https://theblazehen.github.io/texfont/ Comments URL: https://news.ycombinator.com/item?id=51106701 Points: 56 # Comments: 8
 
-### [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)
-- Source: Hacker News Front Page | Published: 2026-12-28T21:28:47+00:00
-- Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and
+### [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
+- Source: Hacker News Front Page | Published: 2026-12-29T17:06:32+00:00
+- Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 150 # Comments: 15
 
-### [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
-- Source: Hacker News Front Page | Published: 2026-12-28T20:36:56+00:00
-- Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 848 # Comments: 298
+### [Europe's Electricity, Live](https://380kv.eu/)
+- Source: Hacker News Front Page | Published: 2026-12-29T16:56:17+00:00
+- Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 579 # Comments: 238
 
-### [Time to DeClaude](https://de-claude.net/)
-- Source: Hacker News Front Page | Published: 2026-12-28T20:36:07+00:00
-- Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1500 # Comments: 333
+### [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+- Source: Hacker News Front Page | Published: 2026-12-29T16:30:26+00:00
+- Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 237 # Comments: 26
 
-### [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
-- Source: Hacker News Front Page | Published: 2026-12-28T20:16:25+00:00
-- Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 715 # Comments: 344
+### [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
+- Source: GitHub Blog | Published: 2026-12-29T16:00:00+00:00
+- The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .
 
-### [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
-- Source: Hacker News Front Page | Published: 2026-12-28T19:51:59+00:00
-- Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 437 # Comments: 228
+### [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
+- Source: Hacker News Front Page | Published: 2026-12-29T15:45:09+00:00
+- Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 444 # Comments: 115
 
-### [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
-- Source: Hacker News Front Page | Published: 2026-12-28T19:48:43+00:00
-- Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 109 # Comments: 35
+### [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
+- Source: Hacker News Front Page | Published: 2026-12-29T15:33:56+00:00
+- Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 94 # Comments: 30
 
-### [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
-- Source: Hacker News Front Page | Published: 2026-12-28T19:39:32+00:00
-- Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 385 # Comments: 119
+### [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
+- Source: Hacker News Front Page | Published: 2026-12-29T15:16:26+00:00
+- This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL: https://news.ycombinator.com/item?id=51104864 Points: 55 # Comments: 19
 
-### [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
-- Source: Hacker News Front Page | Published: 2026-12-28T19:36:56+00:00
-- Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 159 # Comments: 91
+### [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)
+- Source: Hacker News Front Page | Published: 2026-12-29T14:34:50+00:00
+- Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 353 # Comments: 111
+
+### [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- Source: Hacker News Front Page | Published: 2026-12-29T14:16:35+00:00
+- https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1516 # Comments: 750
 
 ### [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/)
 - Source: GitHub Blog | Published: 2026-12-28T16:00:00+00:00
 - When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .
 
 ## Linux Embedded
+
+### [[$] In-place memory conversion for confidential VMs](https://lwn.net/Articles/1113887/)
+- Source: LWN Headlines | Published: 2026-12-29T14:20:37+00:00
+- Confidential computing—the use of hardware to keep virtual-machine (VM) memory private from the host—was a popular topic at KVM Forum 2026, accounting for about a fifth of the talks. This article covers two back-to-back presentations on in-place conversion of memory pages (between private and shared) for confidential VMs, the mechanisms for tracking this state, and the kernel and QEMU work that remains.
+
+### [Security updates for Tuesday](https://lwn.net/Articles/1116900/)
+- Source: LWN Headlines | Published: 2026-12-29T14:10:09+00:00
+- Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), Mageia (libnfs and sudo), Red Hat (container-tools:rhel8 and gvisor-tap-vsock), SUSE (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, pytho
 
 ### [A pause for man-pages maintenance](https://lwn.net/Articles/1116771/)
 - Source: LWN Headlines | Published: 2026-12-28T20:09:02+00:00
@@ -225,6 +237,22 @@
 - Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-vi
 
 ## Technology
+
+### [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)
+- Source: Ars Technica | Published: 2026-12-29T20:41:40+00:00
+- Reading people info on RFK Jr.'s statements makes an existing polarization worse.
+
+### [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/)
+- Source: Ars Technica | Published: 2026-12-29T18:10:01+00:00
+- Five out of six times, the egg (including the yolk) was still intact after impact.
+
+### [A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/)
+- Source: Ars Technica | Published: 2026-12-29T13:00:18+00:00
+- There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.
+
+### [Film Technica: Our top picks for the best films of 2026](https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/)
+- Source: Ars Technica | Published: 2026-12-29T12:00:15+00:00
+- Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.
 
 ### [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/)
 - Source: Ars Technica | Published: 2026-12-28T21:06:04+00:00
@@ -246,63 +274,59 @@
 - Source: Ars Technica | Published: 2026-12-28T14:00:34+00:00
 - Awareness of predators seems to spread like a contagion through gaze networks.
 
-### [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
-- Source: Ars Technica | Published: 2026-12-28T13:00:38+00:00
-- The good, the bad, and the hype of AI's role in today's security regimens.
-
-### [TV Technica: Our picks for best 2026 shows](https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/)
-- Source: Ars Technica | Published: 2026-12-28T12:00:05+00:00
-- Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.
-
 ## Finance
 
-### [Standard Chartered restores online, mobile banking after month's second outage - Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T04:47:27+00:00
-- Standard Chartered restores online, mobile banking after month's second outage Reuters
+### [Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more - Bloomberg](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVBuUS1IcExrdS1tamFWZFdwWUF4VW9Gb2JXV3h2YldzUFFpQTRzaWNFSTNDanQ1dVUyRTJCa3daRlh2VG1jNG1uQkNreFh4eDQtMmdPREJoMUtuY2pKS1Q2Wmd0RExMQnkwLVlOSmJEc3FjUWw1cFU0RWdDOEY4RldkOW1LUW5TMWhqYUpJb29lSlZRRHFxcUJnUXQxMmxkYXp1VHRQUGhRdk4tZE5HY0RiMlkyaXBvZFhZUTdLb0dEckZJZTEyWVFVT1gzQzNMeGxJbmEtXzlvbVEz?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T23:58:13+00:00
+- Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more Bloomberg
 
-### [ETMarkets Smart Talk | Earnings, not liquidity, will drive market returns in 2027: Abakkus' Biharilal Deor - The Economic Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxQelYzS09jQzhST21lM2h1X3NzSDVBNkVoQzFJUDBPMWlxN2F0M0ZpWkZCMDdabVJBTF92dzBVc1VodXZ6RjVIYW1sc0lzZDVxbm1kc0tRbTkwRTU4bjg3UXJQNncxaUVtOE9EcG1FZnhjendjU09VRUdsR1VVNTlieVptSXJiTWNJWDVEcDNqZW81ZXZHenhSYjNHcFFHVTRMQUJyRWpRX0xNd2NBaUdtdkdHU0xYWVd0MDVYZVVuN01jR045RkFHS0dtaFdRWUNDeEVBR2ZDUTBTcUJEc0RBbWs2Q0JfTjlhbHJlQndZVXVreDJoNGxJVFloQzNBUDh1bzhLRk930gGLAkFVX3lxTFBnVXJKbDRuRV9MbFZPLXVmWkpIRHFtay01b3FSWEZqTXZtelVtV3pwc2xQejRBNjZKdEZfUGNvb3d5X0pMcF9mXzRwczBwalhqckZ5dXkzREstREExWmQtM29nblFnUGNNeE1rb1hIWDVOXzRfZjVaRjZFclVlZkNrdENYWVowOGlUOVFnSFhRdGlsZnVSS2oxNHZoWkt2Q0Z3QWJHMnc3OEZIQjZEb0VSNkVqYXJDVllybldvSklZd1pnVmtlZkY0NGxqVnRWcWZiTDlLZnZLLUdiMWJ6Z24tQjFFRjZfUXEybjZCckduUEwtcTF0QXAtZW9wX0JPT1RmWThIa1N0YmZQMA?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T03:30:00+00:00
-- ETMarkets Smart Talk | Earnings, not liquidity, will drive market returns in 2027: Abakkus' Biharilal Deor The Economic Times
+### [Shockya Investigates Citigroup: Its 2016 Exit From the Central Bank of Belize, Its Announced Haiti Withdrawal and Notices to Haitian Missions - Shockya](https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkYzQzZvNWFobXhsVGEzaUhXc0psb3FGd18xeWhuUzhLUV9tWEVfRzF5ZmwzUUFuU1FNSjhnQ1NoTTJjYndkaXN1elNNQnl3b0F0SFctakVpLUU4Sldhcm1OZnlwRFNUX1N0S0NhdFJ1d1pRRHBtRzBLQTZlVWQ5VFZwS2k5WjZoSjB4VnpSeEc0c21wZEpzM19JX0kyc2sxdFRxR1c4V29VUDRfazdwaFFaTndqRlNzT3FTamJmeFZHYnlTUlNfTDZIb0lqRkhtbUE4aDNwd3kzNENyWXVFRUs0VVQwWTdyaVNVMmRpa2x1VHhqRTBzbjlFOTQ1XzM4bkRHR013cTRTTFFa?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T21:51:38+00:00
+- Shockya Investigates Citigroup: Its 2016 Exit From the Central Bank of Belize, Its Announced Haiti Withdrawal and Notices to Haitian Missions Shockya
 
-### [RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt - Times of Oman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkFJN3N5WTIxckswenpud1EycnRuRldNZ3FwSDQtd0NGMWtHX3l6N0lNaF9tLTJMd1ZLQ0M3a1FSTDNjU1RpUzBRMzhLdWFZWVBVZXBmSmNMUnp6ZGRwSk5NcnFCNzFEMGRfZDV0X2dGWE85eUo2cHpld3lRWkhCNmtCOGtYd0xDNkVJald0alpGNVNvblo1Z2pDZVJBRHN3bzh0S19FcWh1LXpiRlBDWG84VXVUMXhLNXlrcjM3d3FBUkU?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T02:32:00+00:00
-- RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt Times of Oman
+### [Stocks close lower on Wall Street as another pullback in big tech shares weighs on market - AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T21:21:00+00:00
+- Stocks close lower on Wall Street as another pullback in big tech shares weighs on market AP News
 
-### [Congo gold reserves can be stored at UAE central bank - DNE Africa](https://news.google.com/rss/articles/CBMie0FVX3lxTE9FelNJYWVLNTh3VmVLMUg1M0xodXF6c0J2WlZsNnU4eDRJUjZQaHpsQ1NWWm1JXzE0QXBUYXpZTjZ0QVFDRnZxQ2FVeEZhQ1lkd2hSbUQtZURsUURreDYzUG1iQlBkYldKMlctbm00OEFJS2NjTnNoVm52Yw?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T02:23:13+00:00
-- Congo gold reserves can be stored at UAE central bank DNE Africa
+### [Central Bank of Syria launches legal strategy to meet global banking standards - سانا](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yb3JjcjRsRnZPMjE4SVROa25HdDg5VVJlbXo4Nmd0eU4zaWNMU0JkbmxrRTQ3c1dZRGE3ZGF0dVZxaVJFR0x1blgzRF8?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T20:58:00+00:00
+- Central Bank of Syria launches legal strategy to meet global banking standards سانا
+
+### [Global Bank Backs Idaho Gold Project With US$32M & Path to US$300M - Streetwise Reports](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJ1M012SkQwbXE5aUk2YklpTUhvaGp0Q202S0ZraEd2bHpJQWRpRXVaR195MGROeThWalhSeDBTZUprd19oaUJ1SHFFbXpLSXdIUHRFX3VOcEhjVDJJZDE4T1p4OHNjMU9IazJORTlVeFJsQnZ1RXNVZU1EQk5Db2tZZWU3RlBsVnFERDNPbE5SbXhjcTNIZGdTYmFmT0JMWkVEeC10QWt4b2xiY3A0enFkekl4Q1E3MFI2dXNRMGZVZmZBc1JB?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T18:00:56+00:00
+- Global Bank Backs Idaho Gold Project With US$32M & Path to US$300M Streetwise Reports
+
+### [“Hacking Enters the Age of Automation and Division of Labor”: Hackers Maximize Attack Efficiency With AI as Losses Mount Across Global Finance - economy.ac](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsZXUwZVNLcW54MGR3dVdEUXZRQUU0MFVhTDl1aVY0a1lfbTBIY1NyeG1kclVjUFU5dmtYTlZzZWRNbDdSbTZLS3gtY0JVRTdYX0hCdnQ1QQ?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T16:58:56+00:00
+- “Hacking Enters the Age of Automation and Division of Labor”: Hackers Maximize Attack Efficiency With AI as Losses Mount Across Global Finance economy.ac
+
+### [UAE Central Bank Sees 9.4% GDP Growth in 2027 as Oil Output Rises - PrimeXBT](https://news.google.com/rss/articles/CBMilgFBVV95cUxORkpLTVlhWXFkV0xBU1hYVFZfR3Zac3poYS00cEZBZ0hkUEJiMmtNc3U0XzlMUzZrWmFDdnNzU2F0TTUyaUV4c2RmNFRobGw3SjlNUld5amdDZE96MkJ0WjItX1B1bUFVM1FfcUZobnU5M0h1VXp2SUxXZHgtcXJVOFp2QkIwdk9HdTVteko1MDZ0SzNERFE?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T16:02:36+00:00
+- UAE Central Bank Sees 9.4% GDP Growth in 2027 as Oil Output Rises PrimeXBT
+
+### [Syria’s Central Bank Unveils 35-Project Legal Strategy For 2027–2028 - Forbes Middle East](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRmlId0E5emc1M1BrMTlEUTFWWUhDLVk0NmR1Y1JwbXM3dGNadmFoSGFzT3RaNGRHR0xYdWljanp5ZlJlWnhsT2lTXzVDYzAxRm1TSnlHcVlsVFlJcjlrVnlNcUlPNVlpcUtMVmdIYnRSdzFFUGptMExCLVd6bThkQUJDWTltVWtoeGVoYTk5ZGxFLUF0ME8yUFpwVndaZ25rekd5cVdVTnhaWXRQZl82VTdSc3dCU09YXzFIUENCeHJBYmlqQlhRTHdR?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T15:30:10+00:00
+- Syria’s Central Bank Unveils 35-Project Legal Strategy For 2027–2028 Forbes Middle East
+
+### [Three Dutch Banks Restrict Online Services Amid Cybersecurity Threats - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUxyX0lwZWhGYWpLZ2EwZWs4UmxUOHg2NFp5dUhxbUtTVmxJZTFCSmFkanVXTTdYdWNGZ0RLRVo2cm1FSVRVV3hQUWFnbUdRQ2xWcThTVHRLaElDanE2VURiMXVubTR3bTJ4RWFWa1Q0Y0s1OVFTUGhWcUFmVDFXdllFSWJHQ3puUkFsTVZTUWFPcUUxek9WQkdLVXhQaDg?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T15:26:23+00:00
+- Three Dutch Banks Restrict Online Services Amid Cybersecurity Threats Global Banking & Finance Review
 
 ### [Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1ZnQU5Ta3ZLRnBDV3FaV0UyTXpfX3cxb0I1bUQxOXVDeFpiQmsxOHZXZmVHd1hFSmJPN2xrNldfSE1yR2loZW44LWdweWJJem1SMGJDTGcwRmxwREpYWEhzMWNPdEd0aHdWY3ZQQ181ZGV6QlVfMy1nZXozUTNydy0tRUlyeC14?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T02:13:45+00:00
+- Source: Google News: Global Markets | Published: 2026-12-29T14:59:56+00:00
 - Gold reserves by country: Top 20 countries with the most gold in 2026 Equiti Global
 
-### [RBI holds talks with foreign Central Banks on cross-border digital rupee payments - Greater Kashmir](https://news.google.com/rss/articles/CBMiygFBVV95cUxQa19xMDNrRF9JWFVRaUxjYkM5RWdhRXZCZFVtSDFQU21HN19WckZldkFDX21xcTRoVlE4X0JydFU0YmhEVWVfNUxmQS1DV2FId05xaERaaVRZb1BfQkdfV3gzV0g4ZjctSjdySDNSRi1LdFFlTUhqYTNEWEExcUV1dGxJYm8zTXpRLWdUTEpRN1plNUZoZmc0WE0yOEljM001ZlJRb1VvTDZaQ0RNOUUxVzBzcjFVcklMc1plenJEWmJRT29WNkdndnJn0gHPAUFVX3lxTE81enVKVG9iQjZ5S2hxZnBTcmFDNWkzUXQwX0YwdnNPaU9FdC11RUpmQVAxbUNON01xZmRCYjRQbmZTRGZiU2FrOXFMSzJlOWZoTlZucWIydWlNNjFIUHJ0VUtaVFhtbmJzdVlBVGR3TGJiTVllMXl3MVFaeHRYVnV6RWczRjlWYW9oSi1FeHpfUUFZa0hYandUMEQyMEs1NlpVWHBjSldxZkJOSnY3dV9KS0xHVmJoXzlXNW4zM0JReG5zTVZCMmhXcmhEdnBFMA?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T02:11:46+00:00
-- RBI holds talks with foreign Central Banks on cross-border digital rupee payments Greater Kashmir
+### [2026 was a pivotal year for prediction markets. What awaits them in 2027](https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html)
+- Source: CNBC Finance | Published: 2026-12-29T14:51:07+00:00
+- Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.
 
-### [Official exchange rates on selected date | Bank of Russia - Центральный Банк России](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T01:20:05+00:00
-- Official exchange rates on selected date | Bank of Russia Центральный Банк России
+### [Global Gold Demand Reflects Central Bank Reserves and Currency Risk - kalkine.ca](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQck1rY0RkbzdFR0xmVnBMUlNROHhsSjgzaWNKMzBxNGFsMFlkeUVpc3p5MENxd0FDZDlOT0RFNlp2UGgxRXFJbXFuVTFSRS1qdENjMEJvS2MxakJkbXZxRFFYQUJlZE56NkJkZFRvU2pVVzhNUmlCS3A2SWJCNDhjM2FYbEFrY2VKc0RZeE1ZRHQ4ZXVjQkt0N0NNS0swZXBZR1htWmJlWXI?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T14:44:00+00:00
+- Global Gold Demand Reflects Central Bank Reserves and Currency Risk kalkine.ca
 
-### [Standard Chartered Hit by Second Online Banking Outage in Asia - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdS1aeTJORDB0SFBOVk00NmZjbUI5M3hMRC1kZ3FXZFdkeTFvT0o4ZlhteTBEeWJuVzNYMWxXX2lieWwwYVVLWjZCRTJUUUpqYlZpb085eVE0UDlsLTlnaGxtVUNjM1ZHS2pBQUcwdV8xTnV4WGl4V2NfZ3BvODBtWlFiV0xEQ0FfS2p6N1ZwWUNEWkUtYnl0dXU5Wk5GRHc?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T01:09:35+00:00
-- Standard Chartered Hit by Second Online Banking Outage in Asia Global Banking & Finance Review
-
-### [UK Watchdog Warns Against Sharing Bank Details With AI Agents - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMingFBVV95cUxOblprTFFYZU1pWU41Ti1YWEFIQjlYSy1IZUxuWVlNTUFNZUMtQlY3MkNrY1ljdWFwSzFBUTdzaDBpeHcxMXZpSl9ySTF6ZGtLZjFxWWRZa3RVc2puYlh6TkZlZkVFX2lTR1pxd2RucTdLekt0QkFLeW9IdXdKN0Q5YnBaSXYzYzIteXdfQTVNeWZhZ1llZE9OVkl3a0lMdw?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-29T00:11:39+00:00
-- UK Watchdog Warns Against Sharing Bank Details With AI Agents Global Banking & Finance Review
-
-### [Editorial | Israel's next central bank chief must be loyal to the economy, not to Eisenkot - Haaretz](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ2FaMEh6TUxPVGxHWE9BcWxncFZab3dkMGVQWjlGZE13X2dLNkpucjA5NjY0Mk9lZ0tqRW11V0F3Y2s5dnN3SDAzY0hlTEdidmNqbkZpaTg1ZnUyVUpuWTNwTnZjc29WZGpXcEc1V2tleGxCUUFNbnVaNlowSHBjSTRtOFNJQ2IxMWZQZ2dDVjNmcmZ6TWdadXNiVUdacFkxd1I5c293bUJWM3pnNE5aUEFHUkxrZGM0bUdSU3RZQ19mNkhiSlRKbUhDbUswVmFEQU9HSV83QzZqSlF2TDVQbTQ4MFhvLW50Wk1iVjI1blU3bmpSV3ZRZ3BYWDJnZjR6eFppRjNCVGNUZWxLT3JLT29Ldw?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-28T22:56:00+00:00
-- Editorial | Israel's next central bank chief must be loyal to the economy, not to Eisenkot Haaretz
-
-### [Philippine central bank mulls ending bond-loss relief measure for banks | Business World Philippines - newspaper - Magzter](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDdFOEREOXBsRWNvbzZscnZhUXJWbktzcVBWR0NTa1RYYm5BaDhqN1hpMXg4R2Z1N0F4czZvN1N5OXJFWVN0d2l5eGIybE1IUENoLTZNQ0ZHaDBvVFhFQ29JMlZpX2tMNmlOX1J0OWlSTkc1Y1FiNGFfQ3hqY1diWXJVbXZZdGhlYWFoS19HYklGTHZYWXpuX3oxWGhrc3EwR1lLY3drYm4xZFc0V2Y0ZTFuUnNrV0J5WVkxNjU5QXVOa2N5YV9xNld1V01RZ1hSSW5UWUVB?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-28T20:19:31+00:00
-- Philippine central bank mulls ending bond-loss relief measure for banks | Business World Philippines - newspaper Magzter
-
-### [‘Country’s biggest and most dangerous enemy’: Donald Trump attacks central bank over interest rates despite misleading claims about global borrowing costs - AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVFSSG1mUVl4Z1g1aVhlcDY2bFhFUGt3M1NUdXUtNEYxLU9VYllmUThzeWlhUmR0dXZKcFotNmpCN2d3SUtKbXg5WXlGUDlUT2lWRm9pSDJkZzl5c0tPZFNXTjQtWkpJdVNPcTNybWd3a1RqcTAwbnQ0clRQRkxsLUZrV3o3eklzeEE?oc=5)
-- Source: Google News: Global Markets | Published: 2026-12-28T19:11:17+00:00
-- ‘Country’s biggest and most dangerous enemy’: Donald Trump attacks central bank over interest rates despite misleading claims about global borrowing costs AOL.co.uk
+### [RBI eyes cross-border Digital Rupee settlements with foreign central banks: What it means for Indian businesses - Livemint](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTUV3d2gyNUo2b1lvTWFaYU5vYmlldnRhODRlRkNKT1dJbGN3c1BNSFpOaUlHSXROaGVHWnhIcnJldTNSSnNmcmJob1dvWWRJbG1nQ093T3ZSUkZxQlg4d3l3MUVzVE50Ti14T2w2NGhPMWFCY0hLOThJVXptYmZjVjkwWVFIQ2hnOVB6ekE5dDF6OUNzalduZ09QeGxpSmVGbGRsckpCQURBV2JUblZDNHBPVkJwUzYzUTVOeHZJazhmVDhlTnBYNDJwZGJlaUthbEh3eEVoYVlxMTlQaVJ1M1BqbDUydzBxS1lZOXhVOGRhMVdtb2sw0gH8AUFVX3lxTE9NaTlCNWU0LXo3dE5SUzBXOTc2V0c2TFNKY29XSm5RdzlPaGF1OGoxMV9XNEVZUEFEX0JUTEdnSDVBRl9ENFMtYkdrYVR3VTc0UTZLWENPYXVmOTRja3NqQUtZaS1qdnBIY1M3Yy05cFUtMmYzYzVPX3lxUjJrSnFsRFpIR25FcDZ3S3NpQ0Jtb3d1d1k1U3ZtYzVDckU3VE02WHQ4NVp1Q05CNkFIZnJDU1dnZ0pobkxyY3pBNXNra0ZadURmM2JjU0ZnbFVyTVRYRllicFlmQjRXVmdEdHBWeDQ2c3FkTHJaYnY1U3lTMml1Y0FhcTRJazVzUQ?oc=5)
+- Source: Google News: Global Markets | Published: 2026-12-29T14:38:28+00:00
+- RBI eyes cross-border Digital Rupee settlements with foreign central banks: What it means for Indian businesses Livemint
 
 ### [From AI bets to oil shocks: Turbulent 2026 in six charts](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html)
 - Source: CNBC Finance | Published: 2026-12-28T17:31:11+00:00
@@ -314,148 +338,140 @@
 
 ## Geopolitics
 
+### [US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-30T01:21:28+00:00
+- UN Secretary General António Guterres accused the US of breaching international law with the strike.
+
+### [The end of the world? Why some experts are worried - and others aren't](https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-30T01:03:49+00:00
+- 2026 saw apocalyptic predictions about the end of the world. What are the real threats?
+
+### [Adoption rights campaigner Philomena Lee dies aged 93](https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-30T00:47:02+00:00
+- Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.
+
+### [Four dead after storms in US northeast as West Coast braces for more severe weather](https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T23:46:29+00:00
+- After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
+
+### [Export Bottlenecks Threaten Nigerian SMEs’ Global Ambitions, World Trade Centre Warns - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXNQMG9iR08ydFZzdlZsRzhyN1hOd3Nmc1YzSkN3MUlvZkM1TUItTlZLTF9oSUF2eF9ORnZTN09yRXdYVGFvY24waWFidjFqZVBEQlppeGFsUXpJcUxMNDlpRWtPRTVLSjdGX05jZXkza0VqajdYaldKSXNCX04tV1dkNVQ0Y1FjRU90aHI1bmhybGlJM1A2a1ZyOFpweWhNc2tlV2g3Wmt6UQ?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T22:20:58+00:00
+- Export Bottlenecks Threaten Nigerian SMEs’ Global Ambitions, World Trade Centre Warns LEADERSHIP Newspapers
+
+### [Fetterman Joins Senate Foreign Relations Committee - cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSQ0hSOGxVZHJVWEFVaE5sd1FodjY2ZGxLbGhmbG14OEpKZlRzWFE1RDZZYXdvM2JXX2UyVVlxdEZWQ2ROMGkycWcwTWRwMU94eG1VSEVVN3BVRTI2TmphQkRXUWlBRTJf?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T22:01:00+00:00
+- Fetterman Joins Senate Foreign Relations Committee cwibc.co.id
+
+### [Cubans tell of anxiety and fears over what could follow US strikes](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T21:34:32+00:00
+- The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+
+### [Commerce ministry launches 3 digital trade platforms - Daily Sun](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZG15RjV0ZmJnUUtmZ01HSF9RSUdmS054SXhBN01YU2xDWk1jUEw0YXdPc0VIR3dUZTA1bHlyd05hQ2F0LWlKSkQtTnAzTldWeG9r?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T21:03:39+00:00
+- Commerce ministry launches 3 digital trade platforms Daily Sun
+
+### [Trade Policy Reaches a Crossroads – With the Automotive Industry at the Center - Foley & Lardner LLP](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXZQLTlSd1owb0drRkhnTEpJUFNJb3c3ODh1UGQzWE1fZnYtVUFwU3VhQk9IUkJaZkMwdkZsQ3h4UlNmM2E5S0tKdVk0YWRZRnZHVzRMbDY2TC1TRWJ6MUM3Q2FvQklIcGVrZmItU19NcWhUNW5aU1dITnZ0ZDhBNV9OTjM1aFVBU1NyMXgtR21CakZsVDcxTElkb1pMSzMya1lZbHZKcHdEWnpKdUYzRUszaWRGRDM2Uk9VYzhQaElvVkRvdnZraw?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T19:29:33+00:00
+- Trade Policy Reaches a Crossroads – With the Automotive Industry at the Center Foley & Lardner LLP
+
 ### [Why has the US struck Cuba and what do we know so far?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T05:18:53+00:00
+- Source: BBC World | Published: 2026-12-29T19:26:38+00:00
 - Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
-### [UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict](https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T05:11:42+00:00
-- UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
+### [2026 global trade navigates uncertain terrain - The Financial Express](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFR6TnpyUFRUV2h4R1g5TUVVZDNrZnRJV3BnLXJlT0IyOXNlR0daTlZ2SHBDOW1jMUFiZGtIdjdlZ1VqclFJMTVoMDVqanV4V3RoVG16R2N6X1JMYmdqMjZqdUwwc1l4UVRRV3dZNTZNcUI0UjY0NUJJZmpJc1p3cVluOUU3eDk5Zl9XanBRWkEwQjZMVV9MTzh3?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T18:27:15+00:00
+- 2026 global trade navigates uncertain terrain The Financial Express
 
-### [Global economy weathers energy shock and trade tensions in 2026 - Cyprus Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzdOUkRpNE9JZU1qMGVrR1hJcjVQUFNZcmxQY0l3bGg5WVJqX1l1VU9DZG5aNndSRFdYMUMyalhFblpvcTQzM2N3aGg0b05XZWlSaFl4T3FXSFJyMzF5YTctcC1wLUpQYUVMV0ZPSDUyNXViUEVIdDRISjJ5RmJtVi1DOVduOHB2SnJBeHhidjVsenQxbUFzU2UxQWVtSXhRNHNjaw?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T05:00:00+00:00
-- Global economy weathers energy shock and trade tensions in 2026 Cyprus Mail
+### [Govt launches three digital platforms to boost trade - The Financial Express](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGtENlAtTHZkMnZnd21DMnQ4VkgwZVc3ZUNna2ladFRvcERkajd2THlhLUJ4MExWeHZhWmZNNFFHeENYSlA0bjVXY2xrQ001NXk4U2JiWC0wc2gyVS0zVi1CWXo3WEk1Ym43UlJjOWZMdEZfdV9TVDk0WWxSNUlMOU5lMG92U2lKMjVZelZJS3dWT3UzQkJMNWRUTV8xZm5fNHd4c3JNRmdhWVVFRXp0aFpYQjZJVzlR0gHEAUFVX3lxTE5CNUdUdV93TlkzT2xRN2NXd3hyMk54aVdWZXRFM1J0UndTeHBCd2lXY0pWZzAxS00zeGVzOThQNE84R1hrNVlxQ2p2T1AtSWJnYWRfbVNrV2VpNG81OWdJMVNfNlVha09vMUlnN2E5WVhiSjd1TjAzUHdCOXpUSjlNYk84OUxmY2ZpOFREZEF3WHZkeHNTXzN4cGVMMDI4TlphR25MNjMwRXU0QkcxSWJDOFkyNjZPNVZWV1lxQVNMUnFHaHY?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T18:02:36+00:00
+- Govt launches three digital platforms to boost trade The Financial Express
 
-### [The World in 2026: An Epilogue - orfonline.org](https://news.google.com/rss/articles/CBMickFVX3lxTE1LY1BnLUpOWUpZZi15TEJwR1ludkp0STJraDNHT3loT2tEZzVpVTVTX0tydUJzVWhWSTNIZ2wtRHlScDY3YjFFeFBaRUJNS1JaT2pyZHhQNm9YWHM3NEUyRTc1aUZPR24wRzdNbmphazltdw?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T04:56:16+00:00
-- The World in 2026: An Epilogue orfonline.org
+### [Three digital platforms launched to facilitate trade, boost entrepreneurs - New Age BD](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2l1WHVaMjFBTjJOZC1FMVNJaXRnNGg2LWNESzg3d3ZWcHF0dVhjcU1rSXBMXzhBenBlV3FMSXR6QzRDUUx2akxrVUtEdHdkWXYzY2l3VXhMMnZNSHRtb3FkZHVUUzJ2cmNvQVJhUFpLTkJpS0lTZDBBR1FSNE40c0lib3RpTXpaNll1VzZVWFRNNjhkZU1HTmN4VnhmYk02TElhdThodUg3UlNwVWVoT0Z1R3N2SDYwUTdGVGRNa2VsUQ?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T18:00:00+00:00
+- Three digital platforms launched to facilitate trade, boost entrepreneurs New Age BD
+
+### [Eleven-year-old becomes Mongolia's top Buddhist leader](https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T17:54:00+00:00
+- The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+
+### [Hawaii volcano breaks record with 59th eruption since 2024](https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T17:48:33+00:00
+- Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.
 
 ### [US strike on Cuba a 'fork in the road for NZ diplomacy', says expert - 1News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOM251QkJJeGwtYmhWTDRKRXlIWG9VSi10WUR1NUlfdVRpbGd4dS1MTk9hdUVpMUgwNGxtUWRncUd5dGIwY3o3QnhqQ0VGRVRoS3ktbXpQUERLT3NERG1fNUlzaGxNNWU1c1hTd1BQb0Q1bUJJYlRJYXREYnpEU3ZHcnJvVm1FV2FuNmhJZ3NoMENhTktUdkFpN0lTQU41UHExM0Fv?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T03:35:50+00:00
+- Source: Google News: Geopolitics | Published: 2026-12-29T17:27:03+00:00
 - US strike on Cuba a 'fork in the road for NZ diplomacy', says expert 1News
 
-### [Korea International Trade Association to Sustain Export Growth Through Private-Sector Trade Diplomacy and AI Platform; Next Year's Exports Forecast at $1.4 Trillion - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0ajJuWGFmMFV6RFdscXBORkoyTzhUT2l2eWJDVlhTTTRSdmZpSkZsNExjVzFieXBvYW1POW5fM2lCVk93TGk3NUlfcDRjdElXeEUzLWJndThyTk9FY1JnbHl4WDlEakxBdUVqX3Z5dDV6VE9fTEE?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T03:25:00+00:00
-- Korea International Trade Association to Sustain Export Growth Through Private-Sector Trade Diplomacy and AI Platform; Next Year's Exports Forecast at $1.4 Trillion finance.biggo.com
+### [The tensions arising from Delhi's policy on Hasina - Prothom Alo English](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGa0FEZ0xnbWtjTHpNTjZhaWo2cGhZZnh2Vl9ydk8ybF9IS2I0RThJcEZNNHVseG5ybzBMZUVlZUhWdnJXMkV4VGtpNDZoSjBJdlhxRlFWUC1VbFhDUi1J0gFsQVVfeXFMUDVRbGxVWXdRMW5iMkpvbFp0Mk5XRm1raUdJejVnOHJqX29oTTZTcWxJMUJTbzRHbmJsQ2ZHN2NocFVWYWZ6cU94eUJhOHcxLTR5NmM3UUZobUowdGZpV3BqOTNrbVRFTmJSUlBZ?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T17:11:57+00:00
+- The tensions arising from Delhi's policy on Hasina Prothom Alo English
 
-### [Trump said Cuba's drones and weapons were a threat - what do analysts believe?](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T02:49:28+00:00
-- Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+### [US Strikes Cuba as Wall Street Weighs Trade Risks - cwibc.co.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwUjFDdzhIamx2cTRkWGxLcWZScGhSVWNUZzd3OXh6V1dUNmhDdUtNaTVjVVBYYzdsQzVQV2pYYTVfTmZFWFFuUWhzNFMzX0dxRk1kS0U4bF9ZSGRaOGZN?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T16:53:32+00:00
+- US Strikes Cuba as Wall Street Weighs Trade Risks cwibc.co.id
 
-### [[Editorial] Prepare for Growing Foreign and Trade Policy Uncertainty in Trump's Unpredictable America - 아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HNjJqdDFERUl0UHgxVnZGQll5Q0hEQV9vc3pKallNaFlDVEc1SDVJVC1Rb0d1dnFrSFhwMndCQU1BWWZ2U1RKdVZ6R3ZNX2JMLUNMZkI2Q1ZRUmc1TzhaTW5kOUQ?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T02:00:00+00:00
-- [Editorial] Prepare for Growing Foreign and Trade Policy Uncertainty in Trump's Unpredictable America 아시아경제
+### [Finland's president tells BBC how Putin apologised for downed Russian missile](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T16:44:33+00:00
+- Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 
-### [Azerbaijan’s Strategic Diversification and the New Geopolitics of the South Caucasus - trendsgroup.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGNvNHFCdDhFcTJoemJzdUNQcXJHanVEc3lRZm10NF9xUVpjWXVNQkJudVluaUhBZldkcnZ3bjRKaXhlV252R3VLQVpiZWpMY1UwU2JSR29td0gyQWowY2R6QlUwdWJyX2gzQW5wWmNHODVJdUQ5Y3FEbTNlYWllblBhTE5CVEFDZEw5YW82a1hXX0w1MjMtR1FyQTlzdTF2eXFJN3RkVjcwNFR6SW5ZZEZsNXFKdVE?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T01:56:14+00:00
-- Azerbaijan’s Strategic Diversification and the New Geopolitics of the South Caucasus trendsgroup.org
+### [Türkiye’s Foreign Policy Priorities in 2027 - Caspian Post](https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2IyN2dtNTg5OXUyQm91bHdNQllNQmJCYUhZMF94RjdKaFhxRDZTWUpyRzNjak5sRWozQ0laYl9mTXBRc2NfMWtscWpJNXpib2lycXNGSnA1cVJPZ090N1ZYdExQRlJmUnpkV3c0WFJNVmhpRHphR0R2ak1PYXhKUA?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T16:24:52+00:00
+- Türkiye’s Foreign Policy Priorities in 2027 Caspian Post
 
-### [Democrats push war powers measure after Trump's strikes on Cuba](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T01:41:10+00:00
-- Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
+### [North Star: Key International Trade And Investment Highlights Of Canada's New Foreign Policy - Legal 500](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcVROR3E0cElqdENGMXZaNWRSUTNUUUJ3bTJoUVl2Z1hsZ1BsdkhBdmhxTlYwMFVxV0ZPX0R1TzFXTmx5bEhLbGRCRk5BYm9SQV9rdlV1YWhPeWxqcTNxaHhfTFZ4alpsU3gyS3J6U3BONkcwN2pHbU9WNDJBWUZrN2dJLUVFd1FOOEFuVkdCZlNHUm5GUUZ2VXBwVG40V09Rb0E2TVpDLTZNOUdwNGV2ZjJZR29MbTFxdk82OUFvR1pFYkQ2dnNsSlMyUExhVG4tbVhzazZvZ0NidU1QS0pkNExYLThsM25y?oc=5)
+- Source: Google News: Geopolitics | Published: 2026-12-29T16:03:30+00:00
+- North Star: Key International Trade And Investment Highlights Of Canada's New Foreign Policy Legal 500
 
-### [Proactively shaping the external environment. - Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZ3pIa256UVA5RGpIV3lKemZxeFlQeUZrc2l6eThSOVJOSnplVXpQN19qM0pyeGtobzhxTFh4SFRpWkpQMnc3XzVDWnJyeUM2TER1NHlwSkF6Q0Z4LWprTWRCODQzdTlHdkdYaVZQbi1saUE?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-29T01:33:58+00:00
-- Proactively shaping the external environment. Vietnam.vn
+### [How the rivalry between the US and Cuba began](https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T15:02:48+00:00
+- The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
 
-### [Bombs and severed ties: What's next after US strikes on Cuba?](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T01:01:47+00:00
-- The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+### [One dead and five injured after California Sikh temple shooting](https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T14:27:41+00:00
+- Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
 
-### [How Canada is turning its cultural hits into a soft power play](https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T00:08:40+00:00
-- From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-
-### [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-29T00:02:30+00:00
-- Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-
-### [Economics of Recent International Trade Agreements - Daily Excelsior](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWJDcWFvbXcxWFpSWHlDUURNYnBVenVtSU15VFBVRktoZURSeXlweTZjS3R5ZEFNdEZHWVhLZk9Ub1BMMk9lYTVxVWxKeUxNeVdZa0RGY3plbkg3cTZoblVNZkptZDVKYlkyYW1NcHF2ZC1EY2FHRWtqYlE5R0txbldLckdIaE9jX2fSAY4BQVVfeXFMUFZWOFk4UXJMMjdWYnUzRzJ1Nnh5X0RzdE5hUlRmQ3dyYVRBZDJkS3lmVFdWRzhCWDVfZVVzSFE4QWJYelVYRzhiTW9aWWVGeS1ULTJvS1pMN1BpTTZwUE9ReHV0dUJlTXNCaThOU2t2bjduRmR5ZU5Yc09WV01heF9idU1tN3RCejlSaWJUQQ?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-28T23:29:47+00:00
-- Economics of Recent International Trade Agreements Daily Excelsior
-
-### [Türkiye’s foreign policy priorities in 2027 | Daily Sabah - Daily Sabah](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDBGR3Z2SE9KWlVrN2x3WTdJRnFmSks1UllRUjRDNV84d0F2QkM5Uk82aXFfbjB2c1Q2UWZZNzVhRnFsRFBLWUVmRzZaZnl2aFFsdDlEdW9DVG9IN0RBRzdfSHU4alFSWlZNeXY3NzdFQXVHWEFBNVdjcnhBd2M4UFowVnB0ZHd1ZVBR0gGQAUFVX3lxTE0xalFnbWYwcm4tQnFBVFgySUg3U0w0WmdhSzU4OVBLQ25tTTEyNGVMVDJsTGRVYmpMXzRtOU1aUDFuamdEYkVCOXotaTJwR255RkN6b0NPRk01eThGTldyVmFOWnlEb3EtWmJuS3ZCVU9fTS1ic0ZGY0lxdndVTVJ2V1ZkSGxNUVlBZm55VC1haQ?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-28T21:05:00+00:00
-- Türkiye’s foreign policy priorities in 2027 | Daily Sabah Daily Sabah
-
-### [U.S. strike on Cuba was almost certainly a violation of international law, experts say - The Tribune-Democrat](https://news.google.com/rss/articles/CBMihgJBVV95cUxOejQ5SnpXck1qOGY1VFdESFI0QXZ1dWxaQllIWmJhYWZyVmY5Z0c2bE05U2lJY195WlpVR01tVXVrT0xhVnpMTVhDVnFBbmloUWppdVgzWllIel8xM01QQkloZDNubGJCb0x0cV9qcWozcXp2WGxxVVgtc0R4eXVab1dqMDFlRWxNZ1lfSGdjLTRoMGdTOTVCVFUyM3VmUHIyX0lFRWRZVzZQcUpzSVBDbzhGWU1vVWN2dnVVLWRtWF9uQmRnSzJFa2VNUHNZNXcwWkNXVnZ1M0UzblJBQXc3dUlBX0VGYjZxWHJTenoyekxxdlJyTjBnLTF4cmNoTUhLcndyZ2p3?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-28T20:15:00+00:00
-- U.S. strike on Cuba was almost certainly a violation of international law, experts say The Tribune-Democrat
-
-### [Putin admits Russian cruise missile entered Finnish airspace](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-28T20:03:17+00:00
-- The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
-
-### [Future Center - How Trade Agreements Are Setting Legal Ceilings on AI Regulation - مركز المستقبل](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd1F2aUpGWHNQWmFndjBub0xXZ3ZxZzdNenU0aEU1dWtWeEtNbEJERWhsaUhqZmJTMWZRZ3hKTS1XSl95Ukk1ZDhiSTFWRGZtcEpNLS1NTlFET2twekdZbWhRcUpQR1k4WkdNRVRlZmFvZVhiOVpsb2NGM2gydS1VWWFFbHh3RE1tci05QTlyM3F2SDZINXlya0JteGN4LU9aSDZNd1FvUEtqSF9TamoxSWxzbTRYbmZjajhLT3pCcTQwWEZHYXJSVFFJTzlPWHB0d05pcU5nNEt3S2NXNUM4cGR2bUR0a2t1?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-28T19:30:00+00:00
-- Future Center - How Trade Agreements Are Setting Legal Ceilings on AI Regulation مركز المستقبل
-
-### [Global Summits to Watch in 2027: A Reorganizing World - Council on Foreign Relations](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDhxSnJrTDh4QUlCQjJTM05neVhwOVB6RHZYWlozTzhndzZZLWdtSHNDSDZZbWgtVjIzU0g3dXdpTGt4TE9zeWRYUFNDTEsyTjdNSnl1VXRJV0dnTVYwa3lWZm1FUnJxblBva3k1dF8tZEJDMTZtcE9sdWpYOS04VV8yYmw3NGVZ?oc=5)
-- Source: Google News: Geopolitics | Published: 2026-12-28T19:19:07+00:00
-- Global Summits to Watch in 2027: A Reorganizing World Council on Foreign Relations
-
-### [How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly](https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-28T19:00:14+00:00
-- David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.
-
-### [Cuban drone pictures shared by US 'underwhelming' - analyst](https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-28T14:47:15+00:00
-- The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.
-
-### [Why has the US launched an attack on Cuba?](https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-28T14:19:07+00:00
-- BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.
-
-### ['Everyone woke up': Witnesses in Havana say they saw drones and felt explosions](https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss)
-- Source: BBC World | Published: 2026-12-28T12:07:00+00:00
-- Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.
+### [Ukrainian pilot among four killed in plane crash near Nigerian airport](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss)
+- Source: BBC World | Published: 2026-12-29T13:52:30+00:00
+- One survivor was recovered after the plane came down on Monday, authorities say.
 
 ## Business
 
-### [Golden Feather Exchange Ltd Launches Global Strategic Partnership Program to Expand Its International Fintech Network - Macau Business](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQlZwdnYxVEx1WWU1MGRpeXpXRWNRa3dVWXY3Y1ppRTRxNmh2QUxTeGpuSGhrZW5KUlpTWXRrd1d6VUVRTGREX2p2S1E4YU5EQk9HbUdvSDJuZDZQVFBCMmk0cEJqVWgzWTNDZmtudlhFcDBuY09wR3NzZEpfcmc5ZGo1QWZscGNjUmVsYlpjRmFFUXYxZEd5T25uMWRSUy03UVFGekRDcV9HQlVJeUV4ZEtGdUI0bWp2eDJpdm9KQTlNVjNReUVJdWppQUpYLXpCRWNtTzhLSnhxbTRl?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-29T04:51:19+00:00
-- Golden Feather Exchange Ltd Launches Global Strategic Partnership Program to Expand Its International Fintech Network Macau Business
+### [FBDT: First Breach Inc. filed SEC Form 8-K: Leadership Update... - Quantisnow](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDZwRU1XZGhveGlpWW1rYVVCU3A4azVaMGc1VmxJbEw1NWd4a1B3dzBoYXA4VUJIdWNuYmc2TGRCbHhyRmRCbHJvTFF3RDBlUnh2TWIzUWFDVkI0QXBWLVdWOGFJREtNbGhwdGVCeHhDdGN2V1k5ZEJJNFJLNDhPM1hEUmNfeWpsQm5mUDBxOVU4NjI4d1YtbHQ3UFhxQjRRM3M0Q3F3?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T22:35:02+00:00
+- FBDT: First Breach Inc. filed SEC Form 8-K: Leadership Update... Quantisnow
 
-### [The Smarter Web Company (LSE:SWC) in Focus: Commercial Momentum and Strategic Execution in Focus - kalkine.co.uk](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFpXY1Q5aWlCRW00M2ZvaXdFcFo4VjM1MDM5OUhHOTgwNHZoMUdvMXJuRXhVZ1FHSDIwNDJISGt6WXVqMkRsOXJQdjl0OF9JZEZyN1NFNEZNZVp0YjdjMEJvYzdLaTVqNktFWTlOdl84OWR2ZWo4Z1o1elZseVp1bGprWXlRV1BvLU1HSElybk9DX2h6b24xMW92bWVWSW9LMWF2ZmdPTjJuNElQd3FpVzJzUlBISjlUMTZpVlVsVDZDUklmdDE5TmJB?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-29T04:51:00+00:00
-- The Smarter Web Company (LSE:SWC) in Focus: Commercial Momentum and Strategic Execution in Focus kalkine.co.uk
+### [Valley technology in 2026: Data centers dominate debate - The Business Journal](https://news.google.com/rss/articles/CBMidEFVX3lxTFBXREtES29MTVh0SmNWR1FCQkhHMFBHYVFFbXo3b0ZDSFFTWEQyUldJdm0wN2hITWtSbXJZQjYwTktjX19ZaE40Q0dXUi1idmZLVE9oYi1jcmlOdER1V1k2bnAwbWVzSVBaSUlqZnI4M0x0X0pu?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T18:24:51+00:00
+- Valley technology in 2026: Data centers dominate debate The Business Journal
 
-### [Top 10 Best Strategy Consulting Firms In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFVxaGdwbHBhc2RGTWxEeUllUENaVzlhSjRYbzF5ci1KX0ZxUzZfbnhZRkM5QmluMlNuU1FjNDdUUnVjRllJVHlfNXJDemVabWpNMnI4WUpBc29ac3hPdHk5UnVaaTRpUmRVLUczQllyZ3lqcVNfTDFkSnlFdEpYR2xfRDFDNTRPUW5zX0h4NndwNUo3?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-29T03:38:19+00:00
-- Top 10 Best Strategy Consulting Firms In India In 2027 Inventiva
+### [Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma? - Livemint](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSzg1eGxpSDF4aHlncmVCM2R0bUVDdG1Oalh4UEtIWE1xU2FDQ3dtb0tpLWJ2ckVjVTltMUdmZlVpSnBCODdhMkRkMjRVeHdKOVRFaTUwYVpFNlF6TTlpUm9DVk9wTVVzS0l4WFB6aGxNLXVZSEJEcTN0dWtCZUI4NVdEakEwSTRUNnVUNS1sZkF4SDk2eDVnR1RsT1FwTW1HY2tsLXZFd1R6MzBqVlE1REFqM1BRMmhPY0N2di13ekthdDdMVU4wNXZ0Nm9zMWdtYU5QZ0JpUFdjTUxsNU1YZzhTcndhcXdDNUHSAe8BQVVfeXFMTmlGdmVQV1VJRkhNMDZ0REt6SGx3NmtOcEMyVnB0UUUtRWVMZmFkOGdDSDF4RDI1dGtFU0xKbFZoM1lKQll2RUhyN2xDeS0tOHpKQUdrYmtxYzM1ZklIY2tXMkZrS1ozOFo1a3JGZG14S0NLWm5VaWZfMVk3S2JzMHl6VEliaUpJeGVUM3ZLODlfdml1ZFdoREJIVzdrTzBibnYxUlhiY3Fmb3E0REtVRWNqT0xaRGZDVmZtMDFvVm50UnJXUWVPVUpfM3pmUHprb1laYnJwZEJCT2R3ZnZnVzRlNzJCOGowT2RzX1BrUUE?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T16:47:05+00:00
+- Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma? Livemint
 
-### [NIA Partners with MHESI and Axelera AI B.V. to Advance Edge AI Technology, Develop Thai Talent, and Drive Chip and AI Innovation for Target Industries and ASEAN Markets - The Sun Malaysia](https://news.google.com/rss/articles/CBMisgJBVV95cUxQYXllY19TQ2hRSjdtWlRUcExjQkRJX0NkaWM1c0w3SDRMSTQ0VUlfYldTUVZKQ2czU0kxcHRsaEFyTWxDRFo2dnZTNG5wQkZUMmR2QUxVZXlMa1p1NzlEVXpyMW5YXy1FcUxiSmMxNU42Y0RtbVhKcFZoRFRXYXJTYmRtOGJNUHE5Z0Fwc2Rkc1VzMGs3Ymg2RkNWZTRRMjl3V0xITi1fdXJmN2V0QVdORDR0b3libkRwanhOQklBN19hX3Q2SjFsMmE4Y0c0VmtaM0dnQW1icmFFcjZJb1F1eWtlSUoyMDV5S1Rmamg3R19WUXVnT1J2Vk9zSGxpeUxtNGJVdXRldlF2Zll4YUppZHRnYnN3QktWR0JuR3BnUC1SUGFHYUp4MHBfQXFlalpxV3c?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-29T02:31:06+00:00
-- NIA Partners with MHESI and Axelera AI B.V. to Advance Edge AI Technology, Develop Thai Talent, and Drive Chip and AI Innovation for Target Industries and ASEAN Markets The Sun Malaysia
+### [Metavesco CEO Issues 2026 Year-in-Review Letter to Co-Owners - TradingView](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkZISVNSeDNXSW5vVDlQZkR2YjkxLTlDdWNWbmFaTDhNa21nOGt6c21ZczRyTktWU2lCanFIMlNJMWd4dVdJN2t2Y29SdzFXb2xESklvdTg0U25lc1E2cUtfeEVUM3BONGM2a1o3dDN0c1NLLUYzUlZJMTRxTmx6cnNyU21DZEMwVDR0T0tTb2JsNEVzRExwVGRxbWhhaklZdFZDemlNM21uY3FqLVdLN2swbXc?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T15:48:41+00:00
+- Metavesco CEO Issues 2026 Year-in-Review Letter to Co-Owners TradingView
 
-### [SEALSQ plans to spend $150 million in 2027 as investors weigh dilution and uncertain revenue growth - Latin Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxObXlzSTNNZ25rM0hmN3RpQ0xjb1RHRkt3VFpJaFRDejFoMmJaYUEtTTAySXEyeGVSUTRhTzdqWmFkOUZhUVVEdmlCX0w1QU96LW5XUE9GRlIzNHdBbjV5cmxfOTktTzU2d3MxQlhRSkJ4VXFES0lKN0hRNUowQm1pVDZPRTJkS3hRUkhzcg?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-29T02:27:46+00:00
-- SEALSQ plans to spend $150 million in 2027 as investors weigh dilution and uncertain revenue growth Latin Times
+### [Peer To Peer Network (OTC:PTOP) Launches "New Year, New Network" Campaign Encouraging Professionals to Turn Forgotten Contacts Into New Revenue Opportunities in 2027 With MOBICARD(TM) - TradingView](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOV3dGSm9vbWhLLUFkcU9pdDVHMGtiNFpTay1PNldvbGF4VGRuaHVnbmdOMEs2TC1XT1ltZnRPYTE1TWZwcU03QmRnRFV0Y3BRRXpqZWZGWHU0M2FlRzI4anpyOUlYNTc0YnFxM1I4enNVQ1lDamJpV1prUGpITzJNalhNcVlGWXpYcEYyUUVCRnRXSXZfdWhUV3poNW1aSk5OQTlXZGNhdm5LemQxSmFuNVZyWUdzYXV5MF84TURhWUo1V2NjUUM4Mml5MDFQOXA3b2xPeTFKNnRZa0tieVNldTZDbHhKTWJFMy1fdHl4OUNjSk5HV1BqUUZ3QW9Zc05vTl9zY29HZEttdVpzenFyek50N2NnWkUwQXdfSkdvSzFfckdtQW5abjA1TUNqVUhsZ1R6N1lpUG0zTEF1Y1RxLU1VWk1lWGY5U0pucjdxcFJYQVJEWmFrOA?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T15:22:30+00:00
+- Peer To Peer Network (OTC:PTOP) Launches "New Year, New Network" Campaign Encouraging Professionals to Turn Forgotten Contacts Into New Revenue Opportunities in 2027 With MOBICARD(TM) TradingView
 
-### [BioScience Health Innovations Receives Remaining $125,000 of $250,000 Research Funding Commitment, Advancing Product Development Initiatives - The Detroit News](https://news.google.com/rss/articles/CBMimwJBVV95cUxQckRmS3FMSGRadUotVjJmUnR3dGpGWkRSdlFGTjBNWm80NEgzdUpwRTJHcTdFOXVwc1BUTmxpZXNoX1hlSjdUak9Zbkd5NGZxNTUyZUlwckd0UFltaFpZMzBvckpYdzY0WHY0a2FfSGFielBIb2NXUW9jQmZlUy01RGZzaTdWMmhaaWJLTXZDcjZYVGdDWE4yeFduNGI4eEN2elluamZNWFc3ZGRELTlTbTZUQVlrQlh0UlFzcUlYT3JEb2dkRXpaRjBjRlMtWmxmZk1yZTh4Slg5eVp0TV9EcU10NHBvUmNhQ3d0dzYtVVJDdzJuYjd1b2VZS3YwTGJzRkhuX1RPOXhxdDlOdV9vUFJZcUgtY0hzb0VN?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T23:52:02+00:00
-- BioScience Health Innovations Receives Remaining $125,000 of $250,000 Research Funding Commitment, Advancing Product Development Initiatives The Detroit News
+### [Juno Industries Qualifies Across All Streams of Canada’s Defence Drone Initiative Marketplace - TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVM3eFVzNmx5Q2VzV0xnNzRSZnh3alB4QTh4ZUdkRnRJUWVkem82cU1iNDJSN1NsaWVuejBTaEV2elczOU10aUoxVHowZXJXYnJMTjVBMUIxaE1CVjJ5QVl4azhmRnRwbU1zUmVlOENISTJaaE8wZ3lnMnRpM3JEY243VldMQkw3MW9kRDAxNUZrSUgxT3RrVzlWZkRveno1Qnd5WHFSdDByYS14dG41aFlxRlBVSEhwS2haNzJMVFIwc0d2cnozVG5xSVI2NkNodmN3TGk3aXhPSnExTF9BbERsM3dYVkFKajNV?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T15:11:04+00:00
+- Juno Industries Qualifies Across All Streams of Canada’s Defence Drone Initiative Marketplace TradingView
 
-### [EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement - TradingView](https://news.google.com/rss/articles/CBMigwJBVV95cUxQS092QkFxcnBlZnJ2emRMZml4UmhKZnVKTDlVN1dXcmQtNXE2enZaanZtVExvMlVwTU9PTGw0amRrU0hib2lNSl9jWFBFTUpQVmc4OElxNnF5REJveDFUUF9KMThQa2NZR2I4engxSWF1eUVJZ2dZcXEwZTRwZXRweVRHRXk5OVlqZzNJQVgxdnBnSmtaSy14dUZiLVRRYnk4aXoxdmlpdi1fLXhPdUFzM3JDOUNTclVQUDBTTjdsLU92ZUtmS2M5VXlZSW5VS3JObTFzQ3BOcjJkckl3TFhXTnpTaGR2bExnRkpQSktJamU3bEtYdFVvOXhZU1lhRjZpeGVN?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T21:05:00+00:00
-- EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement TradingView
+### [SafeSpace Global Announces 90-Day Extension of Strategic Agreement with BMRT Security - The Manila Times](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQV91LW94Y0NsYWFXM0xRQlIwclNITWJoWThvVEM2RGYzbzUyRmhLcVNEZGNPaC14NW5uU1c3YmJuOHdtUV85NDd4aC1yeGVVc1NKbDZ6T0NPbGtrUFlPRVR4SkxFRUtycFFXeUQ2V29zWF9md2RKcTFYbWRoQV9uZEQ1MU5qaFZLcmhBSVNHZ0kzcXljUExWMk55RlR6WVRBQWg2V0RjWWdZeVNWem5jeUdzRW9oZk5aRm0wZkJ3NnE1THFLa3c2S0JodzVNUC1aNF9nTTZ6M0traTRDUTVZdXVJMmZnWndCcVVWMjN2SHLSAfYBQVVfeXFMUFQyNm9KRFlyeVFvMkRTbS1KSkxHek14bmZJVWJWODVxZ0g1VGdabE1KLTRYZ1BTdTY1MXNId0tTVWh3bHpYTFNnMGNpaE9ma28zY2JGdHFOSE5Jc0VjUHNjcFBoVjBuVWwxVGs4RW5qZUxCWkRONFVQWDBGZUFWNE5XYkZ2ZHBRaGdIanczMVR5TTJVeDNMMGVhLTBLNFNpRlpPc3BVenAydGoyRXdncFRJYWwxdnNMbDEzSUM0RlZfbGFuZzduN2lKVTVtY3BoWFlaRDdkanBFRTB5QmdMaWt5bk9ydTRYZk9Xd1hyZ2htdWJqY1ZB?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T14:24:28+00:00
+- SafeSpace Global Announces 90-Day Extension of Strategic Agreement with BMRT Security The Manila Times
 
-### [Korean Startups Need a Second Investment Case Before Scaling in China - KoreaTechDesk](https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0FlRnVZS3FCcWZ3ek9nN1RoRFlzQkNlR3dOQllGS3NQMGxPbUtLa1gwZWRfWFZhSEJsOXNOUGh6U3E2S2FyNHlCbTFGZzhZRjYxMUYycjZScndEQkp6X3FMYlpKcTUwU1lCOU1sSE1ZUWhlUVhuemdVVktsSEczamtB?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T21:00:00+00:00
-- Korean Startups Need a Second Investment Case Before Scaling in China KoreaTechDesk
+### [T3 Defense Subsidiary Tiltan Expands Into Germany Through Partnership With NEX42 - Business Insider](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaWU3aHBFSVY5eS1qbUFweUhFQk52WTVIOXRDRlhMRElEMllPMEsxbVF6aDMtVWRKdjRoTUtzUVU4NXZqNU5QeW5ZeFNkcUg0RjlGbnZUY2k0UWxTUGdVZzVtUXVEcDZQR2Iwa0RMZ2h5WWVma0xlUkNMM2ZoWmRjdjExUXktMU5fQ1ZTZlM4WmJRNzZqc1VsbDJyZi1CZUUtZ0VGYlRoOTdZMXN0QWFvVWlLNUd0eFJRaHdXQUpRaE90TXo0VXp0bmlDZ1hFVnpHM3BvbUJfeWgyQ0lvZ0ptcFBBS0tXYkFXVHJtbTZ5QUhodw?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T14:00:00+00:00
+- T3 Defense Subsidiary Tiltan Expands Into Germany Through Partnership With NEX42 Business Insider
 
-### [SEALSQ Corp. (LAES) Stock: Fall Despite $150M Quantum Expansion Plan - Blockonomi](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXpRaFJyOHR3X0tKNFBsUkJvUmFLZ0NpWEY4NzNucDBNY0NTdFNsSlpjMHhweEl5YVdBZUZlQlNvOWJXYmJ3aENrVnFJNllhODNBdGVyTXZFTVUxalU0ekNLT3FNRWdkZ205T2k3MmVtaTFMV3RHLXp2X25iTmktanBROHVodXlRd3pqRjFjS0s?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T20:00:56+00:00
-- SEALSQ Corp. (LAES) Stock: Fall Despite $150M Quantum Expansion Plan Blockonomi
+### [ClearOne, Inc. (CLRO) Engages IP Strategy Adviser for Cortigent - TradingView](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGpmNmdvSUI1Yi10ZFJEcDBJcDV1Ung4dGpweURBazluWFpTemh0bzhJb2otQ1JYNGZER3ZFMzFqQVROdWJjNFpWVldLRU9nNlBlcjdNUkJCenFhWU5FcHg3MHNXUFVKWUtYeFcxV2s5Qi1yS1dMU2k4bFhWSGpOcm9uOTBLSi1zTzY0MUpzZXNtZXNodFRpd0wyRVBDYkRaUXN6V2otOU9tbkNQVEt2dFpzSmFXYVBiWGlZSHN3?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T14:00:00+00:00
+- ClearOne, Inc. (CLRO) Engages IP Strategy Adviser for Cortigent TradingView
 
-### [Froedtert ThedaCare adds executive to head up digital strategy - The Business Journals](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWR3NDBacFBuWlRUbTNPM29WUjR1TjlLSEkyWngxYVl3SzNQdkpNNHVEVEdNUlpFYjZUcmlDd2JENDZaTEpVR0lCNGlLOGpjbGJ1WGJHa2podFRMTjUyUkZzTjZBT0xHZ1VkeUtNMm1DWjVwZ2lfQmc0QXFqb1c5R2hNcmF2SGhyWEJMdl82SFZaV2ZOYjV3dk8xVmk3NHJsYWdqN3RZQnVPcHRE?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T19:52:00+00:00
-- Froedtert ThedaCare adds executive to head up digital strategy The Business Journals
-
-### [Tampa-Based Squeez Secures $1 Million Investment and Strategic Technology Partnership with Qentelli - Newswire.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeUIxaXUwT3JQS1J6aWhoaGlqTURLcmpvcHpCdm5IUE81OFpQTll6TGt3TVIyUHNlNklWTzRjNjdSV2JJdm54a3ROWGVlUGd0NERRQTdpQ0laTE8tWXFHOFVxM2lhNV9KTV9aZEZGaUp3QmNiZEYwX1ZwRTI1SUhSbUExOUh6cUhsWnVzSDdidDlqQ25lZ1J2ejJkM09XdHRMekY3NjJsRlN3VnhaQ0xXeFZXaUt5cEM4bm12MmFMd1hydWtVcXgxWWJQZlBGcHRLUk42T3pibk9fN2JzX2lmbGJNenQ?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T19:20:00+00:00
-- Tampa-Based Squeez Secures $1 Million Investment and Strategic Technology Partnership with Qentelli Newswire.com
-
-### [Suhani Chamankar at EY: Business Outcomes Before Technology - Business Viewpoint Magazine](https://news.google.com/rss/articles/CBMiakFVX3lxTE10b2pTWUFYVlpWT2RRWmYtS0dINEc4QndoX0JqcFpPRzh3X19rQXRfc2xvbWd5eEYxSXBYVDRoNEt6NVVjeWJreHFrMU1CZU1ibkZtWXE2ejFKWmhpQ1B1aWZXRmdOQkl0aFE?oc=5)
-- Source: Google News: Startups and Business | Published: 2026-12-28T18:30:25+00:00
-- Suhani Chamankar at EY: Business Outcomes Before Technology Business Viewpoint Magazine
+### [Press Release - Mining.com](https://news.google.com/rss/articles/CBMickFVX3lxTE9QUGhia3VSaWZfUjRzVmhBS2tKVFlUdGNObGE1SVJaOVBLQjl2RF9GNFZjUXZmQ2hLRjJMcXJ4MHFUaG1sMmpyT3ltQ1ByRXVMTTBvcE5WQUwwZlBBZUc4ZXZnTi1SSzQtQ3dXMFJfQU5aUQ?oc=5)
+- Source: Google News: Startups and Business | Published: 2026-12-29T13:35:37+00:00
+- Press Release Mining.com
