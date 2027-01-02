@@ -1,820 +1,928 @@
 {
-  "generated_at": "2027-01-01T01:31:55.076633+00:00",
+  "generated_at": "2027-01-02T01:28:46.613784+00:00",
   "timezone_note": "Timestamps are UTC; ChatGPT should present dates in Asia/Tokyo.",
   "window_hours": 36,
-  "item_count": 108,
+  "item_count": 104,
   "source_count": 14,
   "failed_sources": [],
   "items": [
     {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T01:08:55+00:00",
-      "published_epoch": 1798765735.0,
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "North Korean Economy Recovery Fueled by Russia, China Ties - Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOME8zWDN6Z3lGdmhFd044UDFHMjNVY21kWXdLTzVFTFktR2pzdkhyYm9kcjdYdGl2NFEtdzYtVDZPNHBKazRILXF3YWNXSWxCSTcyTXFQWnBGbnlVdUltMEo0a293Tk5NSXdkMERIOF9peGQ3b2lUNEZla1Bkb0dqQXFFMXN1RjJiOVpWdHJ4LTJnZXJIYWpqQk1Qcw?oc=5",
+      "published_at": "2027-01-02T01:20:57+00:00",
+      "published_epoch": 1798852857.0,
+      "summary": "North Korean Economy Recovery Fueled by Russia, China Ties Global Banking & Finance Review"
     },
     {
       "source": "Hacker News Front Page",
       "category": "software",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-      "published_at": "2027-01-01T00:47:08+00:00",
-      "published_epoch": 1798764428.0,
-      "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 6 # Comments: 0"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "published_at": "2027-01-01T00:35:26+00:00",
-      "published_epoch": 1798763726.0,
-      "summary": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 15 # Comments: 3"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "The $25B Eigenvector [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "published_at": "2027-01-01T00:33:49+00:00",
-      "published_epoch": 1798763629.0,
-      "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 26 # Comments: 8"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "What can hospitals teach artificial intelligence? - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JKZzE2OUZhU3J4WmpkNnlwLUFRRkVpT0gzZFJRSngxc3AwU0sxOGNJNTZMUVBMckwxRTVTbXRrU2czdy00anZsc0lSaFFCa2FOc3pKVkFQTl95OTBYRHVyQms2OGtMVjFNWTJ5RHItX1B6cWlGZmtKSlpfeFVNUDhJMUluNVIxVkc1MnpfdkpSaEY2UXQzYmx1ZXNwY3BMc2FqYWdETHBRZ1RNd0HSAbQBQVVfeXFMUF85RDM1RnZ1Nm9DcVFIb3d0dnRMQVd0T2xzUG1iOWJaY0hTUDZid2hYOW13R0VZMWVfNHdvRWlwbTVLakY4X2xkTkxqNjRhT0FIOF9rWk96Wl9GRmVXbkowZURiZHYxdDA3UUM1bmZ1M29ud3VOTEU4d0dFdHcxb1NxZE1aRWp1Vy1BMkZQSUV1RHNuN2xmMl80RmR2VzdtU0RPbkNtaEM4Y3dtS09DY1lwRDBC?oc=5",
-      "published_at": "2027-01-01T00:30:00+00:00",
-      "published_epoch": 1798763400.0,
-      "summary": "What can hospitals teach artificial intelligence? The Hindu"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "International relations on steroids: The USA attacks on Cuba and Venezuela, by Owei Lakemfa - Vanguard News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0Y3UU82bFlfcHdqVm9FdXgxdkZsd2x3RjZXUHY2NTBIb0tPMThWeTVNM2VjZVVXYVJtcG1uTjBSZW8tRFp6Yy1SQWNWQmtJdUtnNEdKZGNHQzdMdFhpRXNNWGRuYWRvaUR6X2Jhek1XckdYODI0ZUUzOEVSek5hNG94YVJBa20zU3BFcU9ZMlF1bWtaanlPYzFxUzE5ZWZycENJNWdDYV9COThKRzZic1FNa3hnYldaMnlNNlZXeUVSQzhf0gHKAUFVX3lxTE04YkJUenlxZlVURWIxblVocXk4ZU45T2xPeWdha1lJaUJJOURUNm1FbXphdkc3TG5jT0dPRkYtMUN0eUhrOWJiQ0xzZUlmbU1NM05sVF9rMTNlalN4R1gyVC05X0Z4clM2QW9hV0ZzSGs4S0VCanhKdV9INTVFTG0zVU9ublU1OGJEVzRvYjJ5OFpGSGxyYVRmUDVuRzlLRDN1TlJqSXlkUU9zbzRPUUhVel9ScXdqMHVVQ1A4NUVjU2FNTjdfRmNTSXc?oc=5",
-      "published_at": "2027-01-01T00:21:04+00:00",
-      "published_epoch": 1798762864.0,
-      "summary": "International relations on steroids: The USA attacks on Cuba and Venezuela, by Owei Lakemfa Vanguard News"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "‘Leading AI scholar’ Stuart Russell calls race to develop large language models a “$10 trillion mistake” - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UeVoxbndiaXJsRnBhLVZRSU9vWEp6aUlmeTI5X0J4dXplb1N0TGkwR3kzbG1wTTlsRVpDbmJPeW03Q0pkNE5KTGo5Rmh6SWhZUDJ5NkRyR014YVBXSlE?oc=5",
-      "published_at": "2027-01-01T00:07:00+00:00",
-      "published_epoch": 1798762020.0,
-      "summary": "‘Leading AI scholar’ Stuart Russell calls race to develop large language models a “$10 trillion mistake” 경향신문"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T23:49:15+00:00",
-      "published_epoch": 1798760955.0,
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "What Do People Do All Day?",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "published_at": "2026-12-31T23:45:18+00:00",
-      "published_epoch": 1798760718.0,
-      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 115 # Comments: 60"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "published_at": "2026-12-31T23:40:31+00:00",
-      "published_epoch": 1798760431.0,
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 34 # Comments: 0"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "Major milestones in Viet Nam's international relations in 2026 - en.baochinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkk3RVdESE51WGl5eG16ZEEwc3pyM3RKbHJNanpPemFwOVZ2b29OZlVYMjdPdGN0T1BqQVlmTHIwZ2ZRR05uRjZZTE8tQmZleUJHaU9wa1VHMVhmVHgtZjNnbUF4aWRvUXFNNE9lcFFMU2g4OEV4UjFlemdMUkc0M1pqMnRBOHVma3d4NXJyUml1NDU2UlJGUGtjTC0xdGd4UzFYU0xEVEFBY1BuOHc?oc=5",
-      "published_at": "2026-12-31T23:33:00+00:00",
-      "published_epoch": 1798759980.0,
-      "summary": "Major milestones in Viet Nam's international relations in 2026 en.baochinhphu.vn"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Plaud – Cybersecurity Incident",
-      "url": "https://security.plaud.ai/notice",
-      "published_at": "2026-12-31T23:32:05+00:00",
-      "published_epoch": 1798759925.0,
-      "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 28 # Comments: 6"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Firecracker for macOS",
-      "url": "https://github.com/exoharness/firecracker-macos",
-      "published_at": "2026-12-31T23:20:07+00:00",
-      "published_epoch": 1798759207.0,
-      "summary": "Article URL: https://github.com/exoharness/firecracker-macos Comments URL: https://news.ycombinator.com/item?id=51140099 Points: 10 # Comments: 0"
+      "title": "OpenAudible Has Been Discontinued",
+      "url": "https://openaudible.org/",
+      "published_at": "2027-01-02T00:52:42+00:00",
+      "published_epoch": 1798851162.0,
+      "summary": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 10 # Comments: 4"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "Managed rupee, rising reserves define 2026 - The Express Tribune",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjNOU2VVcFpZTUY1WXoyYXBlVmcxaHBiQl9rX2V2aUdCT0c1bllGVU83V0tlWEgwWEhkQTN5dDZBVEN3eGx0V1B1MnVCaFZBdjVhbkN2bDVPbXhVUVdESEM5ZEl3QVNRZDg2RnlCYmpZUnIzZ1A4bXFGMVhkVVhXOVRjUXLSAYwBQVVfeXFMT25yUVZXajV1eGZMS29wYVhwVTQzVURoRFh5M1dIUDYxVC1LWjI4NTI1RDc3Yk1taWloNU9zTzhieFFzUHA4WHUtYjI5WW9OTlZoLWRHWlhKdGJjTlRRRGg4cDlCZ1NhYlVEalBwRENOZUFadTdLdkdINmllMzZ6ZDEzdDBLSzdOUmM4Y1o?oc=5",
-      "published_at": "2026-12-31T23:14:39+00:00",
-      "published_epoch": 1798758879.0,
-      "summary": "Managed rupee, rising reserves define 2026 The Express Tribune"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Fresno founder's Axis Path aims to streamline medical rides - The Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WWEJYbHlDNjBScjU0RC01ZnBZa2l3ZlVSODhmcFVLLWk0V0VtTmp4ZVJrcUJ2TmUzU195ck5kM2dXc2ZKZ1ZQZjE5SjRzb29JdWYtZjd3N3FvM2M0cldHZnlaQ3ZmM25lQW5QQVhEVW1LUzgxeUxZSHpuUQ?oc=5",
-      "published_at": "2026-12-31T23:04:17+00:00",
-      "published_epoch": 1798758257.0,
-      "summary": "Fresno founder's Axis Path aims to streamline medical rides The Business Journal"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Aimtron Electronics wins orders worth ₹68 cr in Edge AI, smart energy management - ET Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUFVuQy1XcGhvQ2djc2F5MzFLOGpwdWo2RnRyVW9PdnhXZHdWek85endfR1hSelZCNHo0aXVBQk53VnhXN2hTai1qUlFWNEtDdThzdUE3RXJweW1aenNRaUEtV3FJRXg1TVhTbXpuTnpWdFdPMEFfWi1LVUphUWhTdl9zUm5DZXNDNzVEVWliX2c2OG1mU2FaV1hRRUV3VFNlMDlETnNLbzFXbmVSazFxOVN6akNJdk9WMHE3c0ZTQmcwMWVrMkFhcWxoNjF4Rkk3R0VXLU9UQUxOY0RuM2lXZ0RCNEtrV2fSAewBQVVfeXFMUGNsSU45bXdVd3lYN21WbGRFMWJYMktrR2NfeXNDNHZKUVc0eEQyTzgyMFhsdFU0dFJXMWRNWm1ScGZ4NVpSeVRkTWh6RUo2cUxzX25Pb0pHVE01R2JaYnAtUk1MbllSQlo1U1JBb0xHTXdIRUstRGs2bzdOU3hCVW9Ba0JtMkc4SnZqbDFfaW1PVWIxWmMxVE10bDJOV2FrdzNEQllVeHQtMDVkZFBwTXhEem5pWDVLRkNaUHhId3lZNmNVellpUUVESHBNZ0xMSmR4Rk44djkwQW1vMmpGY05oQUhjSmRtQy1yeXo?oc=5",
-      "published_at": "2026-12-31T22:56:17+00:00",
-      "published_epoch": 1798757777.0,
-      "summary": "Aimtron Electronics wins orders worth ₹68 cr in Edge AI, smart energy management ET Manufacturing"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "India's semiconductor movement: Moving from services to deep-tech leadership - ET Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWWNySUtvaWFkUTFkVHoxQ2RMMnc5S3dkcUNULXZsaEdHWnpiV3BkRHR5dS1LQTVlNFJCV0NhOVlsdDZXdENBbnhOeHNlTjBJVkxYNDRhS051UnU4NVJtUmhqZ1A5VmhDX0x2TEMxRXg5WUNjVGhQdXpUenBZdlJXazdfUHFzUWtpVzdKZHhlSl9oSlM1cjVWMVFBaGd3UGYydzhMc3JKM2VsaXZNSTN5SFVCc1N0TkNxTzQtQnJDN09TcnA0aFV2UTNkSGhSZDQ5VVVmazBjTDVXRGljbTdndl930gHnAUFVX3lxTFBnRm95TWJUZGNDdTZibTZKcE9DakpXbXlrMW1wZ1F5NE9udUF1VmNKQm5TRFA3RFBSbHQ1OGxBUTR0cHhUaUhEWHp4d25tb0VpSTZlb0doTVNyYlVfMGNiZG0wZTdXcmRTeE5MNjFyaEtGTHc2ZVlnNFl1UEdiOTNIMHhIOVc0TmNxdVNQUVZQa0RQY0RVcGVscVlpNFF1NjVERmlUXzdjN2lEeEUyMkRBdnE2QW5yUU5yTnNCcDJqaWtRZ3JqcjA3N0tVM3BGY0lwakgzd21UVlItbkZla2hFQUNkOHVLaw?oc=5",
-      "published_at": "2026-12-31T22:50:44+00:00",
-      "published_epoch": 1798757444.0,
-      "summary": "India's semiconductor movement: Moving from services to deep-tech leadership ET Manufacturing"
+      "title": "NRB issues today’s foreign currency exchange rates - Khabarhub",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81RG9pXzRoS21HMUtQMVBQa29tNzVab0d3UkhwNi0yWkdoZDRfWW5qX1NXTGIyNThLS2JiUWdVZnF3NHFVWGQyQXo4ZEdKdUtfblNYZVdUbTk?oc=5",
+      "published_at": "2027-01-02T00:39:20+00:00",
+      "published_epoch": 1798850360.0,
+      "summary": "NRB issues today’s foreign currency exchange rates Khabarhub"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "Somali central bank urges protection of remittance channels following Trump’s proposed ban - Hiiraan Online",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ21ia1U0SmRIUllpd0hXc2hEQ2tsMjc0SlJTaS00M0NYUlFUaFZYZXpVcncycmZGLTdUWURVR3VXbk50RmVGRUp5VmZMWXRPelBBMXdmc1BtaUhERm80MFRvdTNzOU1xbXZGckNVOThac2E4cmJraENyQ2pFdm9HV1pnbDB6Wk5SeFJjek44Z3NhaEZVR3doZ3BGNzNTaGlReTVsMzZrM2s1VlB6VUgtVHpuRUFHX25RY0pNUktEN19HM1RxYnNfUFZfaG5hRUJYN1hteFQzUQ?oc=5",
-      "published_at": "2026-12-31T22:46:40+00:00",
-      "published_epoch": 1798757200.0,
-      "summary": "Somali central bank urges protection of remittance channels following Trump’s proposed ban Hiiraan Online"
+      "title": "Nepal Rastra Bank Sets Foreign Exchange Rates - Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbG96RlNaRUcyODVVTE1QYTI0ejVVQ0h5dWUzZm90bDJKU2VVZlF4eTZOMk5hYTk2Z1FGLThtd0xuSjVVU0Rmakt2eC0waFpYWTg5WDdIWDFxWEhNVi1DbFlkV1RiQzloV2dhTVFkVkJKaXh0dWtyU25BT3FBejA5WDFybHRFdGdMMTdOMEVDb0NMSnBuWUI0OW01TS1yVmtaRW9lbFZrbTI1a0h4WmRfSA?oc=5",
+      "published_at": "2027-01-02T00:34:26+00:00",
+      "published_epoch": 1798850066.0,
+      "summary": "Nepal Rastra Bank Sets Foreign Exchange Rates Ratopati"
     },
     {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Survey Finds Perceptual Coherence Links Four Parts of 3D Design - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXN2SVBsTC1CZ2hIUjFWLU85cU1CNEZ6RllWeEE2REhmeFFjOGQ1QWNuUnNVM1ZmdkNWMFZuR0JIZUo2YjJlM2toNWQ0V3poRmVkajNfTG10UHJXVjhQV0hYaTl4Y3Bja2l2dnBtU0Y5LU94aXBrNWV6SVpNQVRfWmtVNm9JS05iY3J4bUVwUUVzdw?oc=5",
-      "published_at": "2026-12-31T22:39:05+00:00",
-      "published_epoch": 1798756745.0,
-      "summary": "Survey Finds Perceptual Coherence Links Four Parts of 3D Design Bioengineer.org"
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Represented - Executive search for moonshots - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95d04zZE9GZ2M1UnZTVUQtcEQ5Wm1sRlFPZmR2RUtFTExxU2t4TnFoY0dzX1ZaRTMxM24xNDRqem91cWRXcVE?oc=5",
+      "published_at": "2027-01-02T00:15:48+00:00",
+      "published_epoch": 1798848948.0,
+      "summary": "Represented - Executive search for moonshots yespress.io"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Maneesh Bhandari - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wUTZvdElDTmFhaC1Mb0drdUI5a1VmMUl6V2hqUGNNUF9uMG01bWhFMWRFR1kwZ1Nfd2tkY3JGNlhHeVZfcThwNFlOcUo?oc=5",
+      "published_at": "2027-01-02T00:09:48+00:00",
+      "published_epoch": 1798848588.0,
+      "summary": "Maneesh Bhandari yespress.io"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "Central bank trims credit target to 7%, cuts policy rate to 9% - www.daily-sun.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLVXdrUWxXb295dEprcUMxdlQ1UzVqUkEzSlhESmhEWVpHeEQ5U3JvTTJKNnFxelVUU0FkazBsNjlkY1NzR0RxaEdZRUdicVowLUpB?oc=5",
-      "published_at": "2026-12-31T22:35:20+00:00",
-      "published_epoch": 1798756520.0,
-      "summary": "Central bank trims credit target to 7%, cuts policy rate to 9% www.daily-sun.com"
+      "title": "Equity Bank Uganda launches PayPal withdrawal service to ease access to Global Earnings - The Independent Uganda",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGhBUjVhblZfZG1Wel9IQ0tFTDdRUlFNZVdsWXJMQjZxdmxFRnhSUmFSd0xJTldzNVNPNDlBUHlkME0xUGM0YjZ5QnFRU09FcTRwQy1TVkZCbWRURXRydW1vZ3FZVXV3SFFqOFRxUUFJRXNUYzNibUlXY1J6UlY0WnRBdTZ5eUZJVVNBaTd4MmRHYnRkSy1uT3A2STJhRm1ZQTFVVU9xMzlpOENCWXZQdEg0VVN6aTgyT1E?oc=5",
+      "published_at": "2027-01-02T00:02:42+00:00",
+      "published_epoch": 1798848162.0,
+      "summary": "Equity Bank Uganda launches PayPal withdrawal service to ease access to Global Earnings The Independent Uganda"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Jason Zhu - Co-founder and CEO, Gowin Semiconductor - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1JakVSVWZIRmZmNTVqdnYwSDhDUTVxdHBsOTlqQmh1NHBGcFdPZUxxQUcwS2lUbGY3TGhONFdjRnRHYUU?oc=5",
+      "published_at": "2027-01-01T23:49:19+00:00",
+      "published_epoch": 1798847359.0,
+      "summary": "Jason Zhu - Co-founder and CEO, Gowin Semiconductor yespress.io"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Andrey Taburinsky - Founder and CEO, Daily Challenge - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZ0p1VVl3T0xkMTJJWC12QndaX3ZjTDlDSzNGMkZGNjZ2QVFJRkhublczQmE2TTV6MHhYVGpab1pTOFF2OW9RbmE4LTZVdw?oc=5",
+      "published_at": "2027-01-01T23:45:33+00:00",
+      "published_epoch": 1798847133.0,
+      "summary": "Andrey Taburinsky - Founder and CEO, Daily Challenge yespress.io"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Abdul Basit - Founder & CEO, Synexus - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uSWF0ejF4c3A5UWRiOGpUYVh5TUtfT0dfcDBrN05Oa1NDbndQY0M5eElsODBNM2psMzhXQXJrRHpvdHk1QXc?oc=5",
+      "published_at": "2027-01-01T23:45:19+00:00",
+      "published_epoch": 1798847119.0,
+      "summary": "Abdul Basit - Founder & CEO, Synexus yespress.io"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Andre Hawit - Co-founder, gSoft Technology Solutions - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KZ08wT2tQSWI0TnN2cnZESnVxeko0S0hIMmVYdkppdHRUbkllQmpOUGt0d3dTaWY0cmcwdjU1MmJxSVBoSXc?oc=5",
+      "published_at": "2027-01-01T23:43:18+00:00",
+      "published_epoch": 1798846998.0,
+      "summary": "Andre Hawit - Co-founder, gSoft Technology Solutions yespress.io"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T23:42:46+00:00",
+      "published_epoch": 1798846966.0,
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "published_at": "2027-01-01T23:40:58+00:00",
+      "published_epoch": 1798846858.0,
+      "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 25 # Comments: 20"
     },
     {
       "source": "Google News: AI",
       "category": "ai",
-      "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5",
-      "published_at": "2026-12-31T22:35:00+00:00",
-      "published_epoch": 1798756500.0,
-      "summary": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests SiliconANGLE"
+      "title": "Grok 5 ranks fourth overall in testing—but its AI task costs are far below leading rivals - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9USENFRmlld0FsZWFTTjBPUnB5eGdMMEM0VG5Oci1SdGU4WGRBRENCMFJzWDdPNHNDQjJkMEtxdUtpOHU5cGZJZU5BbVo5bFMydTZmampfcElDZ1UyQW94MUFXb0FKMmZlakZXcEdpOXJudE1tWkhNWElaRQ?oc=5",
+      "published_at": "2027-01-01T23:30:41+00:00",
+      "published_epoch": 1798846241.0,
+      "summary": "Grok 5 ranks fourth overall in testing—but its AI task costs are far below leading rivals Latin Times"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "White-collar wipeout: is AI coming for your job? - The Spectator",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUo5VG8zbVZuVUo2U2h4UDR3cHBDa1pQVGhJOWJiWU40SkYxQjhCbk1IWldfUE5pUjVlVTE1M2VQSmlNcVVLUFFnYUtQQ3ZWLUJ0YWdMWUc0czZEbnQxRm5ScVlaYVFrSXdqX3NUbjVJZGwyQ1dibjlVeEdoUU1jNXVvdw?oc=5",
+      "published_at": "2027-01-01T23:07:19+00:00",
+      "published_epoch": 1798844839.0,
+      "summary": "White-collar wipeout: is AI coming for your job? The Spectator"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "US chip ban may spur China's tech growth - China Daily Global Edition",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdE9HS3A0NEdTNmdZemZmcVVONzVURDlocWYtdkFQeXVCYUpBMGxyXy1wRHU0ZlFvRGdoUzZPVjctMnkwdXZ0dmdDNlNWbTcxZFNTWGtyZGxIcmxabW1FMTcwVERrQVdqNjAzNG1IVVJVMWxuSm93ZjRQajc5eFhCdkNB?oc=5",
+      "published_at": "2027-01-01T23:01:57+00:00",
+      "published_epoch": 1798844517.0,
+      "summary": "US chip ban may spur China's tech growth China Daily Global Edition"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Nim Programming Language Nimony 6.0.0 - App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84Y2dnSWM1emFvZWhHVndnVTBqX3pUcGJKZmdIZ1JtdUN2SzhIRUtPX09nLVgxRGNZcUZWbEd2WHBxT2lGSmo5cHRPMDRMVWd5bnZMVnM1djVKYnF6eFQ4NTNfaTcwekJrRkw2b012R21IbENqNHJYQ1l0MA?oc=5",
+      "published_at": "2027-01-01T23:00:56+00:00",
+      "published_epoch": 1798844456.0,
+      "summary": "Nim Programming Language Nimony 6.0.0 App Developer Magazine"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Carolyn Betts Fleming - Founder and CEO, Betts Recruiting - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04MzdYaHhydjlBZ0JoNzBNZjlMdnJwMjNldVpUdXNDTnppeFNuZUxDbG9SZW0wV293eE93cTNEQ1J2bWNfekpGWHJLa3BrRHY3aHIw?oc=5",
+      "published_at": "2027-01-01T22:50:12+00:00",
+      "published_epoch": 1798843812.0,
+      "summary": "Carolyn Betts Fleming - Founder and CEO, Betts Recruiting yespress.io"
     },
     {
       "source": "Hacker News Front Page",
       "category": "software",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "published_at": "2026-12-31T22:33:02+00:00",
-      "published_epoch": 1798756382.0,
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. Comments URL: https://news.ycombinator.com/item?id=51139671 Points: 232 # Comments: 153"
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "published_at": "2027-01-01T22:25:11+00:00",
+      "published_epoch": 1798842311.0,
+      "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 58 # Comments: 84"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T22:20:53+00:00",
+      "published_epoch": 1798842053.0,
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
       "source": "Hacker News Front Page",
       "category": "software",
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "published_at": "2026-12-31T22:28:34+00:00",
-      "published_epoch": 1798756114.0,
-      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 74 # Comments: 30"
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "published_at": "2027-01-01T22:17:40+00:00",
+      "published_epoch": 1798841860.0,
+      "summary": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 46 # Comments: 9"
     },
     {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "published_at": "2026-12-31T22:13:04+00:00",
-      "published_epoch": 1798755184.0,
-      "summary": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 67 # Comments: 5"
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Surface-Enhanced Raman Spectroscopy Market Demand Rises Toward 2035 as Trace Detection Expands - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUNiVmFLeEs4a1BuN2NpSlRsT1VQd0dEYnJqMVBLbk1WMFJqV3JJYlpSbmp1Vjg4cVpNNkJVS1lLTWRKTGhESHJPVFltc3BydEx6a0tMblRFV1BhUjNYMEZRM2hOUGpOeFNjLVk0bWhOaW9MZnpfamRfNloybGt1aE1DQnBmd0JUdEhWc19SeWE2RFdoUzVWYWdEY0F2OGh0ZHNHMWlUS1RfRnJMUktkcV9oOHJ4TmZYTVgyaGUtZGgxQQ?oc=5",
+      "published_at": "2027-01-01T22:11:18+00:00",
+      "published_epoch": 1798841478.0,
+      "summary": "Surface-Enhanced Raman Spectroscopy Market Demand Rises Toward 2035 as Trace Detection Expands IndexBox"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Chipflation — AI Boom Drives Up Smartphone and Laptop Prices Worldwide - The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMnIxbmpXTHpqRkJzdFpqWkR4SGFaRHJQbEFGdG1lUG5kYzhNQlk5ZGRLLWwzN2JZaktEQm8xMWJNRGRjUjlFTE10cjg2X3RxYzFxT0VRdDQ4TVlzTFlwLXNiZGIzaTA4UnFvLXZGaWEwNk51ZjhoMmJWaw?oc=5",
+      "published_at": "2027-01-01T22:10:17+00:00",
+      "published_epoch": 1798841417.0,
+      "summary": "Chipflation — AI Boom Drives Up Smartphone and Laptop Prices Worldwide The Korea Daily"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Slurry Reactors Market Demand to Advance Toward 2035 as Advanced Chip Fabrication Expands - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3FybVZjUnhELUNFOGhkQmZTdWRsU3EyTDc2YVZjbWNTOWRud1NyRTNqZThCLThjUkRsLVlwRE40c1o2QlRwYmRlS0ZPUnVTNVF2TE1ZVkFVWXdjdFNaX2d6WnNVQ25wRWxyQlk4ZUNWQ2VwQS00TkdSWlBGdGw2MWRqZWJaRUFlT1B2Q3lRZ1VFQlMxZl9KaDVvY2Zzd0xiTUNmaHpXZHh3MklXRnhzYzR4YXlYUDVucUZj?oc=5",
+      "published_at": "2027-01-01T21:51:19+00:00",
+      "published_epoch": 1798840279.0,
+      "summary": "Slurry Reactors Market Demand to Advance Toward 2035 as Advanced Chip Fabrication Expands IndexBox"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T21:48:47+00:00",
+      "published_epoch": 1798840127.0,
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Precision-Machined Titanium Parts Market Growth Toward 2035 Supported by Semiconductor Equipment Demand - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlkzbFQxby1iR3hyTkwyVHpNMnByZ1kycFBMeEZta01iWVhpaHV3VGJ1SDN6U2VYSEQzVEhNQl9pMEhZcWplcVV2Z2NQZHNVbENGeG15UVFRdTBIZ0cxUEhfU0oxRzNMUWtIREV1NklqbGlZWXJaeHJTaDhqSTJCbndlbkQzbng2ZHd0UGJfOVlyZU84eHNOSzRQTThvOXJIS2laN3FBaDBPWVZTNDR3dTJfcFFqSkFZTWVlRFhVX3U5UkpXUEVMYlFjckhodw?oc=5",
+      "published_at": "2027-01-01T21:31:19+00:00",
+      "published_epoch": 1798839079.0,
+      "summary": "Precision-Machined Titanium Parts Market Growth Toward 2035 Supported by Semiconductor Equipment Demand IndexBox"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "CBN Sets N20bn Capital Floor for Non-bank FX Dealers, Bars Overnight Positions - THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXVteEpRaUhoN1dtSGJfRzMyRUVsWExEVEZseExVN3pzX3RVRkpMVXM3QlU1ZGhySnV1ajlDMlBneXY3UFhfX3F0aEFuVHRzbjAtVi1oYlI4enZGTVJhWVlyQUlXU0QtZld5eGhYeUdfYlhsTGZpbWVlb2dQdWRGbzdUUVh2RDVTc3lQTXYwR25ZZmJnN29RMER2Ymd3alFvSUNZbjJnN29DUzNZaXdpTjI5RkdlZXFO?oc=5",
-      "published_at": "2026-12-31T22:06:06+00:00",
-      "published_epoch": 1798754766.0,
-      "summary": "CBN Sets N20bn Capital Floor for Non-bank FX Dealers, Bars Overnight Positions THISDAYLIVE"
+      "title": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents - FinanceX Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnE0Nm91aEk4eFdoVGJiNmpNeVpwbDgxUDk3eGdlTXRQenI0QTJ3ZGRRZ1c3aDNEVUE1NkxWWnVCYno4SkJ3WnRGNFdNbE9Za3o1UG9xNGV3Nk1YcnVrLS1FdFNwZldEQUpDUHkydmNQZXhwblN5eFota0xmTmxFdjN3ZmZkX2tmdnd3RjFBNktGR2RLbUpQTURB?oc=5",
+      "published_at": "2027-01-01T21:29:48+00:00",
+      "published_epoch": 1798838988.0,
+      "summary": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents FinanceX Magazine"
     },
     {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "published_at": "2026-12-31T22:05:10+00:00",
-      "published_epoch": 1798754710.0,
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 123 # Comments: 88"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "published_at": "2026-12-31T22:05:00+00:00",
-      "published_epoch": 1798754700.0,
-      "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 27 # Comments: 8"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "published_at": "2026-12-31T22:05:00+00:00",
-      "published_epoch": 1798754700.0,
-      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? Comments URL: https://news.ycombinator.com/item?id=51139409 Points: 115 # Comments: 69"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Why Is AI Advancing So Fast? ... 3 Technologies That Changed the Industry Last Year [Tech Talk] - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aUhnT1Qzd2Jkc0x2eUZGRzE3VXdQeWRLRFEyU2hrbDJwRm0wajZ6OWd1V25SdWtCbmZ0MkdmNTk3b1BBN1R0VTR3Qk5kN2lxOVVGZmhmS3pNVnBzSEYzT1lrb0I?oc=5",
-      "published_at": "2026-12-31T22:05:00+00:00",
-      "published_epoch": 1798754700.0,
-      "summary": "Why Is AI Advancing So Fast? ... 3 Technologies That Changed the Industry Last Year [Tech Talk] 아시아경제"
-    },
-    {
-      "source": "BBC World",
+      "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T22:01:34+00:00",
-      "published_epoch": 1798754494.0,
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
+      "title": "International Business: US increases tariffs on Canadian autos amid deepening trade rift - Gulf Daily News (Bahrain)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYTVIbkE2S3ZTaUR5QlBJRkFqUXRuRjlPNHlFbHNHSGd4bHl5RzJ6QUZWNERkSzV0elc3VHBsSjZRRHhPR25Rbmtva3dVc2RyMjBn?oc=5",
+      "published_at": "2027-01-01T21:18:00+00:00",
+      "published_epoch": 1798838280.0,
+      "summary": "International Business: US increases tariffs on Canadian autos amid deepening trade rift Gulf Daily News (Bahrain)"
     },
     {
       "source": "Google News: AI",
       "category": "ai",
-      "title": "The future of AI is in China, says computational psychologist Michal Kosinski - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlsaThxVkJsWGpXX3QwN3VNc2FQYnYxT3QxZmpTZWFnaW5uWDN3V1U0Y1Y2WUhoOVVNZkRJaXVXZnotTjVfNWxmd0JXQk5FRjlkcUZqNEZvd3o2RHJHVzR6WXVlTjhwaFhTU1A4aXpERnRKb0poVHdxcXphYmpQT3ZaTS1MZGdBR0xHT0NwY2JjMmdUb09ITVh5UkIyd3Y1UGdzRUJ3QUpNNG1neVNpUzYteXlTaHdkUl9v?oc=5",
-      "published_at": "2026-12-31T22:00:18+00:00",
-      "published_epoch": 1798754418.0,
-      "summary": "The future of AI is in China, says computational psychologist Michal Kosinski South China Morning Post"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Human monitoring essential in AI deployment - The Register-Herald",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkVOZGNYV29FOXR1Q29JZ1hXcGtmZVhoMl95S2xiSXF6YnRqV1VPaTU0ajduWV8zVWtkS1ZFYzMzak9kcUFlb2pUTGJ3cFZITy03UE1XVkhfZ21tM0R1X0YtUzN4T2pDak1SU2RBMVB3MmlkSi1Xam5iQ0tJSUloQ000em1CSldReVhDaERTei05NzZZRU9sYm5hbzUwS1IxVkpwX2lkMTVMVHNFTlZwcXJtTE1PQTJNYzR1SUZFSWNvSTJqdDRrYl9oRUpvSjREeG5sT1k2aEgzTUk?oc=5",
-      "published_at": "2026-12-31T22:00:00+00:00",
-      "published_epoch": 1798754400.0,
-      "summary": "Human monitoring essential in AI deployment The Register-Herald"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:46:27+00:00",
-      "published_epoch": 1798753587.0,
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks",
-      "published_at": "2026-12-31T21:41:33+00:00",
-      "published_epoch": 1798753293.0,
-      "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 78 # Comments: 3"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Frederik X’s 2026 New Year address on artificial intelligence - Silere Non Possum",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk5QbF9DMldaX2hVUUtHaFM4TnlsU0pPWFpNalhUeUluczk1Z2dnSEJrQjhYa0EzTXRGd1ZLVno3RlVQWWswSFdsMWdzUVdmczFXV0RXNjc4YjFEbnYtTElvRENidm9lZXhWWE5qRjRicDF3dEp0dS1oeGg5TklZbl8zTHJ6dEdMX0JEM1pSdDZyYmhUb3c?oc=5",
-      "published_at": "2026-12-31T21:40:20+00:00",
-      "published_epoch": 1798753220.0,
-      "summary": "Frederik X’s 2026 New Year address on artificial intelligence Silere Non Possum"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Planning for Growth: 4 tips for small business success in 2027 - The Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5RkZqcnM4VmhHVW8zdVpOVzctYUlJTklTLVhsSGFodU10YlVyR3FEYjRYUjRPTEthUGU2dUQtMUlhUGY5dVNObEdyeHJMZkJLU2pQbENlbEgzYW54U0hQdUY5T3lOaFJYazVvczdvaG9VWE9QZVQwb1NHUEdWQQ?oc=5",
-      "published_at": "2026-12-31T21:16:45+00:00",
-      "published_epoch": 1798751805.0,
-      "summary": "Planning for Growth: 4 tips for small business success in 2027 The Business Journal"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:12:28+00:00",
-      "published_epoch": 1798751548.0,
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:09:02+00:00",
-      "published_epoch": 1798751342.0,
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5",
-      "published_at": "2026-12-31T21:09:00+00:00",
-      "published_epoch": 1798751340.0,
-      "summary": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches SiliconANGLE"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "SunScout Provides Response to Unusual Market Action - The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc2N5TWdUVmN5bkhraVJsQzBmYk92SmNqOGNsVm1TbnZYOTVnX2FodUppQ29KTmhRX3VjU1czOWJMemgyMWVlaFpLZEpwTkRiYXZqMFRHZUFCMUw0SnJaUzhLMUdiTndXY2taaGkwY2hCbHItWFdDQjZhdi1xcGFWdWo5QUFrR2xBbk5RdVlITGc0T0g5dFpwN0JTX1NPYWgyNzVwM0hseFRjNW50RnJmWUxzRl9qY3dYdlNBVXJXeGtvU1nSAcgBQVVfeXFMT0pUY25YVkN1VGVQaGtlUjR0dlFBeTVmRUlsb0txcEV5Qk9SYlRLZGlxNk90UnFwaDVsZmxIMUdPbkFkVk9XMDByMDVycUx2eDFmR2x5akYzNnpINDVvanl6clo5dXNTUWdhOC13ckZGVVh3aV8xNW9BSDlwQXpWOEVNWHBjcHBGcTlSejlNcl9UdzlsM2hMcXlXb2Y1cElveW9SenlFUjY1V0RYcUtUZzhxSDI4VWJmSXlEcUFiYjB2ZENiNDBHajk?oc=5",
-      "published_at": "2026-12-31T21:07:07+00:00",
-      "published_epoch": 1798751227.0,
-      "summary": "SunScout Provides Response to Unusual Market Action The Manila Times"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It - Reason Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWtMelRVTTVGZmVSeXdLMFNEckxLV3JmcVh5TzV6NVM3aVRvWHd3UmVSV0NuMUhUY2MtWTlkdkd4S2xaZldFTWp2a1lqS3Rld1dwSG8zWXNkN2VJNE5iTlk2SU9idFkwdEQyci1sbWFPelgwNmRlZEt3VnViMUxaeWE1MjVqQ3M0VnBOaTZEZGI1UkRJUmdpMk5jNGpvV3Bzc3dMVXVaZw?oc=5",
-      "published_at": "2026-12-31T21:05:03+00:00",
-      "published_epoch": 1798751103.0,
-      "summary": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It Reason Magazine"
+      "title": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3JqTnExQkZEZjJPLVhiYXVLZGE0Y01MeTctcEE5U0EwTE84cDNxVG9yWXcxdlBqdVBwQ3VyYzdNZ1ExTk94eEF2dzdnR3ZCaEM2M3RSTDE2VVVDdlA2MXNCZDJlUjRhSkRtVTZUWmE5UWFabllfWS1HdnNyUXA1NzRaWFV3Q3pZZ18zZmZn?oc=5",
+      "published_at": "2027-01-01T21:15:49+00:00",
+      "published_epoch": 1798838149.0,
+      "summary": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest HackerNoon"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "Official exchange rates on selected date | Bank of Russia - Центральный Банк России",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
-      "published_at": "2026-12-31T21:04:42+00:00",
-      "published_epoch": 1798751082.0,
-      "summary": "Official exchange rates on selected date | Bank of Russia Центральный Банк России"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "No One Knows What's Coming",
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "published_at": "2026-12-31T21:00:27+00:00",
-      "published_epoch": 1798750827.0,
-      "summary": "Article URL: https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/ Comments URL: https://news.ycombinator.com/item?id=51138678 Points: 120 # Comments: 84"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Korean biotech firms to pitch strategies and seek deals at JPMorgan conference - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWlQ2WjNQTE0zRG84M0NrOHEwV1E3NG83ZEJVWHpKWFZWeEJ2dks2dmY3OUwySzlVY3g0LUxGU1lDSUo3UXBVd3cxeDYtZUxfaW4zdEx3Zm5od2kzX2dYTXFPc01PczkwNVYzVmhTUFI5ZWFHMGdPelZCcHlSb3lIR9IBlAFBVV95cUxPaG5lbUt4UlU0U2tpYU5Zc3Z2OFBTVXpmdTE1X0wtV1BzM0pvM09lb1VOZ284NkhfYTQ1bVNwc0Qwc01BeUN0bFkzbzgzNnMxWGEtXzlYa09kUDhoQVpOS1IwRldXOFg0c01TUUR4Vjlldi1zRVEwN2p5bFJMR1UyZTBROUtaWTFRZUk3bzJLNlFvMGIw?oc=5",
-      "published_at": "2026-12-31T21:00:00+00:00",
-      "published_epoch": 1798750800.0,
-      "summary": "Korean biotech firms to pitch strategies and seek deals at JPMorgan conference Chosunbiz"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Vicapsys Life Sciences Posts Second and Third Quarter 2026 Reports on OTC Markets and Provides Year-End Update to Shareholders - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWXp5b0JwRFB5bU1HYm8yWTNiZXBwakdiWmQtLTJpUTJJd0oxWEhrd1Y4Z2ZuRlFDYUV1ZVFfOFlzRDFUUzl3OTBwZ1MyblNFcW9RLWZQV253cDNLS0NUdThFQlFmVURRemswb2Q0UmlEUU5GMzM4aHhwbG1NY0ZNRU9qMV9HUFdEVVgxZWlIdm1BRmVVeFpuWjczYUYzMy15V2owZnh3blJaUGZGT2dkNmRiY0JScldwVnJkRHN5dmFDaGtFQ2RMcDVDckJLN2c0MnE4OXNuMDZHaldvcjhGaENsUjhBejlFTUZucnJfXzJ1Tm9VU3Z6ZmY1eTZnQ0hjU2EwMFBEcnhmbGYwa3BiU0FLdmk?oc=5",
-      "published_at": "2026-12-31T20:50:00+00:00",
-      "published_epoch": 1798750200.0,
-      "summary": "Vicapsys Life Sciences Posts Second and Third Quarter 2026 Reports on OTC Markets and Provides Year-End Update to Shareholders TradingView"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "published_at": "2026-12-31T20:43:39+00:00",
-      "published_epoch": 1798749819.0,
-      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 672 # Comments: 478"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "Kentucky's bourbon crisis points to an estimated 8-million-bushel drop in corn use - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1ViZVpkM2szSlczSmdxQXFfTFdxLU9PSnpKbTMyRzN2OTByMnJSRTI5aHVqSEtpSkVCSFk1NjVpdFp0dklpNmxBMzNWejVlR3FLV2I5UnV1Y0RobTZBSXhONlNQV0FLZGREdlV2cHNQZUtDTzJnS2d4WnozdzlMV3NJdkJ3ZDBCWFhPVzdkUVVMc0gyMi00b0lQOHZiSmktRDZ6TzhYZldzcEhwQVp1WnF4ajFkbUpi?oc=5",
-      "published_at": "2026-12-31T20:40:46+00:00",
-      "published_epoch": 1798749646.0,
-      "summary": "Kentucky's bourbon crisis points to an estimated 8-million-bushel drop in corn use AgroLatam"
+      "title": "Central Bank of Libya Denounces Abduction of Senior Staff - Libya Herald",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeFhpNTYxMklRTXJuNUI5NnIyaG9JbTRFclRIbXVjUzBxNlFaMzItWHAwZ1gxZkZmTXRZMS1TQ1JSUDJlc1hhUDJUZkpTcUVrQ3JQRnh4U1dwY0RDQkJhXzByTlRvMG0wQ2QxZV83SUZnOXI4cEhUdnNadGdWV0EyWFpQOVZqU01iVjMxTnZ5bVpGZjZGb3VVZFNsUG1MMXE0eEZRaFRKc0lZM19XMHZ5bmVSVFdPdmRMWHRMdGpDNEk?oc=5",
+      "published_at": "2027-01-01T21:12:00+00:00",
+      "published_epoch": 1798837920.0,
+      "summary": "Central Bank of Libya Denounces Abduction of Senior Staff Libya Herald"
     },
     {
       "source": "Google News: AI",
       "category": "ai",
-      "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
-      "published_at": "2026-12-31T20:25:40+00:00",
-      "published_epoch": 1798748740.0,
-      "summary": "How JD Sports and Braze Are Building The Future of Agentic Commerce WWD"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "Trump bans Chinese cars until 2042, adding a new trade risk for US soybean farmers - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb19jb2hNMmR6dUQ5d0FicDNNOE1YQnVyUklxN0s3eU5UcGUwQzdoZW1pb2p3TmNuNlMwbm5ud3FfMklvbllGSjFHVWk1eEVvUWhvMUxZXzdtSlN6UWx2T3pQN2FtOHgtVHpXZGZiMzRZUUE5SFBGNWU0TWt2NC1zS3NUbV9KdDFPTjJ0MDBoR3JIbmRaeFFRODZvUmhReXRpcjhxSlNFbm5wN25qRFJIeFFMV2FsRzJQ?oc=5",
-      "published_at": "2026-12-31T20:23:30+00:00",
-      "published_epoch": 1798748610.0,
-      "summary": "Trump bans Chinese cars until 2042, adding a new trade risk for US soybean farmers AgroLatam"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T20:15:31+00:00",
-      "published_epoch": 1798748131.0,
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+      "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzFYdHczbkxsVkMxQjhIWWZwQ2lNMGVRS1RsNXF0RXZGMFlTTWdKbHk1ZnRZcXhaRnlXMGVXOVlzQno3VU9PT081Y0hNTUhOUnQ3M3pBdXR3YzFoTjBkYmU4Qlphc05oazdTOVN6ajNUMVhUM2tDN1RSV1puWE95anVHekVqQnB0OVE?oc=5",
+      "published_at": "2027-01-01T21:01:04+00:00",
+      "published_epoch": 1798837264.0,
+      "summary": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning Unite.AI"
     },
     {
       "source": "Hacker News Front Page",
       "category": "software",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "published_at": "2026-12-31T20:11:10+00:00",
-      "published_epoch": 1798747870.0,
-      "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 53 # Comments: 12"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions - EE Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmVoVy1RaTBFeE01NEh6Q0txZlp2UHdncVBtY2FodHJWTkREMy1obVFsZmZiYkhPeUdFdWlKSmpyT0lEM1Q4dm9qZk9fSEZzNGUxWVAzRk12alZRdl90VG80M0R2ZkVJTm11cHo0MS0xWkZTS0VKUGVTZEFPNUs3RVdKcGF4aWhUclNKWll4bXJNMDU1N1E?oc=5",
-      "published_at": "2026-12-31T20:01:10+00:00",
-      "published_epoch": 1798747270.0,
-      "summary": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions EE Times"
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "published_at": "2027-01-01T21:00:50+00:00",
+      "published_epoch": 1798837250.0,
+      "summary": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0"
     },
     {
       "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "U.S. Tariffs Reshape Global Textile Trade Patterns - RFD-TV",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LYVFLUS1Ha3dMZldzOHNOLWg3b3FmanNEWF9wYUNGUWZRNXRGaTlVbGtLM3Y0LXFzclc2MkFKXzdOQWVfRjNaVEs4bC1OaUg2enZsYmxxVmtXQ0o5bmVuMExfWmVyQ013WGFoVDhFR0N4a0VOTlE1MExuOA?oc=5",
-      "published_at": "2026-12-31T19:43:37+00:00",
-      "published_epoch": 1798746217.0,
-      "summary": "U.S. Tariffs Reshape Global Textile Trade Patterns RFD-TV"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Beyond the Traditional Cloud: How Chile Is Positioning Itself to Attract AI Factories - InvestChile",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsMGo1c05OSWFsN3hiNVZaY2NEckdBejJPeWRPaGQxY2x0QmJqUEt4X1NFWHVTMDJsdXFKY0dINnB3b21nNVF1UXJIYmhtUnpIQ0RjMkZOdjJVRFpEOUVocXhFVmRmQ1NiRFB3QdIBb0FVX3lxTE5QcjhvaFJubW9WdUEwa0oyNGRKNWJOUmRTckdNMzFqZUczbEJLcVp4TVpvYlZfQXJoRTYwclJQSHpnUzY2Q2V1S1ZYSUpucDg4eWotV1FsV2phb215ZzZ4N0FYeXdzdlAxd3diQkgxOA?oc=5",
-      "published_at": "2026-12-31T19:41:56+00:00",
-      "published_epoch": 1798746116.0,
-      "summary": "Beyond the Traditional Cloud: How Chile Is Positioning Itself to Attract AI Factories InvestChile"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Programming in Go on a Macintosh Plus on a website - Boing Boing",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE82TF9ZRVF1dlRGUE1VWFVEdlhvbHN6eHRSUFp0SmFzVE5BTTZFN1djZnpBZTlFT2l5cGVqX0pqR2pIUkZWbnVwaHhidzRCVnlJa0hScGx3NC1taV9uS3lpWFVJZENPRXhOY2RsdjVOdFdwNjlaV1FualdIcWdNRnFTcmFNeGpzcXlaYmQwN0k3VzjSAZgBQVVfeXFMTkNjVTB2ODVSYmVFV0dyYVpDWENrZ2g3MFNRVTBiSklVNFd2SkF2RC1YdjViVWE5Nld3Y2tFbDN5RUNUXzBtRmkyOFpZaFhkbGFaXzY1cUVBdWx4WnV1TFZJekZMY0drTW1kYjBJd1k0cFFoR0lkTktCRFJuRWxaXzlPR1NaVGFTUjZ4OGhXcU1ad0tRZG9BeHg?oc=5",
-      "published_at": "2026-12-31T19:39:47+00:00",
-      "published_epoch": 1798745987.0,
-      "summary": "Programming in Go on a Macintosh Plus on a website Boing Boing"
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaThOSndIb09HYlFUYV9hUzE3RFZFSExyNlR6R3FRQlNQVnFBSXJram9VSDhsa1Y5OXhjT2Rkc1h1dVhtZjlNZHFFN3JmOWRZTzdYbFljbDBwTnlqRDRyVUJyTWhuWU9IZi1YeHBPTWZFOFUtZFRMNml0eExxUEVjQS1TVzhBN216N0Fn?oc=5",
-      "published_at": "2026-12-31T19:33:00+00:00",
-      "published_epoch": 1798745580.0,
-      "summary": "Sovereign AI faces a real-world test as enterprises confront gaps in control SiliconANGLE"
+      "title": "Korea's exports forecast to top $1 trillion amid AI, tariff uncertainties - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMnc1NWd2cjMzQVZKZEE2cTNvWndqTnROc1VtNkpyTllTNmZBVGpsdWdSXzdJMU1LbnJjZmJBWU0xZHd3VHNTTGxjaTU2d0hSek5SYWtueEQwVm9jRE9iRG92WjdKdjJROWxjSWpiOGJsU3k0QjQtVS1hOTNJQU3SAZMBQVVfeXFMTzV0eVY5VGhLWVBydWE3bkoycHdpb1hYS29nbk1WNUNUa2Nkd09yUGJZTnlyeVZYd05hdmsxUDZ0NDRXUTBlWTJDbWM1Y2c2ZUFQaTFpbHZ6Yi1KZW9TeWFob29xdThHNDZodzhEVFUzcW1vV2lrajdxVEp6MWw5TGgtZU5ibGxPaURLcGc0RnQ0RTFZ?oc=5",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "published_epoch": 1798837200.0,
+      "summary": "Korea's exports forecast to top $1 trillion amid AI, tariff uncertainties Chosunbiz"
     },
     {
       "source": "Hacker News Front Page",
       "category": "software",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "published_at": "2026-12-31T19:20:25+00:00",
-      "published_epoch": 1798744825.0,
-      "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 94 # Comments: 19"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T18:59:27+00:00",
-      "published_epoch": 1798743567.0,
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Altia - Embedded Interface Software - yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBSZnRacWhzZWdYOTVtM1ZRb3RHekY4Y0IwYkZINjRCOTktemlqekEwMDlXZW1DdlJ0SVoza1F3?oc=5",
-      "published_at": "2026-12-31T18:47:18+00:00",
-      "published_epoch": 1798742838.0,
-      "summary": "Altia - Embedded Interface Software yespress.io"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "published_at": "2026-12-31T18:35:42+00:00",
-      "published_epoch": 1798742142.0,
-      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 559 # Comments: 132"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Promising Manufacturing Stocks To Consider - December 31st - MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTnJ0M1ZhZW5yZkdWcVpPUVBRbXg1UFo5dHljVmNWWmJKcVY0ajV5TnRKQi1nZ3lvZ25RaGNvVUcwTkVoOGRnX0xidUdhdHZ4VmEteUkxVzhkMjMzUm84RmV1TEdkUFpxUzU0SUlTM3VhRkduT2hHdGZjVXZqcVdCNHFsT1B0NzF1QmQwYXJRdjB0dGRvX3ctRFk2THBDYTJYejZ6bzBtanptYzN3YXlvMV8xaGNNUQ?oc=5",
-      "published_at": "2026-12-31T18:18:03+00:00",
-      "published_epoch": 1798741083.0,
-      "summary": "Promising Manufacturing Stocks To Consider - December 31st MarketBeat"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUc0UnZ1THdFOVNWMlJUZ293M2R0UHFCS0I1d2RwclhNOTktVEZGc2M4VHk0SmJ2TFNrY043aFZ2MHRnZmdSSFk3VTlaU3lfZ3ByQnF6UWpGNjBMTHZOcVRJcWQ0LUdWNXRLdGtrSTZIaWdqMmEyMU94NmdlQnVoS2JObDBPQmhaaDFEMXF2QVcwUDlTMll3SGF3bXNmMHZIalBiRHhLaTY4djJ0c1Y0Tjg0dUtXcTI1Vk9zM0xGajhLNTNGRXRQQmZZMlI?oc=5",
-      "published_at": "2026-12-31T18:08:00+00:00",
-      "published_epoch": 1798740480.0,
-      "summary": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown 24/7 Wall St."
-    },
-    {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Hop-on Outlines Digitalage's 2027 Plan for Recurring Revenue From Streaming and Newsroom Software - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVHdpTWtSRkhIc05pWmNSOTVrQVozblA0bTBkaTNzbUgyWk04bzN4ekhIblVtQ3VqSnQ5Q2RLVnZPS3NsVV9OblFURHlsUzZic0N5SjFvUGFUUzlHUTU1aV91dHRZMDJDVmVLUDFYR0ZDNHdVcDl6eUZwMmVxbzFsSTY4ZEV2UUpjTHUwRVV5YjJfVnR4VENVZDd5b19VQ3lUM19seHZuMm9JVmxycGQzTnZMUHpBZ3NGeUF6U3VzYzFyd2JKOGE4TU5MRWVKOEtwcDB6T1IyUWd4cEZuc1k5SlRzTDZwY2FBdkdnT0dB?oc=5",
-      "published_at": "2026-12-31T18:00:00+00:00",
-      "published_epoch": 1798740000.0,
-      "summary": "Hop-on Outlines Digitalage's 2027 Plan for Recurring Revenue From Streaming and Newsroom Software TradingView"
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T17:53:40+00:00",
-      "published_epoch": 1798739620.0,
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-    },
-    {
-      "source": "BBC World",
-      "category": "geopolitics",
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T17:51:20+00:00",
-      "published_epoch": 1798739480.0,
-      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country."
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Monolithic Power Systems Ends Last Trading Session of 2026 Slightly Lower - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84Tm92TDFpRnRTUzNkeUt3Mi1GQXhwZHdNNVFoSGg0eHpHZTE5V2ViRk5uMnh0Q3RscHlNWlFXeHZPV21iN3NoeTl4bkFrcElGaGI5ZGlLV25NM0RZampVZFNR?oc=5",
-      "published_at": "2026-12-31T17:35:00+00:00",
-      "published_epoch": 1798738500.0,
-      "summary": "Monolithic Power Systems Ends Last Trading Session of 2026 Slightly Lower 재경일보"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "published_epoch": 1798836843.0,
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 134 # Comments: 28"
     },
     {
       "source": "Google News: AI",
       "category": "ai",
-      "title": "Cyberattack Update: Map Shows States Declaring Emergency Warnings After AI Threats - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZEdIbl9xYk04UHN6bnRucDR4cDNiVU9tWl9wUWdWME1KZkhwSDBQTXYzYUo0TnpDTWM5ZUJmQWNQQl9HeHVKaTZPbDJhM0dUTHMzQy1BZGJqYWJOLXNNc0FNMHpvNlh6SW9IcWZmY3NBZy1RajZJeTgwQk84RUFRa3JWUGRPLVhwR2c?oc=5",
-      "published_at": "2026-12-31T17:26:00+00:00",
-      "published_epoch": 1798737960.0,
-      "summary": "Cyberattack Update: Map Shows States Declaring Emergency Warnings After AI Threats Newsweek"
+      "title": "FCC Approves StarCloud's Space Data Center Following SpaceX - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjEyaXJmUUQ1UGNmMDc1Wng0NC1VX3VPaHNaS3RIc0Rob2I0SGZTenpoVlNJUlNEal92bWNWTHJPUVo4N0VwNXFzaWxmN01YRm9ILWdjOExCT2ZrNGVxZ1FmYlNKTDdfRzV4S3F6QVRXOVpSd0lnLTdINElhYXB2NmlZRUpXSmRJ?oc=5",
+      "published_at": "2027-01-01T20:40:14+00:00",
+      "published_epoch": 1798836014.0,
+      "summary": "FCC Approves StarCloud's Space Data Center Following SpaceX 조선일보"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T20:38:39+00:00",
+      "published_epoch": 1798835919.0,
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Top 10 Products of 2026, AI's Impact on Embedded Development Costs, RISC-V MCUs and Automotive Safety: Embedded Week Insights - www.embedded.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSF82MnZlYl9kU0hJZVFHMGdVNDlPTXJfV2FOZlA5OVNLN29pamF3Y1UzdzBEcFF5T3BYYUt4enlxMUxidUdnSHVXaXl1cmlramlxUHg2bjVjNEQyQU4yQ0pUTnVMbU5Vc1d5YV9HZno1elQxNnJDbjlDSkx5SnllZnM3M1hvSkxQSE5sZFJuZGpJQTN1NHJFV3dTUWZWeWtOems1TUhwWTlhTDk5dUlYVWZfSXMtaWlVZzJ3WjdvM0RQYTVOblp4V2tqSVdfdEU2Yl9qLVFwOURQYzFVQzVr?oc=5",
+      "published_at": "2027-01-01T20:25:05+00:00",
+      "published_epoch": 1798835105.0,
+      "summary": "Top 10 Products of 2026, AI's Impact on Embedded Development Costs, RISC-V MCUs and Automotive Safety: Embedded Week Insights www.embedded.com"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "published_at": "2027-01-01T20:14:16+00:00",
+      "published_epoch": 1798834456.0,
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 144 # Comments: 46"
     },
     {
       "source": "Google News: Startups and Business",
       "category": "business",
-      "title": "Gavin Bunshaw - Co-founder and Co-CEO, DB Results - yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XRm53ZnVzX1dMMFlfSGtCN2k1Skoxbm1iUG1oTXBpeUlYU0FERy1aMEVfN2x2bGNOQUZOa1NMVk1lbW1ZZjZtTg?oc=5",
-      "published_at": "2026-12-31T17:23:53+00:00",
-      "published_epoch": 1798737833.0,
-      "summary": "Gavin Bunshaw - Co-founder and Co-CEO, DB Results yespress.io"
+      "title": "Intelink Law Group PC - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81UkUxZ2pGakhVM25fR01ieWswdzJmdnhCdjJVdFg1bUpzcUV4VXVvQjhMdWhxa3RDdEExOVpvNHNPM3NhTHpxbldZN1JZRjBfOFZJ?oc=5",
+      "published_at": "2027-01-01T20:07:52+00:00",
+      "published_epoch": 1798834072.0,
+      "summary": "Intelink Law Group PC yespress.io"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Moog Fires Three Guns From One Drone-Killer Turret for Army Contest - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHRKcndaaGUySUc4Q19ZYkJWd1pYVXc4anBIUlBOdWtmXzB1WTZYVzBueE4za3Bfdzgwd1RfaHRTejRzcWF5VmJxR3pqU1pCYjFUUVd3Y3Rja1VTQ2psdzBnV2Q0VW40WGNuWkQ0aFJXWk1ra0xseGRTX1RNczhneDV6NC1yMjh5OTZwbTlNeUY?oc=5",
+      "published_at": "2027-01-01T20:07:00+00:00",
+      "published_epoch": 1798834020.0,
+      "summary": "Moog Fires Three Guns From One Drone-Killer Turret for Army Contest DroneXL"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause - IEEE Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zdG1ja1lkNE9weWN1aFNjR01fODZfa2RNZ3M2LWhJR0JuQi10WGlJc1JlRlpzRFM2bzgxaU54MFBEdFQzX0pxUTB6bkVnTE5JZTNDa0lPV0hqRHNqRnFvSnUyUmUtZ1BKbzEyMFItaU9DeDZmMzZnaTh3MA?oc=5",
+      "published_at": "2027-01-01T20:05:40+00:00",
+      "published_epoch": 1798833940.0,
+      "summary": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause IEEE Spectrum"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T19:52:32+00:00",
+      "published_epoch": 1798833152.0,
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
     },
     {
       "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High - Reason Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmoxdmxvblhyTElHZ3RCYWpmTFY2RmV5MHNEV0RNTjlkLXllZXl3ZTJkcXp0T1dETVNqdFljQzlXMFdXOXRwRWpodWpRTU5hMldYRTNLX3F1N3JPVk82Tzl6M1V6YjBQbkVIdWY4SDJFS245MDFjdTY1WUJ5ZDJwcXZ1N3dUak8zZmtCLWVxQlNxX0RMbEFZSnVR?oc=5",
-      "published_at": "2026-12-31T17:15:21+00:00",
-      "published_epoch": 1798737321.0,
-      "summary": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High Reason Magazine"
+      "title": "Trump Lists India-US Trade Deal Among 2026 Achievements - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlFpLU56OEpzb3J5Z2lLa0lEWW1ZMldjZ1lpR0QtWUtUVmV3VFpKenpJaGJnZVJOWUt5U1hWdjBpRldIWF9GTk80dngyRHpJRW4yY3B5amEyaXF3ajlwUkNSM2ltalRSZ0lkYWV0eVNRLXJyZDJwbjQya0N6U1NsaXV4U200clRHU1g4cE5vMWpFQnZZcUhKV21lX2VpemdXWXFpa2lZcTU5LTTSAbABQVVfeXFMUEZhUFFZdlprXzBmVW1RWVRIV05sTzdEVXZYYmF5UmNiSWNYd1hkMy1PWXNhMGJabGxzOWRBdkJ1Y29FM3Q5MVJqMUJCQVdBcnhnRHNmalJlLW5FaS1FQXBja2ZsazI1ZEdJM3NFN3pYTDZ4R05FVWIxUy0xUzZfSjRxbUZOMkluZ3NfcXdaYmQtR1k1YXBiTVgwR290MDlTd3g0aGR5SWlVMnpjSElSQWQ?oc=5",
+      "published_at": "2027-01-01T19:43:46+00:00",
+      "published_epoch": 1798832626.0,
+      "summary": "Trump Lists India-US Trade Deal Among 2026 Achievements Rediff MoneyWiz"
     },
     {
-      "source": "BBC World",
+      "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T17:09:13+00:00",
-      "published_epoch": 1798736953.0,
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+      "title": "Double standards of power: JVP condemns US attack on Cuba, NPP Govt settles for ‘deep concern’ - The Morning",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Td1hjc0hvMGRYUGlxS09hQ0cyYlNkM0ZQZGhDR0RoWEZmWEZ5LWpsZllmRDB4dEg5XzBfdC1yTXJmTnl6ckQ1OFMxWFl0MEV6U0hVclZiSTNfNm1oSUlSSmU4VUVEdw?oc=5",
+      "published_at": "2027-01-01T19:35:01+00:00",
+      "published_epoch": 1798832101.0,
+      "summary": "Double standards of power: JVP condemns US attack on Cuba, NPP Govt settles for ‘deep concern’ The Morning"
     },
     {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "SAHCO Appoints Babatunde Afolabi Acting CEO - Business Post Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjdtT01sd09abzNiRXI0RlVsQkt4d0tNbWU2dzVzdzJJaV8xRlFDdkRJVUJOS0dMRGRxdWdLeWhpZVctLURDQlVOdzZiVUVRRVVqeFNtNkxuTjdZeTNfUTJ3Y2ZVS29WREp3d05kdFgzbUZzWFZWVjBIU3FtUk9FRHhB?oc=5",
-      "published_at": "2026-12-31T17:02:39+00:00",
-      "published_epoch": 1798736559.0,
-      "summary": "SAHCO Appoints Babatunde Afolabi Acting CEO Business Post Nigeria"
-    },
-    {
-      "source": "Google News: AI",
-      "category": "ai",
-      "title": "Balderton backs British start-up building defensive cyber AI - UK Defence Journal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWRxbEIzellFd045SUhxTXhSTkFkUkg5Uy1hMFpDYkphUml4anhqQnNwVk0xQnZtSUdqVzBXeFVRZXBOSXprNHpxYVVKdGJ0MTlJYUxyc2dHY2lLZ1NFMVN5Nm5naUpmNm5tT2V2VDdPNGEtTkh0cTlDZUZEV09MM1kzMk1aUHlSUHRWRTJHY3RvdWNBY0pxVQ?oc=5",
-      "published_at": "2026-12-31T17:00:30+00:00",
-      "published_epoch": 1798736430.0,
-      "summary": "Balderton backs British start-up building defensive cyber AI UK Defence Journal"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Sphere Defense Is Hiring a Senior Embedded Software Engineer - DroneXL",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjZ5QnJzSGJUR1BsTWpvS0Z6N1VlU2hDYk9DNy1BVVZVYWxqRmxlSkV1eXdrNU50cnZDU1NNQ1MwcjVfQ3ZLWVp6dmxDYU1VcTdLaEc0R1h6LVhsSFBnbDZBbk1NNDBhb1lqcEtjWktDV3hvVmhkRWFjQlN1TjB1MUY2Z2N4RzZILXZQejAwMFQ2cC0xQVE?oc=5",
-      "published_at": "2026-12-31T17:00:00+00:00",
-      "published_epoch": 1798736400.0,
-      "summary": "Sphere Defense Is Hiring a Senior Embedded Software Engineer DroneXL"
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran - The Tribune-Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcXExZk5saWZfa3NMSi12YTNCbHdIV3VFMjlQUDNlcUJ1Vm5ZaFpCZDlmR1RRbFNnVmZFME9kQ290MUVvbmxwc3ZhRlVOWU0xbnJ1bjNwYkpxRkpkdE9za0RZc2JsRGV3b19BQUVEWlhxOTRnbGJYU28zVW1CMEFFYXJaUTFRMmlqN3hfdFJDR3VBMGVoSDI3TnhsUEhfc1h4Q21PMUZxMlJHSTc1d1RXdDF5dkZLMkJ5M3ZvdTYyN2laYjZybXpsOXJRTVIwek9wZ3BEUlctalI1RXFaQlprcWVjczk5UHloc0RpN0ZRcE91SFBzMkxWSw?oc=5",
+      "published_at": "2027-01-01T19:30:00+00:00",
+      "published_epoch": 1798831800.0,
+      "summary": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran The Tribune-Democrat"
     },
     {
       "source": "Google News: Global Markets",
       "category": "finance",
-      "title": "Bank of Ghana Authorizes 16 Foreign Exchange Brokers and Four Cross-Border Payment Providers for 2027 - The Voice of Africa",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVJxaHZwekFiUTREUzdoWVRFdDA5Q2hBbHJ5WHBBV080UVEzRzRmMmhnMnhnOWQ4ZURvbUJjcnlVaC10cnFzN2FfSV81eTdLSXJOUXZQelZHVEpnNkJXTkJQejFyUXVoR0tFWU8wdjluRHNGcXpwNGRkVFZ6WkhYSVhCSUtaa1BpSU1RMQ?oc=5",
-      "published_at": "2026-12-31T16:48:54+00:00",
-      "published_epoch": 1798735734.0,
-      "summary": "Bank of Ghana Authorizes 16 Foreign Exchange Brokers and Four Cross-Border Payment Providers for 2027 The Voice of Africa"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "AI-enabled CCA successfully takes out live target drone in test - Military Embedded Systems",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUZBWWN5WFMySXV0MzBYc3dGVDRJVjBLTnlhT3pQc1BydFhKc0JvMEpJQUJQVUdFUnREWDJ5UDY2RDBqN01wSXpZYlBiUS1Fdk5tU1J3UUlqNzVKQkg5bi1tZV95LS1LYUhwS2dMNW50ZHA2TUt4NHBqWXo5RzA0T2gyY21XWHRtZ1JhdXVTbFctT01FRlhGN1FGaGNOeTdETTZ5bTNleGVLdnJVaGhWVA?oc=5",
-      "published_at": "2026-12-31T16:42:17+00:00",
-      "published_epoch": 1798735337.0,
-      "summary": "AI-enabled CCA successfully takes out live target drone in test Military Embedded Systems"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "category": "software",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "published_at": "2026-12-31T16:39:45+00:00",
-      "published_epoch": 1798735185.0,
-      "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 149 # Comments: 46"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology - وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5",
-      "published_at": "2026-12-31T16:33:11+00:00",
-      "published_epoch": 1798734791.0,
-      "summary": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology وكالة الأنباء السعودية"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV1NZOW83T213dnAtYXdrdngzX3NwTThLd3N2aHhLOXBTVUxRSklTcVVmWnpLOXFEcVVjLXdZNEZHTEhsRmwtVHo4bWo4alN0ZFZGeFNxa3l0WDdiZ2cyXzlPTXFMQ0d1bDFxTEpDYmV0alRYelBsa2pfRFBDekRybE5LVzdmVm45eWtSNGZfLVJ2Qk5QTkE2cUxNREg0Y3l3MDMtMTlsMEN3SGlvZzB6eHh2TnJ6VFc3cEFLdy1DNTdLZUtKd3M0Y0FOUFBHcURKMVVHZ1oya2czcjNnbWZja3dwSnI?oc=5",
-      "published_at": "2026-12-31T16:30:00+00:00",
-      "published_epoch": 1798734600.0,
-      "summary": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 The Tribune-Democrat"
+      "title": "Sri Lanka central bank introduces new dollar exchange rate benchmark - EconomyNext",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlJYSnZONG43WktHaTV4Z3Z6MFRZc0tDamZFUEdxSm5MeTd1dEEzdkFERE1OeHR3WTc3Umwxc1ozMjJ1bGkyRkJaWENtYkFyTlBjbWtseGppVGZLaTdXd1o4TGZMMmpTRE1KSkptRWVrWmlqNHpmcHE1c2Frb3dObEtWNTF5NnhGZzgzVHZjdmRaU29UakpuWTc2a3pVRTdoSmc?oc=5",
+      "published_at": "2027-01-01T19:21:40+00:00",
+      "published_epoch": 1798831300.0,
+      "summary": "Sri Lanka central bank introduces new dollar exchange rate benchmark EconomyNext"
     },
     {
       "source": "Google News: AI",
       "category": "ai",
-      "title": "2026 in review: What did Africa actually do with AI? - TechCabal",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOFpoX1k4eXUwZ0pEV2w5cGFMOFJ0Y2pheUZQY2pZM25LSGRjQ3dPcTVTbmJKNG5IT2ZHQjhESU5UM2xKQVNCUF84azVpNTFxeWVNektuZ3M4QjBKd2FCWHpzbmtHMTF0TmJmVHgtS0ptZm5zNFhDUkR4T3hIenJzYg?oc=5",
-      "published_at": "2026-12-31T16:28:59+00:00",
-      "published_epoch": 1798734539.0,
-      "summary": "2026 in review: What did Africa actually do with AI? TechCabal"
+      "title": "National Defence seeks AI to speed RCAF electronic warfare updates - www.vanguarddefence.ca",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFhSDFESDFZVC15ckRSSUxIUTR4VU0wMHVELVQtcVJrSjA4RDNDU3luVWdrcmg5d1BpWDRpN1lXa1QzLWJXVFRwbE02emhfWVlsM3plNXZiaFhPMXhRNGJwaWNSVTlQdEhXRDA4MllDTjNPTlNyNTVoZnh0dDA1Sm12VVlQYTdoOVk0cmJldkg3VDYzWVdzcHNuX0dOUm1R?oc=5",
+      "published_at": "2027-01-01T19:21:20+00:00",
+      "published_epoch": 1798831280.0,
+      "summary": "National Defence seeks AI to speed RCAF electronic warfare updates www.vanguarddefence.ca"
     },
     {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Bloomberg CTO Shawn Edwards Recognized on Constellation Research’s 2024-2025 Artificial Intelligence 150 - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHJ6U1N0TWNGN2VyY2p1U0stTll5cjNhSTBlMjVyZlNiYjhKVXFBSVF0Tld5YUlLaG85NUJwRWc1V052OHFNU203cWpia2Rvb2dNbXdOZlEwRXhpSDV1MWp1QUp1amxIUUxQc0ZaY3RnQ0hDMDlKaEZEY1RESHk1amVCMkZjcXRjU1R0U2YzS1lBTmtzUkg0Umc5ZXViY04wSFNRdVZMSzRNcEU4NzFzN0JZRmVLWmktbTh4ZzZ5NjFRQVpETEdnVkJR?oc=5",
-      "published_at": "2026-12-31T16:28:33+00:00",
-      "published_epoch": 1798734513.0,
-      "summary": "Bloomberg CTO Shawn Edwards Recognized on Constellation Research’s 2024-2025 Artificial Intelligence 150 Bloomberg.com"
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published_at": "2027-01-01T19:01:50+00:00",
+      "published_epoch": 1798830110.0,
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
     },
     {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "CSEP Research Analyst/Associate – Foreign Policy and Security Studies 2027: Job Opportunity in India - Global South Opportunities",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzcDFNc2M1TTZLdEtubVNJRXlHaktiNGpxdzlKcjIyVWZ2dzhBRHlKcDlLaTA1bVAzRjYzdEJWR3pJcUlNWVNWTE5VRVJLZ0RyNm5QSVJ1WXE1YXlabzlUMlRJOElLdmhEVUxtaTdhOA?oc=5",
-      "published_at": "2026-12-31T16:26:31+00:00",
-      "published_epoch": 1798734391.0,
-      "summary": "CSEP Research Analyst/Associate – Foreign Policy and Security Studies 2027: Job Opportunity in India Global South Opportunities"
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "2026 Letter",
+      "url": "https://danwang.co/2026-letter/",
+      "published_at": "2027-01-01T18:57:19+00:00",
+      "published_epoch": 1798829839.0,
+      "summary": "Article URL: https://danwang.co/2026-letter/ Comments URL: https://news.ycombinator.com/item?id=51150548 Points: 53 # Comments: 7"
     },
     {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Intel’s Legal Troubles Highlight a Bigger Problem: Its Manufacturing Strategy - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEJPV21ETEw0MDE0WG5VY0FiNDJCekZySkVDSS0xd0JvbUFKMl9qYllFOGMtRXBldWVzckJLUjZxRVM4WXU0Ykt5VE1pNkFKUUNLa3hCbkJsd0VsbmFKbjhJY3Vjamt0RC1zM2x3QnN5YWpTZ2VGWWppLVh6ckdTdVd4cEdYLWxfNXVSVFJ2SU1tUHZ4VjBlZ05WX0I1SGtIbktNMGhER25yZmNhWlU2ZjNlTV8?oc=5",
-      "published_at": "2026-12-31T16:06:27+00:00",
-      "published_epoch": 1798733187.0,
-      "summary": "Intel’s Legal Troubles Highlight a Bigger Problem: Its Manufacturing Strategy Technology Org"
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDI4bm1QVzg0QzdtY2YtQ0MwMmstZFFZTDl3aS0zaTZsYmlyb2w2bFRqN3BTRnNBYXJETGZJMWpNR0J5NmxKUlRaOUFPV2hCX1BlTFNHS09FSG9QVTlvTnJ4RlFHaDA0dERWSE5uY0FaWi01dDhNc0tpLVk3Y2hQZHRsZkZCMDZ6dDE3SDV5Smp5d3hCUy1IZWF6b1o2QmV5WXJ3Mm1yN2dXbmdoWGIzTA?oc=5",
+      "published_at": "2027-01-01T18:54:24+00:00",
+      "published_epoch": 1798829664.0,
+      "summary": "Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals Arageek"
     },
     {
-      "source": "Google News: Startups and Business",
-      "category": "business",
-      "title": "Beyond smartphones, towards smarter homes: Xiaomi India COO Sudhin Mathur on 2026's challenges and the road... - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDlVSXoxYTQ3SjRraFV3cVVmR3dOdGs0Q2o4alR6ME5VU3RsdnhRQjVmdVBZQTM0TzZ5eDV6RGw0c0xmaDl4bThFMjFVRmw5LTZtNTBRZFJVaW9iOEV5ZzNSbHdvbld4clY5emlXQ1FTWFlycGpfUm5SR2V0Z19NNVNMa1drQ3BGMTR1U0VFbGxhYU1TN2hZWEM3cDBnY25ZaERVLWhhYUx2UFF6R0dmQ2wyRWpXN2NjeHBn0gHAAUFVX3lxTE1VY1BMcU4yNXF2bERBakFWUS15a3ZpeEJ1V2tJWTU2V0dabm9PNEJVZ2lVck9FMlZUVnpjdnhGQ2JsZ0d4S2N2clhOX1ZoM1dRX3NVa0IxREV2RmNMTFJFZS1TUEYxNDhNblBqOTNZOHBuMjlWdVEzZlFueGRsQlh2WU9JeU9jcEVlUExYeTg0aGdsMVVqNTlqNlNtWW5kWFF5Tk5NbmV2cDFCbFpfRXQ1ZmVyQU8tejhnSFlOSzdGRw?oc=5",
-      "published_at": "2026-12-31T15:58:25+00:00",
-      "published_epoch": 1798732705.0,
-      "summary": "Beyond smartphones, towards smarter homes: Xiaomi India COO Sudhin Mathur on 2026's challenges and the road... Firstpost"
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Bengaluru Semiconductor Design Industry: Who Is There - Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGloVTdaeWdpeXdOUjZQTEt2bkhYTllYQlFtcXFpeWxidWNVVGJQSWF2RTNyMzJUWVhXSmVkblcyZTJLWHJyRW9sZXluSVRqVFd1YWVIczd1RDRPZmk2Z2p1SXctMms3cG9iTTZNZzZTdXpwRXd4ZVJSOU11WC1oRDNJU3M2czFQcnc?oc=5",
+      "published_at": "2027-01-01T18:50:00+00:00",
+      "published_epoch": 1798829400.0,
+      "summary": "Bengaluru Semiconductor Design Industry: Who Is There Envanter Medya"
     },
     {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "The Great Export Unlock: Dismantling the Barriers to India’s Global Ambitions - The Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQWVibnkxUkRJc2dWUVdWcHNaWURxenB1NGRFd2kyVVV5OXlSUmRlRnctVzlVTU9uUXk2VnRqY1Z6ZmdVc1BWX05TOVBhN3luT0prMXFja0dqREJmb2t4UGhXTTd5YWtOQTF5OUpYeHdSWjhtQ0lwVFh3RndFYnlUd0xhNVJ6S1Qwc3ktMkVMaU94T09HWEQ1OGlXODBsaEprbXVSSnlR?oc=5",
-      "published_at": "2026-12-31T15:36:14+00:00",
-      "published_epoch": 1798731374.0,
-      "summary": "The Great Export Unlock: Dismantling the Barriers to India’s Global Ambitions The Geopolitics"
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "published_at": "2027-01-01T18:48:35+00:00",
+      "published_epoch": 1798829315.0,
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. Comments URL: https://news.ycombinator.com/item?id=51150413 Points: 316 # Comments: 84"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Türkiye's Erdogan urges tighter ethical, legal rules to address AI risks - TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcTFMQWtIY3JNUUZqRjlINlA1aHdmeWp1V3JuNkJ1eDZmZ3FUamJWSThjblpHTDVmMTZrcEpCa2ZMbFYwclpJWVREekVoU090ZWFIeXplYWI?oc=5",
+      "published_at": "2027-01-01T18:41:46+00:00",
+      "published_epoch": 1798828906.0,
+      "summary": "Türkiye's Erdogan urges tighter ethical, legal rules to address AI risks TRT World"
     },
     {
       "source": "BBC World",
       "category": "geopolitics",
-      "title": "Why has the US banned Chinese cars?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T15:16:36+00:00",
-      "published_epoch": 1798730196.0,
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T18:18:02+00:00",
+      "published_epoch": 1798827482.0,
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "The Business of Building: Phil Flora on Earning Trust and Growing in Legal Technology - The Social Media Butterfly",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2h5NXF0dzdnd2UxZ09wZnJLTV9yd1h3U05rQlJUVkJiN2NKY0dtanR5eUhoRHVnVVREeFh0Y2dfRmxaakJmUFZDdlVldkdzaFpjWEx2aHhGLTh2cnBZb0wtQm1Cd0NwMkpsaHF4WlU0VkZQcUlvdlhKVEZwR0NnajNaMjFNbjUz?oc=5",
+      "published_at": "2027-01-01T18:16:31+00:00",
+      "published_epoch": 1798827391.0,
+      "summary": "The Business of Building: Phil Flora on Earning Trust and Growing in Legal Technology The Social Media Butterfly"
+    },
+    {
+      "source": "Google News: Semiconductors and Embedded",
+      "category": "ai_embedded",
+      "title": "Cadence Stock And 2 Chip Software Names Facing New US Export Rules - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVmktNVlzdThjOXNGWVp3TlB6WlhldVc4Rm1MWG1TS1RWdVQ1T2lnVFJOdkZzWTJfWm1XazJCQUNZQU9lNmhNMkI4QUFfMlBjWnFVSXl2Ml9MR2RkUEV0bVlpMzMxRlMtY1BWX3h4NG51Z2Y4SmFDOFlJZ1NZcUJGODJfby00UlJJajNZbUFpVWhXS3VOamlKX0poS1VEbE9IcVhRMGQwbUxvS1JTVlFWY25rQ2hfNG9mb2didFVxUk9fSlcycFNpVVVJaUl4TEZRWEZCYWJaeVnSAd4BQVVfeXFMTlFTaHNZenVnbUdLQXR2enZlTzZ3RU1LVkwyY25WNVRJcV82b21zYnRXU3R0ZVNkdnN2Ul93UnVPNW1hRjVZRDNrODJhS0JBaExPZ3NKbmx4Q2RkNWpPeENWQ3ljUHJvaTJxTHZadl9jY2hGb29XczllSHNJeldSb0VIOWRqbUxSR0NtNlBtUGpxb0t0YnhIQUIxcG1fYkRhdW1FckdWX1JMTlhVTjFvWERJeGloVzI1a2g1ZmYxTUVYSUJZVThudVh1ZEk5ZXNONFh6ZDdoejJxeldNTHp3?oc=5",
+      "published_at": "2027-01-01T18:08:39+00:00",
+      "published_epoch": 1798826919.0,
+      "summary": "Cadence Stock And 2 Chip Software Names Facing New US Export Rules Simply Wall St"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "published_at": "2027-01-01T18:06:48+00:00",
+      "published_epoch": 1798826808.0,
+      "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 74 # Comments: 120"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:37:50+00:00",
+      "published_epoch": 1798825070.0,
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Palm Drive Capital - Global Early-Stage Investing - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHNy1uYTJybGRfN0NJLU9leEZ0R04wa3IwS21Gd3RTN0ZjMDVFNTNRMkRxZmwyR1hkUkthUU9pRTB0dUNmLTN6TDdHc2JqeVE?oc=5",
+      "published_at": "2027-01-01T17:36:36+00:00",
+      "published_epoch": 1798824996.0,
+      "summary": "Palm Drive Capital - Global Early-Stage Investing yespress.io"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Smash Capital - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WcHpyZFRiX2ZRemQzTkpRTWZNSnM4WjZ6MUpBcTZWUVRpY2swUzJjbGNQY29mZU1CNEZyaTIzM0p6Y2ltOUw5Tg?oc=5",
+      "published_at": "2027-01-01T17:34:31+00:00",
+      "published_epoch": 1798824871.0,
+      "summary": "Smash Capital yespress.io"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Tesla’s Musk Says No Large AI Model Can Control a Robot in Real Time - eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWkwMTN2QUFTd3FDS09POE1FQjNRdjJleV9xd2FPWXVPZGJOVURtbk1XTGJfSkV4T2g4MW5fdXVITVZ4UGpDbFJ5UXIzOEFfTzlvd2xUS1J6RmJoRjliZEVQWWZuWDRaeXBvWkhNaUE0eDd5VWNXTGNSNGxTdC1yQTZQRDdfbDE4MkU0Sng2eERVMUxnN2VGQ3VHcmp1Xzh2RkdiUg?oc=5",
+      "published_at": "2027-01-01T17:21:07+00:00",
+      "published_epoch": 1798824067.0,
+      "summary": "Tesla’s Musk Says No Large AI Model Can Control a Robot in Real Time eletric-vehicles.com"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "published_epoch": 1798823558.0,
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "published_at": "2027-01-01T17:06:58+00:00",
+      "published_epoch": 1798823218.0,
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 670 # Comments: 228"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "published_at": "2027-01-01T17:01:02+00:00",
+      "published_epoch": 1798822862.0,
+      "summary": "Different cells respond differently, and we don't know what mediates the effect."
     },
     {
       "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "Kai-Uwe Schrogl retires after 35 years in public service dedicated to space policy and international cooperation - Tech Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY0VFLTc5UmhHejNfWkN3OVo5SlJKZXI0YUdNRllnR09UTkswSTZrcDUzMlRuXzNidm8zdnVDWjNaYzNaNXJ4MzZWRTBPUGhzZGR3akluN0pfMWhTU0h1a1hkZENQVzF5SEtJVVV2MkJSTFFxRzdiVUhnNlUwUVFPODFQcHg0aUgtN3Vmb1FFX0R2QVhJSVpLeV9oM292a0xIMklqMEhXY2x4NmVkS084bW1remRrb0hUYmtjQkdjVW1WeVVqdGJhQmxHZk91Y2NpX3c0THhxSDJuVnI1c0FLY3YzSEFXdw?oc=5",
-      "published_at": "2026-12-31T14:52:51+00:00",
-      "published_epoch": 1798728771.0,
-      "summary": "Kai-Uwe Schrogl retires after 35 years in public service dedicated to space policy and international cooperation Tech Review Africa"
-    },
-    {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "EQB Chief Executive Officer Chadwick Westlake to speak at RBC Capital Markets 2027 Canadian Bank CEO Conference - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPck1HQ3g5N1c0RzRGMTV4anFfaXRTMDNBQ1FkTFR6VFlEVHJMWl9SNk1UclY3RktNU3FTb0tOTEx3U0gwVU52VFJOc3ctMVdTZkFOcWszeGhxdUh1OWRBZzY3UjBrbzZTSE1tQ2tZRks0LVUyYnBWSW8xN2lDcDdVZmktQy1Qa1BFNUt4dXZqc21KSExhT0tkSlJYbU5qczRGY2psX0I0RTdBMURSWEw2dzhOcFBFUEV0YTJQdVBaTENPWV9lMFZ5RjVFRklOWUJjcmpIYUYxajZ2MFVpanJmZW5qMnZqRHFBUEczUy1MUzJpX2pKLVFVTXln?oc=5",
-      "published_at": "2026-12-31T14:46:04+00:00",
-      "published_epoch": 1798728364.0,
-      "summary": "EQB Chief Executive Officer Chadwick Westlake to speak at RBC Capital Markets 2027 Canadian Bank CEO Conference StreetInsider"
-    },
-    {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "Uganda central bank warns IMF delay could weigh on shilling - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkJLR1NUTXJiZEJHb1Z3TWdYQ0lZcmVCck53U1JDRm40ZzZtR3RMZjZCbjBGNWxGQ1FmMl9iUndEY3VlN1BIc0FvYjJpcW5CbGVNeU1pcy1aWm9EVkJzTWdsWEVndnZDTzVMNGJZUkxXVDNZTG9raktuellhV0hPQVZrT1dIZ3l2dUhESDVlYUF4Zw?oc=5",
-      "published_at": "2026-12-31T14:27:00+00:00",
-      "published_epoch": 1798727220.0,
-      "summary": "Uganda central bank warns IMF delay could weigh on shilling IntelliNews"
-    },
-    {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "Tanzania central bank explores regulated retail gold market - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXRjRGp3UUFZT3BqLUw5MGRHNjI4V2ktaVV6bk95YlVmM3JIaVZ5d0JRRVdVdHl4M3N2WTlBX1ZEM21OeWtObnhROHFZMFA4V2VyeENOdmVjNlNyZzRSSnBzV3k1Mkxjc1lVWkt4eGpsNl9WMWJWemxmVUw3RTN0NGJYMEVfOGh3QVByazhuNEdxdw?oc=5",
-      "published_at": "2026-12-31T14:23:46+00:00",
-      "published_epoch": 1798727026.0,
-      "summary": "Tanzania central bank explores regulated retail gold market IntelliNews"
+      "title": "International Trade Cases To Watch In 2027 - Law360",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1lmX05FZDhveU5OczUxX0E3ZG1yQzZXZHRXT01EZDZ3M3A1VEVONjdscm5OQU5CTVgtTllWU1BSN1ZMb0p0dVp5eExSZWQ0TGRCdndNV3lCWjVBSENOQ1BUMjUyb0VxdjAycy16aGtXbHZNMjZnWFlNQlgtbzUzcmxnenhaZmdmYzg3OGNpWjNzVU9MVWtJTdIBVkFVX3lxTFBRRnZPaXJJZzdGZ0REeFBVSmJYVTBhSUFQb0RhbmpXSGV0eG5kNjVIZS1UNXZWZHhDM2JoeS1hUWxBZE5qNndmaHdXU20xUXNqTWQyNFNn?oc=5",
+      "published_at": "2027-01-01T17:00:34+00:00",
+      "published_epoch": 1798822834.0,
+      "summary": "International Trade Cases To Watch In 2027 Law360"
     },
     {
       "source": "Google News: Geopolitics",
       "category": "geopolitics",
-      "title": "The fee of 12 lei per parcel may be paid by either the recipient or the sender. - logos-pres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkwyUGlieXdsODlKRDhnQ0Q3MHF5S3llMl81Qno5SlJhZ0g0YUZMUlNVeVRzLUdIai12RHpXT01hWjRGNExRcm9BVm9mOE1SdFU0bUJoMEZYUmJaM3dPREtueHBsZzNtMWVpclRzOUk3M0hEU0JBSEVTOVRFcWRoREEtYWRLUm8zMENMVl9rSHNya000V3RfYWVQYXdrdGdRaE9qclc0azJpbDdXRlE?oc=5",
-      "published_at": "2026-12-31T14:22:10+00:00",
-      "published_epoch": 1798726930.0,
-      "summary": "The fee of 12 lei per parcel may be paid by either the recipient or the sender. logos-pres"
+      "title": "International Trade Policy To Watch In 2027 - Law360",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJQVE3WDVtTVFQTzA2aHVuREZ0Sy1BX1lHWDAzSDJhbnlHaUJhVEx4SHVJWmFKdnFRY3pfQXBQcEFQS1JidTY2UGFMUU5SNDBrbGFQQ05R0gFWQVVfeXFMUElBUTdYNW1NUVBPMDZodW5ERnRLLUFfWUdYMDNIMmFueUdpQmFUTHhIdUlaYUp2cVFjel9BcFBwQVBLUmJ1NjZQYUxRTlI0MGtsYVBDTlE?oc=5",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "published_epoch": 1798822800.0,
+      "summary": "International Trade Policy To Watch In 2027 Law360"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Redwood AI Strengthens Reactosphere Security Through Independent Penetration Testing by Packetlabs - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcGgyUXlQY2c0WF9hdWFud0prcXhxNlM1cWdQb2Zpd3l4bXBULVVsSkR2bkxIVkZjeV96VVBiRnY1R2hQNW9ZTUNNYmJKVEtTS2pfYk50TjYwV0FKaEw4dlJNYzV5RE9LN05lZXZHWEUxbGtPVnk3QzVpTXJ0SVR5WWpxcFRyS1FPSEdTS3FuM3hZRk1ySUlOLTZwR3ZqNVVYUWdxYTA4d3hOTkk4SnVwSm1GRnVfc1VyZ24teldRWHRqbjR1b2JXVXYzRDBiem4taWttNEQyZ1V0US03UnJuY3VYQTljU1hJckNDdTdFdw?oc=5",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "published_epoch": 1798822800.0,
+      "summary": "Redwood AI Strengthens Reactosphere Security Through Independent Penetration Testing by Packetlabs TradingView"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "published_at": "2027-01-01T16:58:18+00:00",
+      "published_epoch": 1798822698.0,
+      "summary": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points: 52 # Comments: 4"
+    },
+    {
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - Hillsdale Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVzJ0by1sSmtRTnh6WFNKRHJaV3JqQ3JqOWx1cUZWOXdBYnlFaGYzN0F6MGNnN2x4STBnRk13RjlXTUVNbjJPMVFHakxaUmdnR2RfcmhWaEdzZzJfWVpiY1pVcHE2TTRFTTV4V09lSkw5QmhjeWszT2ExMUhuTkQ2N1E2LUNyc0p0ZHJmMUI2V20yMnlwQTZLdEdzVmRwTnlTckd2bGVSRVBxNEpQOFNUbkR6aEI5YzRHOGRCTnU2QkEwZmMxRUx6WW4tTEN1eHF6T1dWb01KaS1tdw?oc=5",
+      "published_at": "2027-01-01T16:55:03+00:00",
+      "published_epoch": 1798822503.0,
+      "summary": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen Hillsdale Daily News"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published_at": "2027-01-01T16:38:30+00:00",
+      "published_epoch": 1798821510.0,
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 257 # Comments: 94"
+    },
+    {
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "2027’s big bets: Equities, Reits & corporate bonds - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakpuWDFwVVp2Rktpd0JLaTdJODVUQkpFR3B2RDJtMnQ2VGJBYWpudEs2aGhubVNQNjA2LUh3ZkVpcXBKTnBzZFo3TFdUYkxpZGhZZFRDZ2NGeGUyTV9YZUVjZnA0MV9wVWlWNFFIbUNHWTI2RHQybk9yYmFTTnpLcGtZMXdFTmthSGVaSlhwLWlNUnFtLUhmR9IBnwFBVV95cUxQQktWY1dXQm83d1lTVzc1RTJnaDc1X0VfY0czd2NtSk1sX3dYaWk2ZEM4VzNWa0JTcUZKWS1mRFdHQTNSR3F3QTRlM1RsRG5RM181Y08wOHhHSU95R3hicDZKdGxhT3lFUTljcWhBNnlkOS1EUTl1OERFUkd1bEM3b2VIMXFqVVpDcTY1UHRmSzhDMnZqNlktME5IQjNNUjg?oc=5",
+      "published_at": "2027-01-01T16:33:55+00:00",
+      "published_epoch": 1798821235.0,
+      "summary": "2027’s big bets: Equities, Reits & corporate bonds The Financial Express"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "published_at": "2027-01-01T16:32:13+00:00",
+      "published_epoch": 1798821133.0,
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 203 # Comments: 54"
+    },
+    {
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "Europe needs a global coalition to strengthen its economic position - logos-pres",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMG12TE5LOFEteFJwNjl6TDdiVnFTblVHWF9MMFJVdXZSMllwWXloSjMtbmZZMWVFOWNRT3dHcTIyd21LMzFUN1JGNWU5eTdlVC1oZVRCRE5RN2NISXJuUmtsMXU3Zzd4dmVCVWF0MUJTYWUybi12QzhUMVJuT3NSS2E0RGQxT242NURhaDlhLWxvWWs?oc=5",
+      "published_at": "2027-01-01T16:27:09+00:00",
+      "published_epoch": 1798820829.0,
+      "summary": "Europe needs a global coalition to strengthen its economic position logos-pres"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "published_at": "2027-01-01T16:26:24+00:00",
+      "published_epoch": 1798820784.0,
+      "summary": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/ Comments URL: https://news.ycombinator.com/item?id=51148415 Points: 48 # Comments: 62"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "published_at": "2027-01-01T16:21:15+00:00",
+      "published_epoch": 1798820475.0,
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Windfall brings Nvidia and AMD GPUs to Apple Silicon Macs - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWdpbG1QMUh2M1lENXVnUmNtTGZaalFhYTZ1Y056aUQ4TmZKZGZvYk8zS05YR0lnNTBCRVZxN0NVZlJkTTI5OXJ2ajc0N0RLc1ZmN1ZMT3NhTWtVbFJwNGVqbF9LRXpwWVZUcXVERjlxemQ5TVpoczY0RFJwS2twSkV5WGxCMmxGdFIzMDJrSzljbXVFbWdTMjZIeGZSdWJNaE4yeWRON0g2cFVCdWpnVDNwUGY5U0JrYUllaDJn?oc=5",
+      "published_at": "2027-01-01T16:15:22+00:00",
+      "published_epoch": 1798820122.0,
+      "summary": "Windfall brings Nvidia and AMD GPUs to Apple Silicon Macs KarloBag.eu"
+    },
+    {
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "Deere & Company Shares Decline Amid Concerns Over U.S.-China Trade Relations - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfM3RCTjZNTDZsLVhhTG5BR2Z2VEhhMGZ3WjZQRDFFTXZjTU5SR3FDZEl0UjVadlhOZGJ5b3gta1pQR2hidXNWWjVnZjdPMDRPSTFlNGE2bDZGc0xZQTBhWVNB?oc=5",
+      "published_at": "2027-01-01T16:13:00+00:00",
+      "published_epoch": 1798819980.0,
+      "summary": "Deere & Company Shares Decline Amid Concerns Over U.S.-China Trade Relations 재경일보"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "published_at": "2027-01-01T16:00:15+00:00",
+      "published_epoch": 1798819215.0,
+      "summary": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f... https://archive.is/msGf6 Comments URL: https://news.ycombinator.com/item?id=51148101 Points: 34 # Comments: 15"
+    },
+    {
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "China vows retaliation over US car ban as Europe weighs security risks - RFI",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGFEX2E1Rjd3cXB5VHktczFoWVlKX0pzTEhhaXV2MUxvaUZIaGhiblROTzVrU1o4N0gxd0MyUWtlcUhsYjU1RjRUVFBmZWxpMTlhVERvblM3dEhtOGZfMGRFekpMTENyVEZGMzdzZ3Q5MVFoWC1qRTE5eFNQdWpFVURPRW4xS0oyUGp3dnUwT1FFZUNoQWRwTU1hVC1Kd0JBaXN3YUtGZlBnXzBpTnVocUkxa051QQ?oc=5",
+      "published_at": "2027-01-01T15:59:59+00:00",
+      "published_epoch": 1798819199.0,
+      "summary": "China vows retaliation over US car ban as Europe weighs security risks RFI"
+    },
+    {
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "Moldova’s central bank steps up efforts to detect financial scams - logos-pres",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1NMcmZNNmZkU0NQWEc1TUVzRmJwbW4yRzRTUTZiYWp3bzR5UDFvUWRlYm10RG1HMDBvdlVaWDhMZFhEQkRuT2NJdTV1TnlUbnVNY0dWUEQ0RzkxeWZ4ZE5XZ2FSRnlLY0ZPRXBCbjZUc3FhODhfYTZzdVYzaFdMX2lpQmZNdmEyZXFlaTNuMGxnSl9Ja0gwNQ?oc=5",
+      "published_at": "2027-01-01T15:52:55+00:00",
+      "published_epoch": 1798818775.0,
+      "summary": "Moldova’s central bank steps up efforts to detect financial scams logos-pres"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "Top 10 predictions for technology companies in 2027 - EY",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0puX2ZhTXlhbnNOVTVZT05pckNvZUxUMGJoOFhvVXlYUjZyWUEyQk5xQ1BCNko5NnNQZThKWW50U1FURkJlWk03aFN2T3k0cDJnVTZZYU1VN0VPS21FWlBoclFXeUExbzZKSjhQVUlTVzRkZ1ZRWm5CQlJCLXNlYTMxX21lbVJUSGswSW03M2ZtZnZKeTBwbjhEd2p2UQ?oc=5",
+      "published_at": "2027-01-01T15:48:00+00:00",
+      "published_epoch": 1798818480.0,
+      "summary": "Top 10 predictions for technology companies in 2027 EY"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "The dark side of AI empathy - EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZHJkN0RHTmZMN0xYTUg4b3dqZmNGek5UN2FOdThRMmV5LUYtRlo0RDc1S3pxaFhpQlhFNjBhT2dSMW0wVS1rWHlJOEVoeWVqSEFCNnBNdFpNSmxE?oc=5",
+      "published_at": "2027-01-01T15:47:42+00:00",
+      "published_epoch": 1798818462.0,
+      "summary": "The dark side of AI empathy EurekAlert!"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "published_at": "2027-01-01T15:43:02+00:00",
+      "published_epoch": 1798818182.0,
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 468 # Comments: 441"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "River AI says four-person team built open-weights model in about 60 days - dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaE9WMEQwSDQyWVRDVlpSYmR5WHg1TmhjcTg4RjhOWENDa0VLU3VoV3VRRzhGdTZxU1pFeWM0ZlUzbnhIVUhESFNPRDM1RFg0ZVgzV1RfUkY4UjdmanhQYkpZeTFESU9hQXBBSlZ2S3JlLUgzWUNYanhEcmppR1cwVG1LWTBLWnZzY1E?oc=5",
+      "published_at": "2027-01-01T15:42:56+00:00",
+      "published_epoch": 1798818176.0,
+      "summary": "River AI says four-person team built open-weights model in about 60 days dukagjini.com"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "published_at": "2027-01-01T15:42:20+00:00",
+      "published_epoch": 1798818140.0,
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 287 # Comments: 178"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Italian Radio 1983: A technical discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "published_at": "2027-01-01T15:42:15+00:00",
+      "published_epoch": 1798818135.0,
+      "summary": "Article URL: https://nihilarity.com/reconstructing-rock-time/ Comments URL: https://news.ycombinator.com/item?id=51147904 Points: 31 # Comments: 5"
+    },
+    {
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "Bolivia's reserves have rebounded, but most are gold as the economy shrinks and inflation remains high - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRTZpNWJhdFlnNDU1UmlZdkpXTWoxQUFTMktiemprVlFXNU9rZjJyc3BWclJCNWh2TE1KSU1BZTFuanUtVkc5VVVxZm5ab1JUbksxMHZzZ2tTYVJqMTB5VEZxOERMU3pWZ2xLMk80cW5IMllQWXVjbDRjb0RMdnBscHNuMTlpOTFtd2RxYnJZMjNmZkphenRvZDlHemY?oc=5",
+      "published_at": "2027-01-01T15:35:15+00:00",
+      "published_epoch": 1798817715.0,
+      "summary": "Bolivia's reserves have rebounded, but most are gold as the economy shrinks and inflation remains high Latin Times"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:21:46+00:00",
+      "published_epoch": 1798816906.0,
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+    },
+    {
+      "source": "Google News: Geopolitics",
+      "category": "geopolitics",
+      "title": "Trump's blunt New Year message: Buckle up, 2027 offers no breather - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZjNVZFozVVdLRkdRY3VGc3p4SGtNT25aUE5lSVl2eWRQZXEyUkZzdHFTcmdlcWh3Y01KSmVYQXlmRmNibEJ5M1gxeXItVGxyN0dIM201V3poblg5QkdYMnBTYncxVEEyWFE1c05OWmpBUWg1cl9aY2JScW5DM1ljTW0tN2I0NXhyM180Wk9RdkZ2aFhhbHlCVzl4ZjFMTXpNZmljbHhpcGs1MU5xVTFONmdVbGRsaFR2dTdrckVXM2hDTy1fR29kNkxGQnI2bWItWjJPU1IzTlE5VnFiVUNqYdIB5gFBVV95cUxPZkJqRjRiZXMyckE1aEh4MGQ3d3ZWU2Zid1ZCTnZDeFc2NUJvd1Fxc3FNZ1RZbXg4SlBXYXdManpBQV90OW9rYW5EX080cFVpdnN0QlVXNzFpeXR3UEdfTDlYVTBmbmpPY3lRVzh5N3VDOE1JTjFlZGw0MzhxdkotemZxNTRfalNXVWtFSWw5b2hKWW9pRldJS3pSVEhCVXc1YUQ2Xy1mWGtPN3ZST1haWkF5QkVMYkp2SXBocDFpT2JPNjZoWWdQUkRtaXBWd3dYY3NIaU9LYTJubjIyTnp0UUlwZThyZw?oc=5",
+      "published_at": "2027-01-01T15:17:16+00:00",
+      "published_epoch": 1798816636.0,
+      "summary": "Trump's blunt New Year message: Buckle up, 2027 offers no breather The Economic Times"
+    },
+    {
+      "source": "Google News: Startups and Business",
+      "category": "business",
+      "title": "The Future of AI: How Businesses Can Turn Experimentation into Real Value - The European Business Review",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeEYtRnRSSmJvRXluZE9GakJ5M2I0TmpWTEh4UktuSmVhVUd5UnJ1bWRlR3JCZmp4Zm1wdmZlU3ZWMHlOdkgzYW1JV0diWXZ4SmwxLTFNeFlMUkpVZDAtTkxnNDRrQjRRTU9JOU5qNUdCa2kyc0IxUFQ4NC1QeVRVQTFiTnFLSHlaYXhnQmxLSDVkVjQ4dnYwLXZGM19fNDF5TkhpSGoyRm9TOG51RGkwOXB3?oc=5",
+      "published_at": "2027-01-01T15:13:13+00:00",
+      "published_epoch": 1798816393.0,
+      "summary": "The Future of AI: How Businesses Can Turn Experimentation into Real Value The European Business Review"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Letting AI summarize your news? Here's what you should know - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQU04R2tkM2xYUmlhLU5ETDNRV3JXUy1YSDBvQU8zM3pFM2FkZ0s0Ylo3U1hIblJ0Nk81cFlDNVdnaEwwZFBrNXAtQi1uVHdFNWhjTFk3a2FucWhSSnNtc2dkY0tadTlDTkRZOA?oc=5",
+      "published_at": "2027-01-01T15:07:07+00:00",
+      "published_epoch": 1798816027.0,
+      "summary": "Letting AI summarize your news? Here's what you should know Ynetnews"
+    },
+    {
+      "source": "Google News: AI",
+      "category": "ai",
+      "title": "Claude, Meet Socrates - The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JWHkwb21IZTU5amUyYkNyTXBDcVZUclhEalN0LXRDMl9tRVRQSU1hZEhyRWMycTl5b1FWRjNsSXdoaGdEVFhHamFaLVMwbG9qdzBlWlRkbHF0WjZLNHRlb3BTWk5KeEhsT3Zjb25seTItRUU?oc=5",
+      "published_at": "2027-01-01T15:06:13+00:00",
+      "published_epoch": 1798815973.0,
+      "summary": "Claude, Meet Socrates The Good Men Project"
+    },
+    {
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWkZOcFEyVkhTMUlCYmdaejBfMlZPeVVUcnNqblo1SU1NNHpJRERJZmJuX1NtZTlKLUVVd1NLTF9NWVBUS3Nlc1Q5bnVibHNsLTk3Ym05VDBNcEdDR2x2ZWoyRFpGQmNuN0NpLWpEXzBGckh0eDZzVV9kSm8wNlNuZlNwTnBzUTFmSF95NVRlYjlQU0ZqVGxrdXNfUUNaaGdOQW9uQmU0YkVXRGZHR1pxeHVoX2xMNlFOVmxlWmlnaGZ1ZWpRLWlCWjd5SjJKREdsaTQzM3duY2RuME9RT0dmaTF4c2Nkb3ZUcUFiVjBZV1BBQk1nUnkwTnFDYmFPU3JtN2thWkx2LUlGaEt1YVhCRlpMTQ?oc=5",
+      "published_at": "2027-01-01T14:41:00+00:00",
+      "published_epoch": 1798814460.0,
+      "summary": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? The Times of India"
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T14:39:55+00:00",
+      "published_epoch": 1798814395.0,
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+    },
+    {
+      "source": "Hacker News Front Page",
+      "category": "software",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "published_epoch": 1798812739.0,
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid v"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "published_at": "2027-01-01T14:11:07+00:00",
+      "published_epoch": 1798812667.0,
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\""
+    },
+    {
+      "source": "LWN Headlines",
+      "category": "linux_embedded",
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1117214/",
+      "published_at": "2027-01-01T14:09:11+00:00",
+      "published_epoch": 1798812551.0,
+      "summary": "Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe, and xrootd-client), and Ubuntu (linux-raspi)."
+    },
+    {
+      "source": "Google News: Global Markets",
+      "category": "finance",
+      "title": "Who is Reeny Ajith? RBI appoints its new executive director - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFpWVUwxalZ6R21CNmJtZW9XWE9Da2c1MDJielotaDFGdmZoN1RZSXRrTWVtaS1BN0l3R29uTDhjcDV3aXpOZzNwMGJsRVhCcUhkeWRmM0RxNklpRklWb3lER1U2akJUaUdoSG9rVnRaVUtfbENNTl9OZDlwNF9jaTl2Qy1vX1Fhdjg2ekpISS1LRFlmZ2czRDJmdnp4bzdWUUdjcjhoWWdlcHBpUktVWEFpVFbSAbsBQVVfeXFMUE9iZHNjTUJ3SjhtQXA1SV9WdFFVWk1YZGpvTVVnY1N0dWdLX2REYTJKOHhWMGRmcUt2TXJrNGFsZHNDa2lkZnp4cG1GUXlFc09JZ3dvUkFCaUdUQUlWRXlubFNVNjRRYkE2WFZqcHltT3RlSjRtZGtCZGt1Z0JLQ1NtMkttbkpwZVFUX29XcHRuYnRDMlprTjhVa1FETW84SUp0dmg3cGNDTWtPNFFVeGY5MXJCWUJpTk9jUQ?oc=5",
+      "published_at": "2027-01-01T14:06:05+00:00",
+      "published_epoch": 1798812365.0,
+      "summary": "Who is Reeny Ajith? RBI appoints its new executive director The Financial Express"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "published_epoch": 1798808400.0,
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:16:53+00:00",
+      "published_epoch": 1798805813.0,
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+    },
+    {
+      "source": "Ars Technica",
+      "category": "technology",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published_at": "2027-01-01T12:00:59+00:00",
+      "published_epoch": 1798804859.0,
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+      "source": "BBC World",
+      "category": "geopolitics",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:47:07+00:00",
+      "published_epoch": 1798804027.0,
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
     },
     {
       "source": "LWN Headlines",
@@ -826,24 +934,6 @@
       "summary": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for ultra-wide monitors, and many other improvements. LWN covered niri in July 2025."
     },
     {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "The only certainty is \"uncertainty\"! Deutsche Bank's CIO outlines ten major investment themes for 2027: spillover effects from the AI narrative, electricity becoming the \"new gold,\" and a return to gold's safe-haven rationale… - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYTVEV2llS0NwNmd0VWRhNFR1LTdOVkxMaWNuWTFVMkRuVDBPZDN4OUUxcXY3cndRTkxkVG1vZzQteU9kWkpGUGxWSk9TLTR4UGpNc2J6R1BPNHNteGhTQV9EcVAzcUV1SzBjVUNReU9IMmR3a0Q2MmFDelZXa3RjNTQ2cXc5VjkwMVRxT2JyS0lWMVMtZHBuUWRxd3RIZ2FZWjRfajBXY2k?oc=5",
-      "published_at": "2026-12-31T14:15:08+00:00",
-      "published_epoch": 1798726508.0,
-      "summary": "The only certainty is \"uncertainty\"! Deutsche Bank's CIO outlines ten major investment themes for 2027: spillover effects from the AI narrative, electricity becoming the \"new gold,\" and a return to gold's safe-haven rationale… 富途牛牛"
-    },
-    {
-      "source": "Google News: Semiconductors and Embedded",
-      "category": "ai_embedded",
-      "title": "Ceramic Hybrid Bearings Market Demand Rises Toward 2035 as Aerospace and Semiconductor Equipment Expand - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelBMcHppdVVpbWVyVXNPbmhDd3hFUHlmb0JNMmlqZ1JmZVdnR0YyT1J2Tjh6bVRiS3o2LV9vblk5Uko4ZldLM3U1ZmNRTlpGWVlWWXM3Yl83Z1N4RHd5UUxwS2FFWmZORlFkMXYyS2ZoVzRpa2huSk9PY0NUTWZ5WnlXRml2b2F3OEdSalppdGFadTluX0FfeVFDRkZHcEdQTFotcFBnSE95Znoxd01RUWxLbGVOcFZreTJDYi0xY3hRZDlMd2tqSkYweEJ0QQ?oc=5",
-      "published_at": "2026-12-31T14:06:20+00:00",
-      "published_epoch": 1798725980.0,
-      "summary": "Ceramic Hybrid Bearings Market Demand Rises Toward 2035 as Aerospace and Semiconductor Equipment Expand IndexBox"
-    },
-    {
       "source": "LWN Headlines",
       "category": "linux_embedded",
       "title": "Security updates for Thursday",
@@ -851,132 +941,6 @@
       "published_at": "2026-12-31T14:03:58+00:00",
       "published_epoch": 1798725838.0,
       "summary": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), Gentoo (Portage), Mageia (inih, jxrlib, kernel, and openvpn), Slackware (libvncserver and rsync), SUSE (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, kubernetes1.25, kubernetes1.26, ldb, samba, sssd, talloc, tevent, libQt6Pdf6, libsdb2_6_2, perl-Net-SSLeay, psqlODBC, python-soupsieve, rsyslog, sccache, sqlite3, tekton-cli, valkey, wpa_supplicant, xml"
-    },
-    {
-      "source": "Google News: Geopolitics",
-      "category": "geopolitics",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVXk5NlBqLXBwVmJHc055NFRhc05RMkUwdkJQbWh1WndTY0U0ZkxzZ2NQNzc1NDFGZEZTSUhITExRclFmLWJEc0luTzFWQUV3cjBDX241c3J0QTYtNXRPR1h6UUpsNldibGFnUG41RkQxSklEcjh5X3NBWHNpSHJGRDJkaU5tMkdKSWR1YVRtc0t1TVdWUkpueGVEakF5cG16eVBtVHdEdW5RTVZKaUlUaDZ6M3J3VkRtQ0NIcVduNy10R0dKQ3V2cFZ3WGVydnlWS21UV05EdFNFSnVVcmdYZ3VKUUxtVzFfbm5UVnNPRUg5ZW10OG44LQ?oc=5",
-      "published_at": "2026-12-31T14:00:00+00:00",
-      "published_epoch": 1798725600.0,
-      "summary": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers The Tribune-Democrat"
-    },
-    {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "Central Bank Warns Dutch Banks of AI-Linked Cyber Surge - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXhqSkZ4Wlo0dHpYSGZuT0d1TWdaM3lDQ2JyTVgxRDVHNFZQU2RkYjR6WXhvbEZkYnFEX0xWRnBfUENXQmRNbUl6ZS00YzBJT3dvQW1Xd3NrVDZ3RU9ma1Z3azBEY0FhYTVweld2bkl6c0o0T1YzMFpCX3hSODFqVjZFNWdtYnJrM1A4MVNxQTRlV05LZDVQQjhMNGVjQnNw?oc=5",
-      "published_at": "2026-12-31T13:55:00+00:00",
-      "published_epoch": 1798725300.0,
-      "summary": "Central Bank Warns Dutch Banks of AI-Linked Cyber Surge Global Banking & Finance Review"
-    },
-    {
-      "source": "Google News: Global Markets",
-      "category": "finance",
-      "title": "Central Banks Boost Gold Demand Despite Price Drop - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmk3Q2pTUWJlbzk3WFg0M0R3ZlBxQi0zWnI2MUdfTElhcWJnTUhTTWhjeFZyelNfZGozYVduVEQxUndQcWlndHp6X2Z6Q2Z5WjFycGVDMDFMZE42RVpibi1jQjhEcllLUE1fVEFnUGpSbnE4T1FaekJmVUR2ZVFrR1dHdWxsSzhUNHI2RTZmSEg3UQ?oc=5",
-      "published_at": "2026-12-31T13:30:00+00:00",
-      "published_epoch": 1798723800.0,
-      "summary": "Central Banks Boost Gold Demand Despite Price Drop Briefs Finance"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "technology",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "published_at": "2026-12-31T13:00:55+00:00",
-      "published_epoch": 1798722055.0,
-      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
-    },
-    {
-      "source": "Ars Technica",
-      "category": "technology",
-      "title": "The best cars Ars Technica drove in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-      "published_at": "2026-12-31T12:00:03+00:00",
-      "published_epoch": 1798718403.0,
-      "summary": "Here are the vehicles that pushed our buttons this year—in a good way."
-    },
-    {
-      "source": "CNBC Finance",
-      "category": "finance",
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "published_at": "2026-12-30T23:13:14+00:00",
-      "published_epoch": 1798672394.0,
-      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
-    },
-    {
-      "source": "Ars Technica",
-      "category": "technology",
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "published_at": "2026-12-30T21:07:58+00:00",
-      "published_epoch": 1798664878.0,
-      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "technology",
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "published_at": "2026-12-30T20:12:33+00:00",
-      "published_epoch": 1798661553.0,
-      "summary": "The administration's approach to science is even more confused than it needs to be."
-    },
-    {
-      "source": "CNBC Finance",
-      "category": "finance",
-      "title": "Prediction market traders are split on rate outlook for 2027",
-      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "published_at": "2026-12-30T19:47:49+00:00",
-      "published_epoch": 1798660069.0,
-      "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year."
-    },
-    {
-      "source": "CNBC Finance",
-      "category": "finance",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "published_at": "2026-12-30T19:43:41+00:00",
-      "published_epoch": 1798659821.0,
-      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
-    },
-    {
-      "source": "GitHub Blog",
-      "category": "software",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "published_at": "2026-12-30T16:00:00+00:00",
-      "published_epoch": 1798646400.0,
-      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog ."
-    },
-    {
-      "source": "LWN Headlines",
-      "category": "linux_embedded",
-      "title": "[$] Paperless-ngx: a document-management system",
-      "url": "https://lwn.net/Articles/1107829/",
-      "published_at": "2026-12-30T14:55:28+00:00",
-      "published_epoch": 1798642528.0,
-      "summary": "Has the paperless office come any closer to a reality since LWN last covered the topic ten years ago? The perfect solution hasn't arrived yet, but document-management system Paperless-ngx , which evolved from its parent projects Paperless and Paperless-ng , has moved the ball forward. It offers a number of features for managing scanned documents, such as optical character recognition (OCR), tagging, full-text search, and automation based on events like document updates (workflows). Paperless-ngx lends itself well to ingesting documents in bulk with minimal user intervention."
-    },
-    {
-      "source": "LWN Headlines",
-      "category": "linux_embedded",
-      "title": "Three stable kernels for Wednesday",
-      "url": "https://lwn.net/Articles/1117028/",
-      "published_at": "2026-12-30T13:59:55+00:00",
-      "published_epoch": 1798639195.0,
-      "summary": "Greg Kroah-Hartman has announced the release of the 6.12.124 , 6.6.167 , and 6.1.197 stable kernels. He has also explained why there was no -rc announcement ahead of their release: I was trying to take it a bit easy over the holiday break, but the constant \"why isn't this CVE fix in this older LTS kernel release yet\" emails finally wore me down. These releases all contain a few handfuls of known kernel bugfixes that have all been in newer kernel releases (i.e. 6.18.y and newer) and so users of those kernels have benefited from those fixes. But for those odd users who still rely on the older LTS releases for some reason, here's some releases for these issues that you are now free to upgrade t"
-    },
-    {
-      "source": "LWN Headlines",
-      "category": "linux_embedded",
-      "title": "Security updates for Wednesday",
-      "url": "https://lwn.net/Articles/1117027/",
-      "published_at": "2026-12-30T13:50:41+00:00",
-      "published_epoch": 1798638641.0,
-      "summary": "Security updates have been issued by Debian (exim4, ruby-mustache, and samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), Gentoo (glibc), Mageia (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), Slackware (glibc and openssh), SUSE (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and Ubuntu (c"
     }
   ]
 }
